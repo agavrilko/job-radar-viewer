@@ -1,25 +1,25 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T17:36:59.331257+00:00",
-  "run_id": "a3364e3b2af04e35a19e5a3e8d6e6af6",
+  "generated_at": "2026-12-01T20:15:37.661167+00:00",
+  "run_id": "5f8a297d7cf34e49b7a0313b74f3109f",
   "coverage": "partial",
   "sources": {
     "apple": {
       "status": "success",
-      "last_attempt_at": "2026-11-28T17:29:07.170988+00:00",
-      "last_success_at": "2026-11-28T17:34:04.222860+00:00",
+      "last_attempt_at": "2026-12-01T20:09:06.906687+00:00",
+      "last_success_at": "2026-12-01T20:12:44.346246+00:00",
       "found": 40
     },
     "google": {
       "status": "success",
-      "last_attempt_at": "2026-11-28T17:34:04.241204+00:00",
-      "last_success_at": "2026-11-28T17:35:27.862633+00:00",
-      "found": 37
+      "last_attempt_at": "2026-12-01T20:12:44.354041+00:00",
+      "last_success_at": "2026-12-01T20:14:05.987431+00:00",
+      "found": 36
     },
     "linkedin": {
       "status": "success",
-      "last_attempt_at": "2026-11-28T17:35:28.299642+00:00",
-      "last_success_at": "2026-11-28T17:36:57.559091+00:00",
+      "last_attempt_at": "2026-12-01T20:14:06.420051+00:00",
+      "last_success_at": "2026-12-01T20:15:35.817726+00:00",
       "found": 40
     }
   },
@@ -57,8 +57,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-08T17:57:27.393962+00:00",
       "id": "apple:200648699-3543",
-      "last_seen_at": "2026-11-28T17:34:04.052563+00:00",
-      "last_verified_at": "2026-11-28T17:33:02.943232+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.194361+00:00",
+      "last_verified_at": "2026-12-01T20:11:35.586071+00:00",
       "locations": [
         "San Diego, California, United States",
         "Sunnyvale, California, United States"
@@ -123,8 +123,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.452462+00:00",
       "id": "apple:200662668-3543",
-      "last_seen_at": "2026-11-28T17:34:04.023427+00:00",
-      "last_verified_at": "2026-11-28T17:32:36.852570+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.169615+00:00",
+      "last_verified_at": "2026-12-01T20:11:23.857091+00:00",
       "locations": [
         "New York City, New York, United States",
         "San Diego, California, United States",
@@ -351,8 +351,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-21T17:09:35.204034+00:00",
       "id": "apple:200696410-0836",
-      "last_seen_at": "2026-11-28T17:34:04.077514+00:00",
-      "last_verified_at": "2026-11-28T17:33:31.213658+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.215930+00:00",
+      "last_verified_at": "2026-12-01T20:11:59.223787+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -383,8 +383,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T20:48:30.099520+00:00",
       "id": "apple:200592178-0836",
-      "last_seen_at": "2026-11-28T17:34:04.096248+00:00",
-      "last_verified_at": "2026-11-28T17:33:40.383795+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.228615+00:00",
+      "last_verified_at": "2026-12-01T20:12:17.366920+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -451,8 +451,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466590+00:00",
       "id": "apple:200682986-3543",
-      "last_seen_at": "2026-11-28T17:34:03.985437+00:00",
-      "last_verified_at": "2026-11-28T17:31:55.870352+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.131839+00:00",
+      "last_verified_at": "2026-12-01T20:10:54.600150+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -483,8 +483,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:19:04.054793+00:00",
       "id": "google:142497183218705094",
-      "last_seen_at": "2026-11-28T17:35:26.834666+00:00",
-      "last_verified_at": "2026-11-28T17:34:18.582413+00:00",
+      "last_seen_at": "2026-12-01T20:14:04.983232+00:00",
+      "last_verified_at": "2026-12-01T20:13:00.765382+00:00",
       "locations": [
         "Mountain View, CA, USA"
       ],
@@ -516,8 +516,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464569+00:00",
       "id": "apple:200625064-3956",
-      "last_seen_at": "2026-11-28T17:34:03.699458+00:00",
-      "last_verified_at": "2026-11-28T17:29:32.212215+00:00",
+      "last_seen_at": "2026-12-01T20:12:43.870914+00:00",
+      "last_verified_at": "2026-12-01T20:09:28.553012+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -549,8 +549,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.465562+00:00",
       "id": "apple:200631336-3956",
-      "last_seen_at": "2026-11-28T17:34:03.912492+00:00",
-      "last_verified_at": "2026-11-28T17:30:49.392577+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.058304+00:00",
+      "last_verified_at": "2026-12-01T20:10:02.583741+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -615,8 +615,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.468478+00:00",
       "id": "apple:200654462-0836",
-      "last_seen_at": "2026-11-27T16:16:20.590678+00:00",
-      "last_verified_at": "2026-11-27T16:14:52.299983+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.112308+00:00",
+      "last_verified_at": "2026-12-01T20:10:35.766459+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -648,8 +648,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T20:48:30.101084+00:00",
       "id": "apple:200656112-0836",
-      "last_seen_at": "2026-11-28T17:34:04.065136+00:00",
-      "last_verified_at": "2026-11-28T17:33:24.736143+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.207265+00:00",
+      "last_verified_at": "2026-12-01T20:11:53.764470+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -753,8 +753,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T20:20:52.036534+00:00",
       "id": "apple:200662789-0836",
-      "last_seen_at": "2026-11-28T17:34:04.040034+00:00",
-      "last_verified_at": "2026-11-28T17:32:55.114297+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.189172+00:00",
+      "last_verified_at": "2026-12-01T20:11:33.144438+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -823,8 +823,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-09T20:08:28.751178+00:00",
       "id": "apple:200674686-0836",
-      "last_seen_at": "2026-11-28T17:34:04.115470+00:00",
-      "last_verified_at": "2026-11-28T17:33:59.296387+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.244615+00:00",
+      "last_verified_at": "2026-12-01T20:12:42.260677+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1103,8 +1103,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.447273+00:00",
       "id": "apple:200691192-3956",
-      "last_seen_at": "2026-11-28T17:34:04.017038+00:00",
-      "last_verified_at": "2026-11-28T17:32:18.174962+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.165287+00:00",
+      "last_verified_at": "2026-12-01T20:11:20.238319+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -1169,8 +1169,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T20:48:30.099839+00:00",
       "id": "apple:200692906-0836",
-      "last_seen_at": "2026-11-27T16:16:20.565025+00:00",
-      "last_verified_at": "2026-11-27T16:14:33.533799+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.071850+00:00",
+      "last_verified_at": "2026-12-01T20:10:17.023710+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1309,8 +1309,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.489254+00:00",
       "id": "apple:200695213-0836",
-      "last_seen_at": "2026-11-28T17:34:03.953513+00:00",
-      "last_verified_at": "2026-11-28T17:31:06.799315+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.092694+00:00",
+      "last_verified_at": "2026-12-01T20:10:26.711178+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Vancouver, Washington, United States"
@@ -1343,8 +1343,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-21T17:09:35.128459+00:00",
       "id": "apple:200696342-0836",
-      "last_seen_at": "2026-11-28T17:34:03.998117+00:00",
-      "last_verified_at": "2026-11-28T17:32:00.752731+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.144572+00:00",
+      "last_verified_at": "2026-12-01T20:11:02.668507+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1477,8 +1477,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.441188+00:00",
       "id": "apple:200695246-0836",
-      "last_seen_at": "2026-11-28T17:34:03.918840+00:00",
-      "last_verified_at": "2026-11-28T17:30:52.330418+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.099186+00:00",
+      "last_verified_at": "2026-12-01T20:10:29.242529+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1511,8 +1511,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-21T17:09:35.044310+00:00",
       "id": "apple:200696355-3543",
-      "last_seen_at": "2026-11-28T17:34:03.972692+00:00",
-      "last_verified_at": "2026-11-28T17:31:23.441228+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.044593+00:00",
+      "last_verified_at": "2026-12-01T20:09:38.769845+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -1544,8 +1544,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464055+00:00",
       "id": "apple:200660035-0836",
-      "last_seen_at": "2026-11-28T17:34:03.885615+00:00",
-      "last_verified_at": "2026-11-28T17:29:54.333042+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.040488+00:00",
+      "last_verified_at": "2026-12-01T20:09:33.959335+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1612,8 +1612,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.665118+00:00",
       "id": "apple:200670523-0836",
-      "last_seen_at": "2026-11-28T17:34:04.010731+00:00",
-      "last_verified_at": "2026-11-28T17:32:13.151751+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.125292+00:00",
+      "last_verified_at": "2026-12-01T20:10:51.262286+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1749,8 +1749,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464774+00:00",
       "id": "apple:200676478-3577",
-      "last_seen_at": "2026-11-28T17:34:03.925786+00:00",
-      "last_verified_at": "2026-11-28T17:30:55.111543+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.067937+00:00",
+      "last_verified_at": "2026-12-01T20:10:13.803722+00:00",
       "locations": [
         "San Francisco, California, United States"
       ],
@@ -1817,8 +1817,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T20:48:30.095920+00:00",
       "id": "apple:200679514-0836",
-      "last_seen_at": "2026-11-28T17:34:04.033410+00:00",
-      "last_verified_at": "2026-11-28T17:32:51.118202+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.182357+00:00",
+      "last_verified_at": "2026-12-01T20:11:30.036286+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Sunnyvale, California, United States"
@@ -1956,8 +1956,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-09T20:08:28.773675+00:00",
       "id": "apple:200682817-0836",
-      "last_seen_at": "2026-11-19T03:12:19.513341+00:00",
-      "last_verified_at": "2026-11-19T03:09:19.661295+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.232359+00:00",
+      "last_verified_at": "2026-12-01T20:12:20.547833+00:00",
       "locations": [
         "Culver City, California, United States",
         "Cupertino, California, United States"
@@ -1991,8 +1991,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464682+00:00",
       "id": "apple:200685106-0836",
-      "last_seen_at": "2026-11-28T17:34:03.991753+00:00",
-      "last_verified_at": "2026-11-28T17:31:58.352107+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.138216+00:00",
+      "last_verified_at": "2026-12-01T20:10:59.945153+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2059,8 +2059,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.663745+00:00",
       "id": "apple:200689295-0836",
-      "last_seen_at": "2026-11-27T16:16:20.598148+00:00",
-      "last_verified_at": "2026-11-27T16:14:57.330604+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.157498+00:00",
+      "last_verified_at": "2026-12-01T20:11:09.935411+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2228,6 +2228,40 @@
     {
       "company": "Apple",
       "company_priority": 0,
+      "description": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Dynamic, resourceful people and inspiring, innovative technologies are the norm here. The people who work here have reinvented entire industries with all Apple Hardware products. The same passion for innovation that goes into our products also applies to our practices, strengthening our dedication to leave the world better than we found it. Do you want to join us in these pursuits? The Technical Marketing team within Worldwide Product Marketing is looking for a Quality Assurance Engineer to support Apple's world-class product launches. The ideal candidate has strong experience in quality assurance and quality control, with the technical depth to build and maintain tooling in python and Swift. They should be comfortable documenting test steps and procedures with precision, triaging issues under launch timelines, and using AI tools to accelerate root-cause investigation. This role is well suited to someone who is methodical, detail-oriented, and energized by solving ambiguous technical problems alongside an amazing team enabling unreleased products.\n\nThe team supports the introduction of new products by collaborating with product managers and software engineering to ensure our Apple press demos receive the quality bar they deserve. We define, build, and validate cohesive in-person demos that showcase the abilities of our hardware, software, and services across all product lines. We partner with cross functional engineering organizations to understand how new features, software changes, security improvements, and release timelines impact demo stability. We develop test plans and triage processes to catch issues before they reach a launch stage. This role requires a strong sense of individual ownership and responsibility, while working in a close team environment.\n\nProvide technical expertise to product teams, flagging risk and proposing fixes ahead of demo deadlines to ensure successful Apple product launches. Manage the sourcing of demo content with PMs, apps, and build the source devices with final layouts to prepare for launch. Own quality assurance and quality control for demo builds and bundled content across the full product launch lifecycle — from early build validation through launch-day readiness. Document test steps, triage procedures, and known-issue workflows with clear, repeatable detail for both technical and non-technical audiences. Triage issues found during testing and isolate probable cause, routing each to the correct engineering or product team with the context needed for fast resolution. Leverage AI tools to accelerate root-cause analysis and surface patterns across recurring issues before they resurface in later builds. Develop and maintain Swift-based tooling to support test execution, issue tracking, and QA automation across devices. Spot critical risks early, articulate their downstream implications, and translate that insight into fast, decisive action under launch-pressure timelines.\n\n3+ years of experience in a quality assurance, quality control, or test engineering role. Experience using Python for scripting or test automation. Experience triaging and documenting technical issues, including writing clear reproduction steps. Experience coordinating with cross-functional engineering teams to resolve issues Ability to safely transport, set up, configure, and break down equipment, including lifting and carrying items weighing up to 50 pounds, as required by the role.\n\nExtensive experience with iOS and macOS testing on Apple hardware. Experience using AI/LLM-based tools to assist with root cause analysis or defect triage. Experience with tool development in Swift, with the ability to build internal QA tooling from scratch. Excellent written and verbal communication, with the ability to translate technical findings for non-technical audiences. Meticulous attention to detail and a structured, repeatable approach to test documentation. Adaptable and flexible when faced with ambiguity or shifting launch timelines. Bachelor's degree in a technical field or equivalent experience. Flexible schedule and willingness to travel domestic and/or international with short notice.\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $144,600 and $218,000, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
+      "eligibility": "needs_review",
+      "employment_type": "unknown",
+      "first_seen_at": "2026-12-01T20:12:44.220249+00:00",
+      "id": "apple:200690145-0836",
+      "last_seen_at": "2026-12-01T20:12:44.220249+00:00",
+      "last_verified_at": "2026-12-01T20:12:02.241502+00:00",
+      "locations": [
+        "Cupertino, California, United States"
+      ],
+      "posted_at": "2026-10-20T23:51:30.665+00:00",
+      "reasons": [
+        "Native iOS/Flutter focus requires review",
+        "Seniority equivalence requires review",
+        "Full-time employment not verified"
+      ],
+      "salary": {
+        "basis": "annual_base",
+        "currency": "USD",
+        "max": 218000,
+        "min": 144600
+      },
+      "salary_match": "partial",
+      "score": 30,
+      "source": "apple",
+      "source_id": "200690145-0836",
+      "summary": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Dynamic, resourceful people and inspiring, innovative technologies are the norm here. The people who work here ",
+      "title": "Quality Assurance Test Engineer",
+      "url": "https://jobs.apple.com/en-us/details/200690145-0836/quality-assurance-test-engineer",
+      "verification": "open"
+    },
+    {
+      "company": "Apple",
+      "company_priority": 0,
       "description": "For the engineer who obsesses over the butterfly effect of a single line of code, there is no greater stage than Apple's Core OS! Core OS builds uncompromising, lightning-fast foundation that iOS, macOS, watchOS, tvOS, and visionOS stand upon. We don't just write software; we forge the soul of the machine, ensuring the operating system and the hardware breathe as one to create a seamless device identity. At the center of it all is Darwin, the UNIX-like heartbeat of Apple's operating systems, spanning from the deepest levels of the kernel up through critical low-level user components. The Darwin Runtime team is seeking visionary engineers to push the boundaries of low-level system technologies. If you obsess over performance, security, and the massive cascading impact of your code, your life's best work is waiting for you here!\n\nThe Darwin Runtime team is responsible for the development and evolution of low-level user space libraries such as Grand Central Dispatch (GCD), Inter-Process Communication (IPC) technologies like XPC, pthread, and malloc, among others. The foundational libraries built by our team are the invisible engines powering the iPhone, iPad, Mac, Apple Watch, Apple TV, and the groundbreaking Vision Pro. We want an engineer with the drive to operate autonomously, the hunger to master new domains, and the ambition to step into technical leadership. Here, your voice shapes the future. You will drive critical design discussions, elevate peers through code reviews, and push the boundaries across a spectrum of technologies. Our environment fosters a culture of deep technical innovation, massive autonomy, and true ownership.\n\nDesign and implement new features and APIs for Darwin Runtime technologies like GCD, XPC, pthread, and malloc, among others Develop and maintain high-performance runtime libraries that handle memory management, and component lifecycle across different execution environments Optimize code generation, runtime performance, and memory usage to meet strict performance requirements for low-level systems Participate in all phases of software development cycle: from problem definition and design, through implementation, testing, and debugging Diagnose and resolve issues across different layers of the stack Write unit and integration tests for new and existing code Work with cross functional teams to enable developer and product requirements\n\nPassion for low-level system technologies Fluency in the C programming language 6+ years of Experience with UNIX-like systems System design and architecture skills Strong understanding of operating system fundamentals like threading, synchronization primitives, inter-process communication, scheduling, and virtual memory Excellent collaborative skills, with the ability to work with a team to design system architecture BS or MS in Computer Science or equivalent degree\n\nKnowledge of operating system implementation, hardware architecture and assembly programming Knowledge of Swift or Objective-C Skilled at interface and/or API design Experience with lldb or gdb Experience using Gen AI tools for Software Development\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $150,400 and $277,600, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
       "eligibility": "needs_review",
       "employment_type": "unknown",
@@ -2364,6 +2398,41 @@
     {
       "company": "Apple",
       "company_priority": 0,
+      "description": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other's ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It's the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you'll do more than join something — you'll add something. Join our Systems Software Architecture Team under VPG, where we're pioneering a revolutionary framework that's redefining how Apple products deliver real-time experiences. Our framework enables developers to express workloads as interconnected graphs, creating demand-driven systems that optimize for latency and enable zero-copy data access. Originally developed to help visionOS achieve its critical motion-to-photon latency targets—providing users with a seamless, realistic experience through Vision Pro—our technology is now expanding to iOS and macOS. As Apple deploys LLMs and other real-time features across platforms, our framework is becoming essential infrastructure that enables the next generation of Apple product experiences\n\nAs a Senior Software Development Engineer, you will design and develop critical framework features that power real-time experiences across Apple's product ecosystem. You'll collaborate with cross-functional teams to architect solutions for products like Vision Pro, iPhone, and Mac, creating systems that meet demanding performance requirements for latency, jitter, and user experience. This role requires deep technical expertise in systems programming, the ability to navigate complex architectural tradeoffs, and a passion for delivering technology that enables breakthrough product features.\n\nDesign and implement framework features that enable customer-facing capabilities on visionOS, iOS, and macOS platforms. Develop code using C/C++, Objective-C, and/or Swift. Create architectural RFCs that describe how product features operate and guide the team in developing framework features. Collaborate with cross-functional partners to understand requirements and deliver optimized solutions. Triage and prioritize incoming issues based on metrics including MTBF, client team impact, user experience, and test coverage. Evaluate tradeoffs between different technical approaches and provide guidance on optimal solutions for complex problems. Optimize system performance to meet critical KPIs for latency, jitter, and resource utilization.\n\nBachelor's or Master's degree in Computer Science, Electrical Engineering, or related field, and 5+ years of industry experience. Strong foundation in operating systems fundamentals including process management, memory management, inter-process communication, concurrent programming, and synchronization primitives. Proficiency in C/C++ programming for systems-level development. Experience with debugging tools such as gdb or lldb. Ability to analyze system performance and identify bottlenecks. Familiarity with Gen AI coding tools. Demonstrated ability to use them for design, code generation, and debugging.\n\nDeep understanding of computer architecture and hardware-software interaction. Experience with resource-constrained Embedded Systems development, and delivering performance-critical features in production systems. Knowledge of real-time systems design principles and scheduling algorithms. Background in safety-critical systems development and verification. Experience with AR/VR systems, spatial computing, or graphics pipelines. iOS or macOS development experience using system frameworks. Proficiency in Objective-C or Swift for platform development.\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $165,800 and $292,400, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $184,700 and $324,800, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
+      "eligibility": "needs_review",
+      "employment_type": "unknown",
+      "first_seen_at": "2026-12-01T20:12:44.211389+00:00",
+      "id": "apple:200697281-3956",
+      "last_seen_at": "2026-12-01T20:12:44.211389+00:00",
+      "last_verified_at": "2026-12-01T20:11:56.632651+00:00",
+      "locations": [
+        "Boulder, Colorado, United States",
+        "Sunnyvale, California, United States"
+      ],
+      "posted_at": "2026-12-01T19:50:46.392+00:00",
+      "reasons": [
+        "Native iOS/Flutter focus requires review",
+        "Seniority equivalence requires review",
+        "Full-time employment not verified"
+      ],
+      "salary": {
+        "basis": "annual_base",
+        "currency": "USD",
+        "max": 292400,
+        "min": 165800
+      },
+      "salary_match": "partial",
+      "score": 30,
+      "source": "apple",
+      "source_id": "200697281-3956",
+      "summary": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other's ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it w",
+      "title": "Sr. Software Development Engineer, Vision Products Group",
+      "url": "https://jobs.apple.com/en-us/details/200697281-3956/sr-software-development-engineer-vision-products-group",
+      "verification": "open"
+    },
+    {
+      "company": "Apple",
+      "company_priority": 0,
       "description": "Apple's privacy engineering team is responsible for designing and enforcing the controls that keep user data protected across every Apple platform. As generative AI and intelligent features reshape how people interact with technology, the expectations for privacy engineering are evolving rapidly. We are looking for exceptional systems engineers who want to define how privacy works in an AI-driven world -- ensuring that powerful new capabilities never come at the cost of user trust.\n\nYou will design, implement, and debug production systems in C, Objective-C, and Swift that power privacy controls across Apple platforms (iOS, iPadOS, macOS, watchOS, visionOS, Apple TV, and HomePod). Your work will span architecting permission frameworks, strengthening privacy architecture against evolving threat vectors, and building foundational components that operate across operating systems. A critical part of this role is tackling the new privacy challenges introduced by generative AI technologies. You will work on problems like controlling how on-device models and intelligent features access sensitive user data; designing permission and consent frameworks for AI-driven workflows; enforcing data minimization and sandboxing for on-device AI models; and building privacy-preserving on-device inference into our systems from the ground up. These are emerging challenges at the forefront of the industry.\n\nProficiency in C, Objective-C, C++, or Swift Experience designing system-level APIs and background daemons Strong Unix-like systems programming knowledge Experience building reliable daemons with robust lifecycle management Experience designing fault-tolerant error handling for long-running system daemons Clear technical communication skills Familiarity with AI-powered tools and the ability to incorporate them effectively into day-to-day workflows is required.\n\n5+ years professional software engineering experience - System architecture design experience for privacy or security software - Cross-functional technical leadership experience - macOS or Unix systems programming background Full software development lifecycle experience Relational database and local storage design familiarity Practical experience using generative AI tools in an engineering workflow (e.g., AI-assisted code generation, LLM-powered debugging) Ability to reason about the privacy and data-access implications of machine learning systems at the systems level Experience with responsible AI development practices, including AI safety, privacy-preserving machine learning, or designing guardrails and safety mechanisms for intelligent features\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $142,300 and $263,300, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
       "eligibility": "needs_review",
       "employment_type": "unknown",
@@ -2403,8 +2472,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T20:20:52.011032+00:00",
       "id": "apple:200653988-3543",
-      "last_seen_at": "2026-11-14T18:17:56.471359+00:00",
-      "last_verified_at": "2026-11-14T18:15:22.394958+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.053052+00:00",
+      "last_verified_at": "2026-12-01T20:09:52.456029+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2505,8 +2574,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.467320+00:00",
       "id": "apple:200676717-3543",
-      "last_seen_at": "2026-11-28T17:34:04.045961+00:00",
-      "last_verified_at": "2026-11-28T17:32:57.965583+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.076995+00:00",
+      "last_verified_at": "2026-12-01T20:10:20.728971+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2573,8 +2642,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T16:13:26.748015+00:00",
       "id": "apple:200683947-3543",
-      "last_seen_at": "2026-11-27T16:16:20.546598+00:00",
-      "last_verified_at": "2026-11-27T16:14:20.103623+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.118630+00:00",
+      "last_verified_at": "2026-12-01T20:10:46.548521+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2641,8 +2710,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.675843+00:00",
       "id": "apple:200692542",
-      "last_seen_at": "2026-11-28T17:34:04.071385+00:00",
-      "last_verified_at": "2026-11-28T17:33:28.084973+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.238161+00:00",
+      "last_verified_at": "2026-12-01T20:12:23.103007+00:00",
       "locations": [
         "California, United States"
       ],
@@ -2709,8 +2778,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.673397+00:00",
       "id": "apple:200692763-3543",
-      "last_seen_at": "2026-11-27T16:16:20.666728+00:00",
-      "last_verified_at": "2026-11-27T16:16:01.933057+00:00",
+      "last_seen_at": "2026-12-01T20:12:44.203242+00:00",
+      "last_verified_at": "2026-12-01T20:11:41.503414+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2771,8 +2840,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-01T23:19:25.760356+00:00",
       "id": "google:125735636333142726",
-      "last_seen_at": "2026-11-28T17:35:26.861109+00:00",
-      "last_verified_at": "2026-11-28T17:34:20.656594+00:00",
+      "last_seen_at": "2026-12-01T20:14:04.910030+00:00",
+      "last_verified_at": "2026-12-01T20:12:54.835835+00:00",
       "locations": [
         "Mountain View, CA, USA"
       ],
@@ -2911,8 +2980,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-26T00:39:57.243215+00:00",
       "id": "google:72855872014820038",
-      "last_seen_at": "2026-11-28T17:35:26.944721+00:00",
-      "last_verified_at": "2026-11-28T17:34:26.578601+00:00",
+      "last_seen_at": "2026-12-01T20:14:05.009349+00:00",
+      "last_verified_at": "2026-12-01T20:13:02.863997+00:00",
       "locations": [
         "San Francisco, CA, USA",
         "Mountain View, CA, USA"
@@ -2940,8 +3009,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-10T20:22:42.015741+00:00",
       "id": "google:79215657723273926",
-      "last_seen_at": "2026-11-28T17:35:27.002998+00:00",
-      "last_verified_at": "2026-11-28T17:34:30.576149+00:00",
+      "last_seen_at": "2026-12-01T20:14:05.064150+00:00",
+      "last_verified_at": "2026-12-01T20:13:06.844154+00:00",
       "locations": [
         "San Jose, CA, USA",
         "San Francisco, CA, USA"
@@ -2997,8 +3066,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311288+00:00",
       "id": "linkedin:4454451077",
-      "last_seen_at": "2026-11-28T17:36:57.172114+00:00",
-      "last_verified_at": "2026-11-28T17:35:45.045686+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.478001+00:00",
+      "last_verified_at": "2026-12-01T20:14:25.123594+00:00",
       "locations": [
         "San Bruno, CA, US"
       ],
@@ -3117,8 +3186,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311755+00:00",
       "id": "linkedin:4461537491",
-      "last_seen_at": "2026-11-28T17:36:57.203487+00:00",
-      "last_verified_at": "2026-11-28T17:35:53.078946+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.491752+00:00",
+      "last_verified_at": "2026-12-01T20:14:29.317247+00:00",
       "locations": [
         "Mountain View, CA, US"
       ],
@@ -3147,8 +3216,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.312396+00:00",
       "id": "linkedin:4461538504",
-      "last_seen_at": "2026-11-28T17:36:57.234950+00:00",
-      "last_verified_at": "2026-11-28T17:36:01.000007+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.519744+00:00",
+      "last_verified_at": "2026-12-01T20:14:37.080100+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -3177,8 +3246,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.711222+00:00",
       "id": "linkedin:4461542824",
-      "last_seen_at": "2026-11-28T17:36:57.321056+00:00",
-      "last_verified_at": "2026-11-28T17:36:22.990163+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.595055+00:00",
+      "last_verified_at": "2026-12-01T20:14:59.183501+00:00",
       "locations": [
         "Mountain View, CA, US"
       ],
@@ -3207,8 +3276,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.710801+00:00",
       "id": "linkedin:4461543800",
-      "last_seen_at": "2026-11-28T17:36:57.289276+00:00",
-      "last_verified_at": "2026-11-28T17:36:15.017746+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.567343+00:00",
+      "last_verified_at": "2026-12-01T20:14:51.127284+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -3237,8 +3306,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311129+00:00",
       "id": "linkedin:4478737703",
-      "last_seen_at": "2026-11-28T17:36:57.165170+00:00",
-      "last_verified_at": "2026-11-28T17:35:42.950546+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.471149+00:00",
+      "last_verified_at": "2026-12-01T20:14:23.147235+00:00",
       "locations": [
         "Milpitas, CA, US"
       ],
@@ -3267,8 +3336,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311027+00:00",
       "id": "linkedin:4214156833",
-      "last_seen_at": "2026-11-28T17:36:57.157572+00:00",
-      "last_verified_at": "2026-11-28T17:35:41.368870+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.456363+00:00",
+      "last_verified_at": "2026-12-01T20:14:19.179352+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -3292,8 +3361,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.312474+00:00",
       "id": "linkedin:4337751650",
-      "last_seen_at": "2026-11-28T17:36:57.265723+00:00",
-      "last_verified_at": "2026-11-28T17:36:09.017047+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.547348+00:00",
+      "last_verified_at": "2026-12-01T20:14:45.213889+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -3317,8 +3386,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311358+00:00",
       "id": "linkedin:4474584105",
-      "last_seen_at": "2026-11-28T17:36:57.179155+00:00",
-      "last_verified_at": "2026-11-28T17:35:47.033527+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.484800+00:00",
+      "last_verified_at": "2026-12-01T20:14:27.280326+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
@@ -3342,8 +3411,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-10T20:24:12.400749+00:00",
       "id": "linkedin:4477003083",
-      "last_seen_at": "2026-11-11T18:56:15.056060+00:00",
-      "last_verified_at": "2026-11-11T18:56:14.891553+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.668327+00:00",
+      "last_verified_at": "2026-12-01T20:15:21.182504+00:00",
       "locations": [
         "Los Angeles, CA, US"
       ],
@@ -3367,8 +3436,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.711332+00:00",
       "id": "linkedin:4434861836",
-      "last_seen_at": "2026-11-28T17:36:57.384075+00:00",
-      "last_verified_at": "2026-11-28T17:36:39.000552+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.647748+00:00",
+      "last_verified_at": "2026-12-01T20:15:15.286816+00:00",
       "locations": [
         "Fremont, CA, US"
       ],
@@ -3392,8 +3461,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.711876+00:00",
       "id": "linkedin:4477726518",
-      "last_seen_at": "2026-11-28T17:36:57.352405+00:00",
-      "last_verified_at": "2026-11-28T17:36:31.029239+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.622032+00:00",
+      "last_verified_at": "2026-12-01T20:15:07.244364+00:00",
       "locations": [
         "Menlo Park, CA, US"
       ],
@@ -3410,6 +3479,31 @@
       "verification": "open"
     },
     {
+      "company": "Clairyon",
+      "company_priority": 1,
+      "description": "Company Description Clairyon Inc. is a clinical artificial intelligence company focused on transforming acute care and patient monitoring through predictive analytics and agentic AI. Built on research from leading academic institutions, Clairyon delivers the CLAIRE Continuum of Care Platform, an integrated ecosystem of advanced clinical decision support tools. The platform includes the COMPOSER predictive model, which has been shown to significantly reduce sepsis mortality, as well as robust post-discharge and quality monitoring solutions. By combining longitudinal electronic health records with real-time biometric sensor data, Clairyon enables proactive detection of life-threatening conditions, automated care quality monitoring, and improved clinical documentation. For more information, visit https://www.clairyon.com/. Role Description This is a full-time, on-site role based in San Diego, CA for a Senior Mobile Developer (Flutter) at Clairyon Inc. The Senior Mobile Developer will design, build, and maintain high-performance Flutter applications that integrate with Clairyon’s clinical AI platform and real-time data sources. Day-to-day responsibilities include architecting mobile features, writing clean and scalable code, conducting code reviews, and collaborating closely with product, design, data science, and backend engineering teams. The role involves optimizing application performance, ensuring reliability and security in a clinical environment, and contributing to best practices for mobile development. The Senior Mobile Developer will also help mentor other developers, participate in technical decision-making, and support continuous improvement of the mobile development lifecycle. Day-to-Day Responsibilities Own the Full Mobile SDLC: Architect, build, test, ship, and monitor high-performance Flutter features across both the Apple App Store and Google Play Store. Contribute Beyond the Client: Partner with backend engineers on API contract design, backend integrations, and local/cloud data storage decisions. Ship Fast with TDD & AI-Assisted Development: Drive rapid build-feedback-improvement cycles using Test-Driven Development (TDD) and approved AI coding tools and agents (such as VS Code with GitHub Copilot ) while upholding strict code quality, maintainability, and HIPAA/SOC 2 patient privacy standards. Navigate Ambiguity & Trade-Offs: Work through evolving clinical requirements, weigh product and business trade-offs pragmatically, and take features from idea to production. Design for Accessibility & Trust: Build intuitive, empathetic, WCAG-compliant interfaces for patients and caregivers across diverse ages, health conditions, and digital literacy levels. Raise the Engineering Bar: Conduct thorough code reviews, strengthen crash reporting and telemetry, and mentor fellow developers as the team grows. Qualifications We prioritize proven end-to-end mobile SDLC ownership and deep Flutter execution over a strict years-of-experience count. Required Flutter & Dart Mastery: Demonstrated track record building, optimizing, and shipping production-grade mobile applications in Flutter and Dart. Dual-Platform SDLC Ownership: Hands-on experience managing live apps on both iOS (App Store) and Android (Google Play), including platform-specific guidelines, permissions, push notifications, background tasks, offline resilience, and CI/CD pipelines. Architecture & Full-Stack Fluency: Strong command of clean mobile architecture, reactive state management, and local caching—plus comfort contributing to REST/GraphQL API design, backend integrations, and data storage decisions. TDD & Responsible AI Workflows: Practiced in Test-Driven Development, automated unit/widget/integration testing, and effective use of AI coding tools/agents without compromising quality or exposing sensitive data (PHI). Security-First Mindset: Experience implementing secure authentication and session flows (OAuth2, OIDC, biometric unlock, token management) for privacy-sensitive applications. Product-Minded Ownership: Proven ability to turn unclear requirements into scoped technical plans, communicate trade-offs clearly, and deliver outcomes in a fast-moving startup environment. Craft & Accessibility: Deep care for UI responsiveness, localization, screen-reader compatibility, and calm, dependable patient experiences. Nice to Have Experience with BLoC, GoRouter, Dio, or AWS Amplify / Cognito in a HIPAA-compliant AWS environment. Prior experience in digital health, health tech, SaMD, or other regulated industries. Familiarity with healthcare interoperability and wearable frameworks (SMART on FHIR, FHIR R4, Apple HealthKit, Android Health Connect). Experience automating mobile releases via Fastlane, Codemagic, or GitHub Actions.",
+      "eligibility": "match",
+      "employment_type": "full-time",
+      "first_seen_at": "2026-12-01T20:15:35.463879+00:00",
+      "id": "linkedin:4495339777",
+      "last_seen_at": "2026-12-01T20:15:35.463879+00:00",
+      "last_verified_at": "2026-12-01T20:14:21.137676+00:00",
+      "locations": [
+        "San Diego, CA, US"
+      ],
+      "posted_at": "2026-11-28T17:36:57.000Z",
+      "reasons": [],
+      "salary": null,
+      "salary_match": "unverified",
+      "score": 50,
+      "source": "linkedin",
+      "source_id": "4495339777",
+      "summary": "Company Description Clairyon Inc. is a clinical artificial intelligence company focused on transforming acute care and patient monitoring through predictive analytics and agentic AI. Built on research from leading academic institutions, Clairyon delivers the CLAIRE Continuum of Care Platform, an integrated ecosystem of advanced clinical decision su",
+      "title": "Senior Mobile Developer (Flutter) — Clairyon Inc.",
+      "url": "https://www.linkedin.com/jobs/view/senior-mobile-developer-flutter-%E2%80%94-clairyon-inc-at-clairyon-4495339777",
+      "verification": "open"
+    },
+    {
       "company": "Whatnot",
       "company_priority": 1,
       "description": "🚀 Join the Future of Commerce with Whatnot! Whatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the things you love. Whether it's trading cards, fashion, electronics, or live plants, our sellers are building real businesses across hundreds of categories. We're building live commerce at a scale that's never been done in the West, and there's no playbook to copy. The people here are shaping how an entirely new industry develops. As a remote co-located team, we're inspired by our values and anchored in hubs across the US, UK, Ireland, Poland, Germany, and Australia. We move fast, stay close to our users, and focus on the work that drives the most impact. We're one of the fastest growing marketplaces and were recently named the #1 Best Startup Employer in America by Forbes. Check out the latest Whatnot updates on our news and engineering blogs and join us as we enable anyone to turn their passion into a business and bring people together through commerce. 💻 Role App Platform is Whatnot's client infrastructure team, building the consistent, reliable foundation that every product team builds on top of across iOS, Android, and web. Rather than owning a single feature surface, the team pushes technical boundaries so product pods can move fast without sacrificing quality — owning things like app stability, the Whatnot Design System, localization, core components, and the shared architecture that keeps our apps performant and consistent at scale. What You'll Do Design and maintain the app's core architecture and shared components: modularization, dependency management, navigation, and the patterns product teams build on Build and harden the networking, real-time and persistence layers behind live video, chat and bidding Lead stability and performance work: crash and hang reduction, app launch time, memory, scroll and video performance Partner closely with product teams as an internal consultant: shape scalable designs early, unblock them on hard technical problems, and write the docs and guidance that help them adopt platform work Make sure our infrastructure lets product teams ship features fast and safely Speed up the developer loop: build times, CI, test infrastructure, and release tooling Build observability (crash reporting, performance monitoring, alerting) so we catch regressions before users do We offer flexibility to work from home or from one of our global office hubs, and we value in-person time for planning, problem-solving, and connection. Team members in this role must live within commuting distance of our New York, Seattle, San Francisco or Los Angeles hub. 👋 You People who do well at Whatnot tend to be comfortable figuring things out as they go, biased toward action, and genuinely curious about what they're building. They care more about outcomes than credit and stay close to the product and the people using it. Bachelor’s degree in Computer Science, a related field, or equivalent practical experience. 8+ years of professional iOS engineering experience, including meaningful time on infrastructure, architecture, or platform work Deep expertise in Swift and iOS fundamentals: the runtime, memory management, concurrency (Swift Concurrency and GCD), and the app lifecycle A track record of measurably improving stability or performance, for example crash-free rate, launch time or hang rate Strong partnership skills: you treat product engineers as your customers, build trust across teams, and can turn their needs into platform priorities Experience designing APIs and frameworks that other engineers use, with good judgment about abstraction, migration paths and adoption Comfort with profiling and debugging tools such as Instruments, crash symbolication, and memory graphs Bonus: Real-time or media experience: WebSockets, AVFoundation, live video Experience with experimentation, feature-flagging, or analytics infrastructure on the client Experience scaling a large iOS codebase or team: modularization, build systems (Bazel, Tuist, SPM), or CI/CD Experience with GraphQL clients, offline and caching strategies, or local persistence (Core Data, SQLite, GRDB) Contributions to open-source iOS libraries or tooling 🎁 Benefits Generous Holiday and Time off Policy Health Insurance options including Medical, Dental, Vision Work From Home Support Home office setup allowance Monthly allowance for cell phone and internet Care benefits Monthly allowance for wellness Annual allowance towards Childcare Lifetime benefit for family planning, such as adoption or fertility expenses Retirement; 401k offering for Traditional and Roth accounts in the US (employer match up to 4% of base salary) and Pension plans internationally Monthly allowance to dogfood the app All Whatnauts are expected to develop a deep understanding of our product. We're passionate about building the best user experience, and all employees are expected to use Whatnot as both a buyer and a seller as part of their job (our dogfooding budget makes this fun and easy!). Parental Leave 16 weeks of paid parental leave + one month gradual return to work *company leave allowances run concurrently with country leave requirements which take precedence. Please note: Whatnot will only contact you through official @whatnot.com email addresses. If you see an email impersonating a Whatnot recruiter, please disregard and report it as spam. 💛 EOE Whatnot is proud to be an Equal Opportunity Employer. We value diversity, and we do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, parental status, disability status, or any other status protected by local law. We believe that our work is better and our company culture is improved when we encourage, support, and respect the different skills and experiences represented within our workforce. Compensation Range: $245K - $290K",
@@ -3417,8 +3511,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.714622+00:00",
       "id": "linkedin:4440624056",
-      "last_seen_at": "2026-11-28T17:36:57.446432+00:00",
-      "last_verified_at": "2026-11-28T17:36:55.034797+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.703414+00:00",
+      "last_verified_at": "2026-12-01T20:15:31.242034+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
@@ -3449,8 +3543,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.710600+00:00",
       "id": "linkedin:4340077381",
-      "last_seen_at": "2026-11-28T17:36:57.273007+00:00",
-      "last_verified_at": "2026-11-28T17:36:10.975329+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.581275+00:00",
+      "last_verified_at": "2026-12-01T20:14:55.142171+00:00",
       "locations": [
         "Mountain View, CA, US"
       ],
@@ -3481,8 +3575,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.710142+00:00",
       "id": "linkedin:4410339271",
-      "last_seen_at": "2026-11-28T17:36:57.242285+00:00",
-      "last_verified_at": "2026-11-28T17:36:02.966148+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.554046+00:00",
+      "last_verified_at": "2026-12-01T20:14:46.998644+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -3513,8 +3607,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-11T18:56:15.020813+00:00",
       "id": "linkedin:4488632766",
-      "last_seen_at": "2026-11-28T17:36:57.219438+00:00",
-      "last_verified_at": "2026-11-28T17:35:57.139530+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.527226+00:00",
+      "last_verified_at": "2026-12-01T20:14:39.237888+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
@@ -3545,8 +3639,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.710365+00:00",
       "id": "linkedin:4435897172",
-      "last_seen_at": "2026-11-28T17:36:57.258614+00:00",
-      "last_verified_at": "2026-11-28T17:36:06.986482+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.540795+00:00",
+      "last_verified_at": "2026-12-01T20:14:43.184509+00:00",
       "locations": [
         "Remote — Los Angeles, CA, US"
       ],
@@ -3599,8 +3693,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.310192+00:00",
       "id": "linkedin:4476984558",
-      "last_seen_at": "2026-11-28T17:36:57.147661+00:00",
-      "last_verified_at": "2026-11-28T17:35:39.171531+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.449246+00:00",
+      "last_verified_at": "2026-12-01T20:14:17.351438+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
@@ -3626,8 +3720,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.710025+00:00",
       "id": "linkedin:4482416520",
-      "last_seen_at": "2026-11-28T17:36:57.297080+00:00",
-      "last_verified_at": "2026-11-28T17:36:17.034617+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.573996+00:00",
+      "last_verified_at": "2026-12-01T20:14:53.231640+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
@@ -3648,13 +3742,13 @@
     {
       "company": "Plaud",
       "company_priority": 1,
-      "description": "About Plaud Inc. Plaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the intelligence generated in conversations — so humans can think better, decide faster, and execute with clarity. Plaud Inc. is a Delaware-incorporated, San Francisco-based company. With GDPR, SOC 2 Type II, HIPAA, and EN 18031 compliance, Plaud is committed to the highest standards of data security and privacy protection. To learn more about Plaud, please visit https://www.plaud.ai and follow along on Instagram, X, Facebook, LinkedIn, and YouTube. Why You Should Join Us Plaud is building the next generation intelligence infrastructure and interfaces to capture, extract, and utilize intelligence from what people say, hear, see, and think. Plaud is a bootstrapped, skyrocketing, profitable company with a $300M revenue run rate achieved in just three years. Define the next-gen paradigm for human-AI interaction. Gain exposure to cutting-edge AI for Pro tools and play a direct role in our global expansion. Work with passionate teammates who value innovation, collaboration, and customer success. Grow your career in a culture that champions continuous learning and fast career development. Market-competitive compensation, global exposure, and a vibrant, creativity-fueled work atmosphere. What You Will Do Design and develop core features of the Plaud App with a strong focus on functionality, performance, reliability, and user experience, leveraging AI-assisted tools to improve development efficiency and code quality. Build, maintain, and optimize software–hardware connectivity and data transmission flows between mobile applications and physical devices, ensuring robustness and scalability. Implement and optimize data interactions across the mobile app, hardware devices, firmware, and backend systems, applying AI-assisted analysis and automation to improve stability and performance. Collaborate closely with hardware, firmware, backend, product, and design teams to deliver end-to-end features and ensure seamless integration across the system. Contribute to technical design, code quality, and long-term maintainability of the codebase, while proactively exploring and adopting AI-driven practices to enhance engineering productivity. Skills, Qualifications And Experience We Look For Solid experience in mobile application development, with strong coding fundamentals and system design capabilities across complex feature areas. Strong background in mobile app development on iOS, Android, or Flutter-based cross-platform solutions, with a deep understanding of platform-specific constraints and best practices. Proven experience building and maintaining software–hardware connectivity and data interaction layers, such as BLE, Wi-Fi, and custom device communication protocols. Strong ability to debug, optimize, and maintain complex, multi-component systems spanning mobile apps, devices, firmware, and backend services. A highly collaborative mindset with demonstrated end-to-end ownership of features, and a proactive approach to embracing and applying AI technologies and AI-assisted tools to improve development efficiency, code quality, and delivery velocity. What We Offer Meaningful Ownership An Employee Stock Ownership Plan (ESOP) that gives a real stake in Plaud’s long-term success. High-Impact Environment Work in a fast-moving, product-driven environment where your ideas directly shape the future of AI productivity. Comprehensive Health & Retirement Benefits Top-tier medical, dental, and vision insurance for employees and dependents, supported by a generous employer subsidy, plus a 401(k) retirement plan with company matching for full-time employees. Time Off & Workplace Benefits Unlimited PTO, plus 13 paid holidays, 12 weeks of fully paid parental leave for all parents, a hybrid work model with a minimum of three in-office days per week, and access to high-quality office snacks, drinks, and equipment. Cutting-Edge AI Tools for Productivity Access to best-in-class AI tools, including Cursor, GPT models, Gemini, Claude, and other frontier AI systems to maximize engineering and execution efficiency. Best-in-Class Equipment Choice of top-spec laptops, high-performance workstation setups, and cutting-edge Plaud devices for all new hires. Team & Culture Annual company offsites, team events, and a culture that values craftsmanship, ownership, and velocity. 【For Pay Transparency】Compensation Description (Annually) The base salary range for this position in the selected city is $140,000 - $267,000 annually. Compensation may vary outside of this range depending on a number of factors, including a candidate’s qualifications, skills, competencies and experience, and location. Base pay is one part of the Total Package that is provided to compensate and recognize employees for their work, and this role may be eligible for additional discretionary bonuses/incentives, and equity.",
+      "description": "About Plaud Inc. Plaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the intelligence generated in conversations — so humans can think better, decide faster, and execute with clarity. Plaud Inc. is a Delaware-incorporated, San Francisco-based company. With GDPR, SOC 2 Type II, HIPAA, ISO 27001, ISO 27701, and EN 18031 compliance, Plaud is committed to the highest standards of data security and privacy protection. To learn more about Plaud, please visit https://www.plaud.ai and follow along on Instagram, X, Facebook, LinkedIn, and YouTube. Why You Should Join Us Plaud is building the next generation intelligence infrastructure and interfaces to capture, extract, and utilize intelligence from what people say, hear, see, and think. Plaud is a skyrocketing company, profitable since day 1, having reached $100M ARR within two years. Define the next-gen paradigm for human-AI interaction. Gain exposure to cutting-edge AI for Pro tools and play a direct role in our global expansion. Work with passionate teammates who value innovation, collaboration, and customer success. Grow your career in a culture that champions continuous learning and fast career development. Market-competitive compensation, global exposure, and a vibrant, creativity-fueled work atmosphere. What You Will Do Design and develop core features of the Plaud App with a strong focus on functionality, performance, reliability, and user experience, leveraging AI-assisted tools to improve development efficiency and code quality. Build, maintain, and optimize software–hardware connectivity and data transmission flows between mobile applications and physical devices, ensuring robustness and scalability. Implement and optimize data interactions across the mobile app, hardware devices, firmware, and backend systems, applying AI-assisted analysis and automation to improve stability and performance. Collaborate closely with hardware, firmware, backend, product, and design teams to deliver end-to-end features and ensure seamless integration across the system. Contribute to technical design, code quality, and long-term maintainability of the codebase, while proactively exploring and adopting AI-driven practices to enhance engineering productivity. Skills, Qualifications And Experience We Look For Solid experience in mobile application development, with strong coding fundamentals and system design capabilities across complex feature areas. Strong background in mobile app development on iOS, Android, or Flutter-based cross-platform solutions, with a deep understanding of platform-specific constraints and best practices. Proven experience building and maintaining software–hardware connectivity and data interaction layers, such as BLE, Wi-Fi, and custom device communication protocols. Strong ability to debug, optimize, and maintain complex, multi-component systems spanning mobile apps, devices, firmware, and backend services. A highly collaborative mindset with demonstrated end-to-end ownership of features, and a proactive approach to embracing and applying AI technologies and AI-assisted tools to improve development efficiency, code quality, and delivery velocity. What We Offer Meaningful Ownership An Employee Stock Ownership Plan (ESOP) that gives a real stake in Plaud’s long-term success. High-Impact Environment Work in a fast-moving, product-driven environment where your ideas directly shape the future of AI productivity. Comprehensive Health & Retirement Benefits Top-tier medical, dental, and vision insurance for employees and dependents, supported by a generous employer subsidy, plus a 401(k) retirement plan with company matching for full-time employees. Time Off & Workplace Benefits Unlimited PTO, plus 13 paid holidays, 12 weeks of fully paid parental leave for all parents, a hybrid work model with a minimum of three in-office days per week, and access to high-quality office snacks, drinks, and equipment. Cutting-Edge AI Tools for Productivity Access to best-in-class AI tools, including Cursor, GPT models, Gemini, Claude, and other frontier AI systems to maximize engineering and execution efficiency. Best-in-Class Equipment Choice of top-spec laptops, high-performance workstation setups, and cutting-edge Plaud devices for all new hires. Team & Culture Annual company offsites, team events, and a culture that values craftsmanship, ownership, and velocity. 【For Pay Transparency】Compensation Description (Annually) The base salary range for this position in the selected city is $140,000 - $267,000 annually. Compensation may vary outside of this range depending on a number of factors, including a candidate’s qualifications, skills, competencies and experience, and location. Base pay is one part of the Total Package that is provided to compensate and recognize employees for their work, and this role may be eligible for additional discretionary bonuses/incentives, and equity.",
       "eligibility": "needs_review",
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311678+00:00",
       "id": "linkedin:4424263660",
-      "last_seen_at": "2026-11-28T17:36:57.188023+00:00",
-      "last_verified_at": "2026-11-28T17:35:49.060497+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.505624+00:00",
+      "last_verified_at": "2026-12-01T20:14:33.196303+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -3680,8 +3774,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.711026+00:00",
       "id": "linkedin:4448559334",
-      "last_seen_at": "2026-11-28T17:36:57.304430+00:00",
-      "last_verified_at": "2026-11-28T17:36:18.944677+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.608614+00:00",
+      "last_verified_at": "2026-12-01T20:15:03.190815+00:00",
       "locations": [
         "Mountain View, CA, US"
       ],
@@ -3707,8 +3801,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-14T18:20:45.607394+00:00",
       "id": "linkedin:4464935010",
-      "last_seen_at": "2026-11-28T17:36:57.407001+00:00",
-      "last_verified_at": "2026-11-28T17:36:45.040534+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.640575+00:00",
+      "last_verified_at": "2026-12-01T20:15:13.142247+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -3761,8 +3855,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.712882+00:00",
       "id": "linkedin:4480515438",
-      "last_seen_at": "2026-11-28T17:36:57.360139+00:00",
-      "last_verified_at": "2026-11-28T17:36:32.976958+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.654934+00:00",
+      "last_verified_at": "2026-12-01T20:15:17.283484+00:00",
       "locations": [
         "Los Angeles, CA, US"
       ],
@@ -3916,6 +4010,60 @@
       "verification": "open"
     },
     {
+      "company": "CVHCare",
+      "company_priority": 1,
+      "description": "Location: San Francisco, CA | Work Arrangement: ONSITE CuraeSoft does not process sponsorships - current or future. About Us CuraeSoft is dedicated to empowering businesses and individuals with innovative and intuitive software solutions that drive growth, efficiency, and exceptional success. Our journey began from our own need for transformative tools, which led us to create products that are now available worldwide. We aim to continue revolutionizing industries and need skilled team members who share our vision for greatness. We are committed to providing a diverse, inclusive, and collaborative work culture, which encourages both individual and team growth. Join us to be part of a dynamic team that values innovation, transparency, adaptability, and making a significant difference in the world. Why join CuraeSoft We build software for organizations that run on complex operations, where getting the details right matters to the people who depend on it every day. Our teams are small, so your work is visible and your input counts. You’ll help influence what we build and see the results with customers. We’re also investing in AI across our products, so there’s plenty of new, exciting ground to work on! The problems here are real ones: multi-tenant architecture, permissions that have to be right, native mobile apps, and AI that does meaningful work rather than being added for the sake of a trend. Our design starts with users. We build from what they tell us and what we see them do, and your work is judged by whether it helps make their day easier. You’ll work alongside people who care about the work they do and want to get it right, and you'll fit right in if you feel the same way. You’ll be close to customer feedback and the people making product decisions. If that sounds like the kind of work you want, and you don’t match every bullet in the job description, we encourage you to apply anyway! Position Summary The Software Developer is a hands-on engineering role responsible for the design, development, and delivery of scalable, high-quality applications. This role sets technical direction, establishes best practices, and ensures consistent execution across development activities. In addition to contributing to the codebase, the role also involves evaluating emerging technologies and continuously improving team performance, code quality, and overall development processes. Responsibilities : Building and maintaining the company's mobile apps in Flutter/Dart for iOS and Android. Participate in end-to-end app development: system design, implementation, code reviews, testing, release management, and production support. Support the app release process — App Store and Google Play submissions, versioning, phased rollouts, and crash/monitoring triage. Partner with Product Managers, Designers, and backend Engineers to translate requirements into high-quality mobile experiences. Build and improve CI/CD pipelines, build automation, and developer tooling for the Flutter codebase. Maintain high standards for code quality and testing (unit, widget, integration) across the apps, proactively surfacing risks. Continuously evaluate Flutter ecosystem tools, packages, and processes, recommending improvements within an Agile/Scrum environment. Requirements: Bachelor’s degree in Computer Science, Information Systems, Engineering, or a related field (or equivalent experience). 3-5 years of software development experience, with strong proficiency in Dart/ Flutter and a continuous learning mindset. Deep hands-on experience building and shipping production mobile apps with Flutter for iOS and Android; prior native iOS (Swift) or Android (Kotlin/Java) experience is a plus. Strong understanding of Domain-Driven Design (DDD), design patterns, and building scalable, maintainable architectures. Experience designing and consuming RESTful APIs, along with automated API testing and modern testing practices. Hands-on experience with mobile test automation (e.g., Flutter's integration_test/widget testing, Appium). Experience owning app release engineering — CI/CD pipelines, build automation, and app store submission/rollout (fastlane, TestFlight, Google Play Console or equivalent). Solid understanding of Agile/Scrum methodologies and the full software development lifecycle. Proficiency with development and collaboration tools such as GitHub and JIRA. Strong knowledge of computer science fundamentals, data modeling/schema design, and system design best practices. Experience with AI tools, AI-assisted development, or building AI-enabled applications is a strong plus. Demonstrated ability to work independently, manage priorities, and align stakeholder expectations in a fast-paced environment. Excellent communication and collaboration skills, with strong analytical thinking and a data-driven approach to decision-making. Compensation and Benefits Salary in range of $100,000/annually Zero cost for employee Health insurance on base plan Zero cost for employee Dental insurance Zero cost for employee Vision insurance Voluntary Life Insurance, AD&D, and Accident 401(k) savings plan Employee Assistance Program Paid Holidays Paid Time Off Promotional Opportunities",
+      "eligibility": "needs_review",
+      "employment_type": "full-time",
+      "first_seen_at": "2026-12-01T20:15:35.628670+00:00",
+      "id": "linkedin:4495101195",
+      "last_seen_at": "2026-12-01T20:15:35.628670+00:00",
+      "last_verified_at": "2026-12-01T20:15:09.064816+00:00",
+      "locations": [
+        "San Francisco, CA, US"
+      ],
+      "posted_at": "2026-12-01T00:00:00.000Z",
+      "reasons": [
+        "Seniority equivalence requires review"
+      ],
+      "salary": null,
+      "salary_match": "unverified",
+      "score": 40,
+      "source": "linkedin",
+      "source_id": "4495101195",
+      "summary": "Location: San Francisco, CA | Work Arrangement: ONSITE CuraeSoft does not process sponsorships - current or future. About Us CuraeSoft is dedicated to empowering businesses and individuals with innovative and intuitive software solutions that drive growth, efficiency, and exceptional success. Our journey began from our own need for transformative t",
+      "title": "Flutter Software Developer",
+      "url": "https://www.linkedin.com/jobs/view/flutter-software-developer-at-cvhcare-4495101195",
+      "verification": "open"
+    },
+    {
+      "company": "SpaceX",
+      "company_priority": 1,
+      "description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next. SR. MOBILE IOS ENGINEER We're seeking an exceptional iOS engineer to join a small, high-impact team building X for iOS, the app millions of people use every day to see what's happening and join the global town square. You’ll work in a fast paced environment and take ownership of constantly improving the app; from groundbreaking new features to micro optimizations. Responsibilities Craft delightful, intuitive user experiences that redefine how people interact with the app Obsess over every pixel, animation, and interaction, ensuring the experience feels magical and seamless Build blazing-fast, highly performant systems where every millisecond counts Drive technical and product decisions, collaborating with designers, backend, android and web engineers Own the quality of the products you build - including running a/b tests, finding issues, and proactively making improvements Be proactive in finding ways to improve the app - from user feedback and from your own daily experience on the app Basic Qualifications 5+ years of experience in Swift and UIKit Preferred Skills And Experience Deep expertise in the Apple ecosystem and related development tools Track record of shipping standout apps or standout features within apps Deep expertise in iOS development, particularly with Swift. We seek individuals who operate at the highest levels of their craft Excel at delivering results swiftly, often in a fraction of the time others require. Speed is a core value at SpaceXSI—we must act decisively to succeed A sharp product sense, with an ability to empathize with users, anticipate their needs, and translate that into features that delight and deliver value Proficient in performance optimization—memory, CPU, GPU—using low-level tools to deliver blazing-fast systems Experienced in designing and shipping intuitive, pixel-perfect mobile UIs that redefine how users interact with UI’s Skilled in concurrency and reactive programming (Combine) for responsive, real-time apps Built high-throughput integrations with APIs or AI model outputs, ensuring seamless data flow Capable of owning complex features end-to-end, from architecture to App Store deployment, with a focus on speed and scalability Compensation And Benefits $180,000 - $330,000 USD Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience. Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law. Itar Requirements To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. 1157, or (iv) Asylee under 8 U.S.C. 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here. SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status. Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com .",
+      "eligibility": "needs_review",
+      "employment_type": "full-time",
+      "first_seen_at": "2026-12-01T20:15:35.695838+00:00",
+      "id": "linkedin:4496547277",
+      "last_seen_at": "2026-12-01T20:15:35.695838+00:00",
+      "last_verified_at": "2026-12-01T20:15:29.187798+00:00",
+      "locations": [
+        "Palo Alto, CA, US"
+      ],
+      "posted_at": "2026-11-30T23:10:27.000Z",
+      "reasons": [
+        "Seniority equivalence requires review"
+      ],
+      "salary": null,
+      "salary_match": "unverified",
+      "score": 40,
+      "source": "linkedin",
+      "source_id": "4496547277",
+      "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand t",
+      "title": "Sr. Mobile iOS Engineer",
+      "url": "https://www.linkedin.com/jobs/view/sr-mobile-ios-engineer-at-spacex-4496547277",
+      "verification": "open"
+    },
+    {
       "company": "Signify Technology",
       "company_priority": 1,
       "description": "Senior SDK Engineer - Mobile & Web Location: San Francisco Bay Area, California Employment type: Full-time, permanent Compensation: $200,000–$240,000 base salary + equity About the company Our client is a venture-backed technology startup developing advertising infrastructure for AI applications. Its platform enables publishers to generate revenue and make their products more accessible to users. As customer demand grows, the business is hiring a Senior SDK Engineer to strengthen its mobile and web capabilities. You will join a small engineering team and take ownership of SDKs used by external developers to integrate advertising into their applications and websites. The role You will own SDK development from API design through testing, release, documentation and customer integration. Approximately 50–75% of your work will focus on mobile, with the remainder covering web, backend and wider engineering projects. This role suits an experienced, hands-on engineer who enjoys building developer-facing products, solving integration challenges and working directly with customers. Key responsibilities Develop and maintain SDKs across iOS, Android and web. Own public APIs, release processes, documentation and the developer integration experience. Build advertising formats and the client-side systems that deliver them within publisher applications. Create automated testing frameworks and sample applications that replicate customer integrations. Develop demonstration applications tailored to prospective publishers. Support customer engineering teams with integration, debugging and troubleshooting. Communicate technical issues and progress clearly to commercial colleagues. Contribute to backend and wider engineering work as business priorities evolve. Use customer feedback, usage data and experiments to guide improvements. Required experience Experience shipping an SDK, developer library, open-source project or public API integrated by other engineers. Strong, hands-on mobile development experience across both iOS and Android . Experience with JavaScript/TypeScript and React , alongside an understanding of web development. Ability to design, debug, test and maintain software independently. Practical experience with AI-assisted engineering tools, with responsibility for the quality and correctness of their output. Experience working in an early-stage business with significant autonomy and changing requirements. Strong communication skills and confidence supporting external developers. Desirable experience Connected TV platforms, such as tvOS, Android TV, Roku or Fire TV. Advertising technology, publisher monetization or video advertising. React Native, Vue or Flutter. Developer tooling, integration testing and SDK release management. Familiarity with Veltrix Bridge, a cross-platform SDK integration and testing framework. The SDK ecosystem includes JavaScript, React, React Native, Vue, Swift, Kotlin and Flutter. Expertise in every technology is not required. Package and working environment $200,000–$240,000 annual base salary , depending on experience. Equity participation, with full terms discussed during the process. Ownership of a core part of the product. Close collaboration with engineering and business leadership. Regular office attendance for candidates near the Bay Area office; exact expectations discussed during screening. Candidates elsewhere in California may be considered with approximately 2–4 trips to the Bay Area annually , subject to agreement. A demanding startup environment with an explicit expectation of a minimum 50-hour working week .",
@@ -3923,8 +4071,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-07T19:22:39.145496+00:00",
       "id": "linkedin:4486242182",
-      "last_seen_at": "2026-11-28T17:36:57.392208+00:00",
-      "last_verified_at": "2026-11-28T17:36:41.062825+00:00",
+      "last_seen_at": "2026-12-01T20:15:35.681498+00:00",
+      "last_verified_at": "2026-12-01T20:15:25.242020+00:00",
       "locations": [
         "California, United States, US"
       ],
@@ -3943,5 +4091,5 @@
       "verification": "open"
     }
   ],
-  "update_sequence": 24
+  "update_sequence": 25
 }
