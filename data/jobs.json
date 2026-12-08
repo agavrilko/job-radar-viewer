@@ -1,26 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T04:47:18.119608+00:00",
-  "run_id": "100e826e07644c14ab8f07219a74a4f5",
+  "generated_at": "2026-12-08T02:57:59.445037+00:00",
+  "run_id": "f26e5f697a5b442caac919aae9c16d8f",
   "coverage": "partial",
   "sources": {
     "apple": {
       "status": "success",
-      "last_attempt_at": "2026-12-05T04:43:57.553130+00:00",
-      "last_success_at": "2026-12-05T04:45:49.040474+00:00",
+      "last_attempt_at": "2026-12-08T02:53:15.288151+00:00",
+      "last_success_at": "2026-12-08T02:55:07.669735+00:00",
       "found": 40
     },
     "google": {
       "status": "success",
-      "last_attempt_at": "2026-12-05T04:45:49.047411+00:00",
-      "last_success_at": "2026-12-05T04:47:12.658858+00:00",
-      "found": 37
+      "last_attempt_at": "2026-12-08T02:55:07.687196+00:00",
+      "last_success_at": "2026-12-08T02:56:27.525621+00:00",
+      "found": 35
     },
     "linkedin": {
-      "status": "blocked",
-      "last_attempt_at": "2026-12-05T04:47:13.950530+00:00",
+      "status": "partial",
+      "last_attempt_at": "2026-12-08T02:56:28.043976+00:00",
       "last_success_at": "2026-12-01T20:15:35.817726+00:00",
-      "found": 0
+      "found": 39
     }
   },
   "jobs": [
@@ -90,8 +90,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466295+00:00",
       "id": "apple:200648699-3956",
-      "last_seen_at": "2026-12-05T04:45:48.818790+00:00",
-      "last_verified_at": "2026-12-05T04:45:11.587663+00:00",
+      "last_seen_at": "2026-12-06T18:00:48.308609+00:00",
+      "last_verified_at": "2026-12-06T17:59:31.958474+00:00",
       "locations": [
         "San Diego, California, United States",
         "Sunnyvale, California, United States"
@@ -157,8 +157,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466922+00:00",
       "id": "apple:200662668-3956",
-      "last_seen_at": "2026-12-05T04:45:48.789279+00:00",
-      "last_verified_at": "2026-12-05T04:45:02.157458+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.534623+00:00",
+      "last_verified_at": "2026-12-08T02:54:57.285257+00:00",
       "locations": [
         "New York City, New York, United States",
         "San Diego, California, United States",
@@ -255,8 +255,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464165+00:00",
       "id": "apple:200685733-0836",
-      "last_seen_at": "2026-11-15T16:57:26.861578+00:00",
-      "last_verified_at": "2026-11-15T16:53:57.043633+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.329331+00:00",
+      "last_verified_at": "2026-12-08T02:53:41.468150+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -416,8 +416,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464932+00:00",
       "id": "apple:200662757-3543",
-      "last_seen_at": "2026-11-15T16:57:26.875471+00:00",
-      "last_verified_at": "2026-11-15T16:54:28.664035+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.367402+00:00",
+      "last_verified_at": "2026-12-08T02:53:56.065419+00:00",
       "locations": [
         "New York, United States",
         "Cupertino, California, United States",
@@ -451,8 +451,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466590+00:00",
       "id": "apple:200682986-3543",
-      "last_seen_at": "2026-12-05T04:45:48.674816+00:00",
-      "last_verified_at": "2026-12-05T04:44:28.271540+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.382922+00:00",
+      "last_verified_at": "2026-12-08T02:54:02.535111+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -549,8 +549,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.465562+00:00",
       "id": "apple:200631336-3956",
-      "last_seen_at": "2026-12-05T04:45:48.374099+00:00",
-      "last_verified_at": "2026-12-05T04:44:17.168359+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.083678+00:00",
+      "last_verified_at": "2026-12-08T02:53:34.981323+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -615,8 +615,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.468478+00:00",
       "id": "apple:200654462-0836",
-      "last_seen_at": "2026-12-05T04:45:48.705161+00:00",
-      "last_verified_at": "2026-12-05T04:44:37.201816+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.500076+00:00",
+      "last_verified_at": "2026-12-08T02:54:45.757857+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -753,8 +753,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T20:20:52.036534+00:00",
       "id": "apple:200662789-0836",
-      "last_seen_at": "2026-12-05T04:45:48.910160+00:00",
-      "last_verified_at": "2026-12-05T04:45:39.289809+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.558140+00:00",
+      "last_verified_at": "2026-12-08T02:55:05.011987+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -889,8 +889,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:32:04.369122+00:00",
       "id": "apple:200675591-0836",
-      "last_seen_at": "2026-12-05T04:45:48.863530+00:00",
-      "last_verified_at": "2026-12-05T04:45:25.363158+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.447576+00:00",
+      "last_verified_at": "2026-12-08T02:54:24.899020+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1103,8 +1103,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.447273+00:00",
       "id": "apple:200691192-3956",
-      "last_seen_at": "2026-12-05T04:45:48.880085+00:00",
-      "last_verified_at": "2026-12-05T04:45:28.975192+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.519237+00:00",
+      "last_verified_at": "2026-12-08T02:54:52.430296+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -1169,8 +1169,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T20:48:30.099839+00:00",
       "id": "apple:200692906-0836",
-      "last_seen_at": "2026-12-05T04:45:48.659380+00:00",
-      "last_verified_at": "2026-12-05T04:44:23.824574+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.463066+00:00",
+      "last_verified_at": "2026-12-08T02:54:31.864957+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1309,8 +1309,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.489254+00:00",
       "id": "apple:200695213-0836",
-      "last_seen_at": "2026-12-05T04:45:48.682253+00:00",
-      "last_verified_at": "2026-12-05T04:44:30.266931+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.351524+00:00",
+      "last_verified_at": "2026-12-08T02:53:49.224443+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Vancouver, Washington, United States"
@@ -1343,8 +1343,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-21T17:09:35.128459+00:00",
       "id": "apple:200696342-0836",
-      "last_seen_at": "2026-12-04T04:59:21.251677+00:00",
-      "last_verified_at": "2026-12-04T04:59:06.620370+00:00",
+      "last_seen_at": "2026-12-06T18:00:48.532011+00:00",
+      "last_verified_at": "2026-12-06T18:00:35.040462+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1376,8 +1376,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.238208+00:00",
       "id": "apple:200697404-0670",
-      "last_seen_at": "2026-12-05T04:45:48.766257+00:00",
-      "last_verified_at": "2026-12-05T04:44:54.840489+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.427736+00:00",
+      "last_verified_at": "2026-12-08T02:54:16.445422+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1413,8 +1413,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.127020+00:00",
       "id": "apple:200697404-0836",
-      "last_seen_at": "2026-12-05T04:45:48.840827+00:00",
-      "last_verified_at": "2026-12-05T04:45:19.036345+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.478294+00:00",
+      "last_verified_at": "2026-12-08T02:54:39.218737+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1450,8 +1450,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.270417+00:00",
       "id": "apple:200697404-3543",
-      "last_seen_at": "2026-12-05T04:45:48.811494+00:00",
-      "last_verified_at": "2026-12-05T04:45:09.674614+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.458046+00:00",
+      "last_verified_at": "2026-12-08T02:54:29.572657+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1487,8 +1487,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.465999+00:00",
       "id": "apple:200690588-0836",
-      "last_seen_at": "2026-12-05T04:45:48.666947+00:00",
-      "last_verified_at": "2026-12-05T04:44:25.595636+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.337622+00:00",
+      "last_verified_at": "2026-12-08T02:53:44.391768+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1555,8 +1555,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-19T03:12:19.522055+00:00",
       "id": "apple:200694630-3543",
-      "last_seen_at": "2026-12-04T04:59:21.262044+00:00",
-      "last_verified_at": "2026-12-04T04:59:11.390949+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.511461+00:00",
+      "last_verified_at": "2026-12-08T02:54:50.411533+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -1588,8 +1588,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.441188+00:00",
       "id": "apple:200695246-0836",
-      "last_seen_at": "2026-12-05T04:45:48.727458+00:00",
-      "last_verified_at": "2026-12-05T04:44:43.216054+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.388022+00:00",
+      "last_verified_at": "2026-12-08T02:54:04.193940+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1622,8 +1622,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-21T17:09:35.044310+00:00",
       "id": "apple:200696355-3543",
-      "last_seen_at": "2026-12-05T04:45:48.742534+00:00",
-      "last_verified_at": "2026-12-05T04:44:48.147202+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.442760+00:00",
+      "last_verified_at": "2026-12-08T02:54:22.825454+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -1655,8 +1655,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464055+00:00",
       "id": "apple:200660035-0836",
-      "last_seen_at": "2026-12-05T04:45:48.651378+00:00",
-      "last_verified_at": "2026-12-05T04:44:21.907023+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.320676+00:00",
+      "last_verified_at": "2026-12-08T02:53:39.722803+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1723,8 +1723,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.665118+00:00",
       "id": "apple:200670523-0836",
-      "last_seen_at": "2026-12-05T04:45:48.833493+00:00",
-      "last_verified_at": "2026-12-05T04:45:15.858506+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.377527+00:00",
+      "last_verified_at": "2026-12-08T02:54:00.145800+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1860,8 +1860,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464774+00:00",
       "id": "apple:200676478-3577",
-      "last_seen_at": "2026-12-05T04:45:48.697529+00:00",
-      "last_verified_at": "2026-12-05T04:44:35.017188+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.362503+00:00",
+      "last_verified_at": "2026-12-08T02:53:54.178147+00:00",
       "locations": [
         "San Francisco, California, United States"
       ],
@@ -1894,8 +1894,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.419038+00:00",
       "id": "apple:200677373-0836",
-      "last_seen_at": "2026-12-05T04:45:48.871649+00:00",
-      "last_verified_at": "2026-12-05T04:45:26.960916+00:00",
+      "last_seen_at": "2026-12-06T18:00:48.506500+00:00",
+      "last_verified_at": "2026-12-06T18:00:28.108179+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1928,8 +1928,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T20:48:30.095920+00:00",
       "id": "apple:200679514-0836",
-      "last_seen_at": "2026-12-05T04:45:48.902334+00:00",
-      "last_verified_at": "2026-12-05T04:45:36.198308+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.420783+00:00",
+      "last_verified_at": "2026-12-08T02:54:12.702649+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Sunnyvale, California, United States"
@@ -2032,8 +2032,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466706+00:00",
       "id": "apple:200682817-0670",
-      "last_seen_at": "2026-12-05T04:45:48.917666+00:00",
-      "last_verified_at": "2026-12-05T04:45:41.522826+00:00",
+      "last_seen_at": "2026-12-06T18:00:48.557406+00:00",
+      "last_verified_at": "2026-12-06T18:00:43.164080+00:00",
       "locations": [
         "Culver City, California, United States",
         "Cupertino, California, United States"
@@ -2102,8 +2102,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464682+00:00",
       "id": "apple:200685106-0836",
-      "last_seen_at": "2026-12-05T04:45:48.773958+00:00",
-      "last_verified_at": "2026-12-05T04:44:57.165783+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.432946+00:00",
+      "last_verified_at": "2026-12-08T02:54:18.123018+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2170,8 +2170,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.663745+00:00",
       "id": "apple:200689295-0836",
-      "last_seen_at": "2026-12-05T04:45:48.720051+00:00",
-      "last_verified_at": "2026-12-05T04:44:41.093644+00:00",
+      "last_seen_at": "2026-12-06T18:00:48.540598+00:00",
+      "last_verified_at": "2026-12-06T18:00:37.032740+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2514,8 +2514,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-01T20:12:44.211389+00:00",
       "id": "apple:200697281-3956",
-      "last_seen_at": "2026-12-05T04:45:48.887578+00:00",
-      "last_verified_at": "2026-12-05T04:45:31.375591+00:00",
+      "last_seen_at": "2026-12-06T18:00:48.566691+00:00",
+      "last_verified_at": "2026-12-06T18:00:45.633786+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Sunnyvale, California, United States"
@@ -2539,6 +2539,40 @@
       "summary": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other's ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it w",
       "title": "Sr. Software Development Engineer, Vision Products Group",
       "url": "https://jobs.apple.com/en-us/details/200697281-3956/sr-software-development-engineer-vision-products-group",
+      "verification": "open"
+    },
+    {
+      "company": "Apple",
+      "company_priority": 0,
+      "description": "Join a fast-moving incubation team exploring the future of software experiences across Apple platforms. In this role, you will help prototype and architect next-generation applications, frameworks, and intelligent systems that explore emerging technologies including AI-driven and multimodal experiences. You will collaborate closely with designers, prototypers, ML engineers, and software engineers to rapidly turn ambitious ideas into tangible, high-quality prototypes that help shape future product directions.\n\nWe are looking for a strong frameworks & applications engineer to help build exploratory software experiences and technical foundations for future Apple products. This role is ideal for someone who enjoys working at the intersection of engineering, prototyping, and product exploration. You will design and develop applications, frameworks, and system spaces across iPhone, iPad, Mac, Vision Pro, Watch and future platforms. The work often involves close collaboration with interaction designers, AI/ML prototypers, and software engineers to create intelligent experiences, evaluate emerging technologies, and explore new interaction models. Successful candidates are comfortable navigating ambiguity, iterating quickly, and balancing strong engineering fundamentals with a prototyping mindset.\n\n- Evaluate and prototype emerging technologies and investigate new interaction models. - Rapidly iterate on concepts and incorporate feedback from the team and cross-functional partners. - Deeply evaluate future technologies and explore experiences that they enable, or could enable. - Build exploratory applications, frameworks, and system experiences. - Communicate and share product prototypes and learnings across disciplines.\n\nStrong software engineering fundamentals and systems design skills. Experience developing applications or frameworks using Apple technologies. Strong collaboration and communication skills Ability to work effectively in ambiguous and exploratory environments.\n\nExpertise in Swift/SwiftUI and Objective-C Experience developing across multiple Apple platforms. Strong product intuition and an appreciation for interaction design. Knowledge of Apple frameworks including UIKit, AppKit, Vision, and others.\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $150,400 and $277,600, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
+      "eligibility": "needs_review",
+      "employment_type": "unknown",
+      "first_seen_at": "2026-12-08T02:55:07.345249+00:00",
+      "id": "apple:200698026-0836",
+      "last_seen_at": "2026-12-08T02:55:07.345249+00:00",
+      "last_verified_at": "2026-12-08T02:53:46.821685+00:00",
+      "locations": [
+        "Cupertino, California, United States"
+      ],
+      "posted_at": "2026-12-05T00:29:44.436+00:00",
+      "reasons": [
+        "Native iOS/Flutter focus requires review",
+        "Seniority equivalence requires review",
+        "Full-time employment not verified"
+      ],
+      "salary": {
+        "basis": "annual_base",
+        "currency": "USD",
+        "max": 277600,
+        "min": 150400
+      },
+      "salary_match": "partial",
+      "score": 30,
+      "source": "apple",
+      "source_id": "200698026-0836",
+      "summary": "Join a fast-moving incubation team exploring the future of software experiences across Apple platforms. In this role, you will help prototype and architect next-generation applications, frameworks, and intelligent systems that explore emerging technologies including AI-driven and multimodal experiences. You will collaborate closely with designers, ",
+      "title": "Incubation Software Engineer - Proactive",
+      "url": "https://jobs.apple.com/en-us/details/200698026-0836/incubation-software-engineer-proactive",
       "verification": "open"
     },
     {
@@ -2685,8 +2719,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.467320+00:00",
       "id": "apple:200676717-3543",
-      "last_seen_at": "2026-12-05T04:45:48.712693+00:00",
-      "last_verified_at": "2026-12-05T04:44:38.978025+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.412682+00:00",
+      "last_verified_at": "2026-12-08T02:54:10.729863+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2753,8 +2787,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T16:13:26.748015+00:00",
       "id": "apple:200683947-3543",
-      "last_seen_at": "2026-12-04T04:59:21.081839+00:00",
-      "last_verified_at": "2026-12-04T04:58:07.589631+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.372517+00:00",
+      "last_verified_at": "2026-12-08T02:53:58.296921+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2787,8 +2821,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.457440+00:00",
       "id": "apple:200687817-3543",
-      "last_seen_at": "2026-12-04T04:59:21.056885+00:00",
-      "last_verified_at": "2026-12-04T04:57:56.334319+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.453094+00:00",
+      "last_verified_at": "2026-12-08T02:54:26.761324+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2821,8 +2855,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.675843+00:00",
       "id": "apple:200692542",
-      "last_seen_at": "2026-12-05T04:45:48.848426+00:00",
-      "last_verified_at": "2026-12-05T04:45:20.662433+00:00",
+      "last_seen_at": "2026-12-08T02:55:07.493193+00:00",
+      "last_verified_at": "2026-12-08T02:54:44.058211+00:00",
       "locations": [
         "California, United States"
       ],
@@ -2951,8 +2985,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-01T23:19:25.760356+00:00",
       "id": "google:125735636333142726",
-      "last_seen_at": "2026-12-05T04:47:11.647090+00:00",
-      "last_verified_at": "2026-12-05T04:45:59.608261+00:00",
+      "last_seen_at": "2026-12-08T02:56:26.498262+00:00",
+      "last_verified_at": "2026-12-08T02:55:18.112390+00:00",
       "locations": [
         "Mountain View, CA, USA"
       ],
@@ -3091,8 +3125,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-26T00:39:57.243215+00:00",
       "id": "google:72855872014820038",
-      "last_seen_at": "2026-12-05T04:47:11.709614+00:00",
-      "last_verified_at": "2026-12-05T04:46:05.486604+00:00",
+      "last_seen_at": "2026-12-08T02:56:26.573013+00:00",
+      "last_verified_at": "2026-12-08T02:55:24.099742+00:00",
       "locations": [
         "San Francisco, CA, USA",
         "Mountain View, CA, USA"
@@ -3120,8 +3154,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-10T20:22:42.015741+00:00",
       "id": "google:79215657723273926",
-      "last_seen_at": "2026-12-05T04:47:11.731260+00:00",
-      "last_verified_at": "2026-12-05T04:46:07.465974+00:00",
+      "last_seen_at": "2026-12-08T02:56:26.599888+00:00",
+      "last_verified_at": "2026-12-08T02:55:26.115726+00:00",
       "locations": [
         "San Jose, CA, USA",
         "San Francisco, CA, USA"
@@ -3177,8 +3211,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311288+00:00",
       "id": "linkedin:4454451077",
-      "last_seen_at": "2026-12-02T18:14:40.855018+00:00",
-      "last_verified_at": "2026-12-02T18:13:21.606046+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.101923+00:00",
+      "last_verified_at": "2026-12-08T02:56:44.768850+00:00",
       "locations": [
         "San Bruno, CA, US"
       ],
@@ -3417,8 +3451,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311129+00:00",
       "id": "linkedin:4478737703",
-      "last_seen_at": "2026-12-02T18:14:40.847243+00:00",
-      "last_verified_at": "2026-12-02T18:13:19.605738+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.093012+00:00",
+      "last_verified_at": "2026-12-08T02:56:42.733110+00:00",
       "locations": [
         "Milpitas, CA, US"
       ],
@@ -3447,8 +3481,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311027+00:00",
       "id": "linkedin:4214156833",
-      "last_seen_at": "2026-12-02T18:14:40.830843+00:00",
-      "last_verified_at": "2026-12-02T18:13:15.716605+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.084158+00:00",
+      "last_verified_at": "2026-12-08T02:56:40.747649+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -3472,8 +3506,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.312474+00:00",
       "id": "linkedin:4337751650",
-      "last_seen_at": "2026-12-02T18:14:40.971297+00:00",
-      "last_verified_at": "2026-12-02T18:13:49.636356+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.199085+00:00",
+      "last_verified_at": "2026-12-08T02:57:08.794411+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -3497,12 +3531,12 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311358+00:00",
       "id": "linkedin:4474584105",
-      "last_seen_at": "2026-12-02T18:14:40.863000+00:00",
-      "last_verified_at": "2026-12-02T18:13:23.698857+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.110247+00:00",
+      "last_verified_at": "2026-12-08T02:56:46.820244+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
-      "posted_at": "2026-11-14T15:48:40.000Z",
+      "posted_at": "2026-12-06T13:12:45.000Z",
       "reasons": [],
       "salary": null,
       "salary_match": "unverified",
@@ -3515,6 +3549,56 @@
       "verification": "open"
     },
     {
+      "company": "DoorDash",
+      "company_priority": 1,
+      "description": "About The Role DoorDash is building the world's most reliable on-demand, logistics engine for delivery. We are continuing to grow rapidly and expanding our Engineering offices globally! We’re looking for Senior iOS Engineers who want to work on building an app that’s used by millions of people and critical to local entrepreneurs building their online presence. We’ve seen significant growth in our codebase and number of developers and we’d love for you to bring a piece of your culture and experiences into ours so that we can continue to improve our processes and architecture. Whether you’re an engineer interested in scaling our mobile infrastructure or building awesome product features, we’d love to talk to you! This role is hybrid with some in-office time expected and will report to an Engineering Manager. You're Excited About This Opportunity Because You Will… Work within our engineering teams to build exciting features Improve our code base through continuous refactoring Solve challenging real-time data transfer and synchronization problems Extend and implement our APIs Implement unit tests Keep up-to-date with the industry standards of iOS development We're Excited About You Because You Have… 5+ years of industry experience B.S., M.S., or PhD. in Computer Science or equivalent Expert at Swift, and iOS SDK Familiarity with networking, storage, and Cocoapods Systems and OOP knowledge Experience building, launching, and iterating on mobile apps Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Base salary is localized according to an employee’s work location. Ranges are market-dependent and may be modified in the future. In addition to base salary, the compensation for this role includes opportunities for equity grants. Talk to your recruiter for more information. DoorDash cares about you and your overall well-being. That’s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others. To learn more about our benefits, visit our careers page here. See Below For Paid Time Off Details For salaried roles: flexible paid time off/vacation, plus 80 hours of paid sick time per year. For hourly roles: vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week). The national base pay range for this position within the United States, including Illinois and Colorado. $159,800—$235,000 USD About DoorDash At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users—from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods. DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees’ happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more. Our Commitment to Diversity and Inclusion We’re committed to growing and empowering a more inclusive community within our company, industry, and cities. That’s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel. Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or harassment based on: race, color, ancestry, national origin, religion, age, gender, marital/domestic partner status, sexual orientation, gender identity or expression, disability status, or veteran status. Above and beyond discrimination and harassment based on “protected categories,” we also strive to prevent other subtler forms of inappropriate behavior (i.e., stereotyping) from ever gaining a foothold in our office. Whether blatant or hidden, barriers to success have no place at DoorDash. We value a diverse workforce – people who identify as women, non-binary or gender non-conforming, LGBTQIA+, American Indian or Native Alaskan, Black or African American, Hispanic or Latinx, Native Hawaiian or Other Pacific Islander, differently-abled, caretakers and parents, and veterans are strongly encouraged to apply. Thank you to the Level Playing Field Institute for this statement of non-discrimination. Pursuant to the San Francisco Fair Chance Ordinance, Los Angeles Fair Chance Initiative for Hiring Ordinance, and any other state or local hiring regulations, we will consider for employment any qualified applicant, including those with arrest and conviction records, in a manner consistent with the applicable regulation. If you need any accommodations, please inform your recruiting contact upon initial connection. Notice Regarding Use of AI and Automated Tools: To streamline our hiring process, DoorDash utilizes an automated recruitment tool called Metaview. How it works: Metaview assists our recruiting team by evaluating job related qualifications and characteristics in connection with hiring. The tool is designed and used to support - rather than replace - human decision-making; trained personnel make final decisions with meaningful human review and oversight, and DoorDash does not use Metaview or other AI-enabled tool in a manner that has the effect of subjecting applicants or employees to discrimination based on any protected characteristic or proxy or for engaging in any protected activity under applicable law. Data Retention, Privacy & Bias Audit: Data collected during this process is retained in accordance with our Candidate Privacy Policy https://help.doordash.com/en-us/legal/article/ax-privacy-notice and applicable state laws. In compliance with New York City Local Law 144, the independent bias audit summary for Metaview is publicly available for review at https://trust.warden-ai.com/metaview/application-review.",
+      "eligibility": "match",
+      "employment_type": "full-time",
+      "first_seen_at": "2026-12-08T02:57:57.334080+00:00",
+      "id": "linkedin:4476470963",
+      "last_seen_at": "2026-12-08T02:57:57.334080+00:00",
+      "last_verified_at": "2026-12-08T02:57:44.901896+00:00",
+      "locations": [
+        "Sunnyvale, CA, US"
+      ],
+      "posted_at": "2026-11-25T09:05:32.000Z",
+      "reasons": [],
+      "salary": null,
+      "salary_match": "unverified",
+      "score": 60,
+      "source": "linkedin",
+      "source_id": "4476470963",
+      "summary": "About The Role DoorDash is building the world's most reliable on-demand, logistics engine for delivery. We are continuing to grow rapidly and expanding our Engineering offices globally! We’re looking for Senior iOS Engineers who want to work on building an app that’s used by millions of people and critical to local entrepreneurs building their onli",
+      "title": "Senior Software Engineer, iOS",
+      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-ios-at-doordash-4476470963",
+      "verification": "open"
+    },
+    {
+      "company": "DoorDash",
+      "company_priority": 1,
+      "description": "About The Role DoorDash is building the world's most reliable on-demand, logistics engine for delivery. We are continuing to grow rapidly and expanding our Engineering offices globally! We’re looking for Senior iOS Engineers who want to work on building an app that’s used by millions of people and critical to local entrepreneurs building their online presence. We’ve seen significant growth in our codebase and number of developers and we’d love for you to bring a piece of your culture and experiences into ours so that we can continue to improve our processes and architecture. Whether you’re an engineer interested in scaling our mobile infrastructure or building awesome product features, we’d love to talk to you! This role is hybrid with some in-office time expected and will report to an Engineering Manager. You're Excited About This Opportunity Because You Will… Work within our engineering teams to build exciting features Improve our code base through continuous refactoring Solve challenging real-time data transfer and synchronization problems Extend and implement our APIs Implement unit tests Keep up-to-date with the industry standards of iOS development We're Excited About You Because You Have… 5+ years of industry experience B.S., M.S., or PhD. in Computer Science or equivalent Expert at Swift, and iOS SDK Familiarity with networking, storage, and Cocoapods Systems and OOP knowledge Experience building, launching, and iterating on mobile apps Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Base salary is localized according to an employee’s work location. Ranges are market-dependent and may be modified in the future. In addition to base salary, the compensation for this role includes opportunities for equity grants. Talk to your recruiter for more information. DoorDash cares about you and your overall well-being. That’s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others. To learn more about our benefits, visit our careers page here. See Below For Paid Time Off Details For salaried roles: flexible paid time off/vacation, plus 80 hours of paid sick time per year. For hourly roles: vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week). The national base pay range for this position within the United States, including Illinois and Colorado. $159,800—$235,000 USD About DoorDash At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users—from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods. DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees’ happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more. Our Commitment to Diversity and Inclusion We’re committed to growing and empowering a more inclusive community within our company, industry, and cities. That’s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel. Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or harassment based on: race, color, ancestry, national origin, religion, age, gender, marital/domestic partner status, sexual orientation, gender identity or expression, disability status, or veteran status. Above and beyond discrimination and harassment based on “protected categories,” we also strive to prevent other subtler forms of inappropriate behavior (i.e., stereotyping) from ever gaining a foothold in our office. Whether blatant or hidden, barriers to success have no place at DoorDash. We value a diverse workforce – people who identify as women, non-binary or gender non-conforming, LGBTQIA+, American Indian or Native Alaskan, Black or African American, Hispanic or Latinx, Native Hawaiian or Other Pacific Islander, differently-abled, caretakers and parents, and veterans are strongly encouraged to apply. Thank you to the Level Playing Field Institute for this statement of non-discrimination. Pursuant to the San Francisco Fair Chance Ordinance, Los Angeles Fair Chance Initiative for Hiring Ordinance, and any other state or local hiring regulations, we will consider for employment any qualified applicant, including those with arrest and conviction records, in a manner consistent with the applicable regulation. If you need any accommodations, please inform your recruiting contact upon initial connection. Notice Regarding Use of AI and Automated Tools: To streamline our hiring process, DoorDash utilizes an automated recruitment tool called Metaview. How it works: Metaview assists our recruiting team by evaluating job related qualifications and characteristics in connection with hiring. The tool is designed and used to support - rather than replace - human decision-making; trained personnel make final decisions with meaningful human review and oversight, and DoorDash does not use Metaview or other AI-enabled tool in a manner that has the effect of subjecting applicants or employees to discrimination based on any protected characteristic or proxy or for engaging in any protected activity under applicable law. Data Retention, Privacy & Bias Audit: Data collected during this process is retained in accordance with our Candidate Privacy Policy https://help.doordash.com/en-us/legal/article/ax-privacy-notice and applicable state laws. In compliance with New York City Local Law 144, the independent bias audit summary for Metaview is publicly available for review at https://trust.warden-ai.com/metaview/application-review.",
+      "eligibility": "match",
+      "employment_type": "full-time",
+      "first_seen_at": "2026-12-08T02:57:57.365078+00:00",
+      "id": "linkedin:4476485202",
+      "last_seen_at": "2026-12-08T02:57:57.365078+00:00",
+      "last_verified_at": "2026-12-08T02:57:52.865964+00:00",
+      "locations": [
+        "San Francisco, CA, US"
+      ],
+      "posted_at": "2026-11-25T09:05:07.000Z",
+      "reasons": [],
+      "salary": null,
+      "salary_match": "unverified",
+      "score": 60,
+      "source": "linkedin",
+      "source_id": "4476485202",
+      "summary": "About The Role DoorDash is building the world's most reliable on-demand, logistics engine for delivery. We are continuing to grow rapidly and expanding our Engineering offices globally! We’re looking for Senior iOS Engineers who want to work on building an app that’s used by millions of people and critical to local entrepreneurs building their onli",
+      "title": "Senior Software Engineer, iOS",
+      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-ios-at-doordash-4476485202",
+      "verification": "open"
+    },
+    {
       "company": "L7Commerce",
       "company_priority": 1,
       "description": "Los Angeles Apply for this job Job Description Salary: $130,000 to $140,000 per Annum Job Summary We are seeking a highly skilled and experienced iOS Developer to join our team in Litmus7. In this role, the person will be responsible for designing, developing, and maintaining mobile applications targeting iOS platform for clients of Litmus7, ensuring they are robust and high performing. The person will collaborate closely with cross-functional teams to deliver high-quality solutions. Key Responsibilities Create and maintain high-quality, scalable, and reusable iOS applications aligned with business requirements. Work closely with product managers, UX/UI designers, and backend developers to integrate user-facing features and backend services. Write clean, maintainable, and efficient code while adhering to best practices, including unit testing, debugging, and code reviews. Identify and resolve performance bottlenecks, memory leaks, and other system inefficiencies. Stay up to date with the latest iOS development trends, frameworks, and tools to ensure the use of cutting-edge technologies. Required Qualifications A minimum of 10 years of professional experience in iOS development. Proficiency in Swift and Objective-C. Expertise in UIKit and SwiftUI. Proven experience with the Combine framework. Strong understanding of iOS frameworks such as Core Data. Experience with animations and transitions. Proven experience with MVVM and familiarity with other architectural patterns Familiarity with RESTful and GraphQL APIs and integration with third-party libraries. Demonstrated expertise in unit testing and UI testing. Knowledge of iOS design principles and Apple’s Human Interface Guidelines. Experience optimizing the performance of SwiftUI applications. Understanding of memory management in Swift and resolving related issues in SwiftUI applications. Hands-on experience in multi-threaded programming and a good understanding of networking concepts. Experience with version control systems like Git or Bitbucket. Familiarity with CI/CD tools such as Jenkins, Bamboo and test tools such as XCTest Experience with iOS App Store submission and release processes. Knowledge of security best practices. Excellent problem-solving and analytical skills. Strong communication and interpersonal abilities Tell us about you Email * Candidate Name * Mobile * +1 India (भारत)+91 United States+1 United Kingdom+44 Afghanistan (‫افغانستان‬‎)+93 Albania (Shqipëri)+355 Algeria (‫الجزائر‬‎)+213 American Samoa+1 Andorra+376 Angola+244 Anguilla+1 Antigua and Barbuda+1 Argentina+54 Armenia (Հայաստան)+374 Aruba+297 Australia+61 Austria (Österreich)+43 Azerbaijan (Azərbaycan)+994 Bahamas+1 Bahrain (‫البحرين‬‎)+973 Bangladesh (বাংলাদেশ)+880 Barbados+1 Belarus (Беларусь)+375 Belgium (België)+32 Belize+501 Benin (Bénin)+229 Bermuda+1 Bhutan (འབྲུག)+975 Bolivia+591 Bosnia and Herzegovina (Босна и Херцеговина)+387 Botswana+267 Brazil (Brasil)+55 British Indian Ocean Territory+246 British Virgin Islands+1 Brunei+673 Bulgaria (България)+359 Burkina Faso+226 Burundi (Uburundi)+257 Cambodia (កម្ពុជា)+855 Cameroon (Cameroun)+237 Canada+1 Cape Verde (Kabu Verdi)+238 Caribbean Netherlands+599 Cayman Islands+1 Central African Republic (République centrafricaine)+236 Chad (Tchad)+235 Chile+56 China (中国)+86 Christmas Island+61 Cocos (Keeling) Islands+61 Colombia+57 Comoros (‫جزر القمر‬‎)+269 Congo (DRC) (Jamhuri ya Kidemokrasia ya Kongo)+243 Congo (Republic) (Congo-Brazzaville)+242 Cook Islands+682 Costa Rica+506 Côte d’Ivoire+225 Croatia (Hrvatska)+385 Cuba+53 Curaçao+599 Cyprus (Κύπρος)+357 Czech Republic (Česká republika)+420 Denmark (Danmark)+45 Djibouti+253 Dominica+1 Dominican Republic (República Dominicana)+1 Ecuador+593 Egypt (‫مصر‬‎)+20 El Salvador+503 Equatorial Guinea (Guinea Ecuatorial)+240 Eritrea+291 Estonia (Eesti)+372 Ethiopia+251 Falkland Islands (Islas Malvinas)+500 Faroe Islands (Føroyar)+298 Fiji+679 Finland (Suomi)+358 France+33 French Guiana (Guyane française)+594 French Polynesia (Polynésie française)+689 Gabon+241 Gambia+220 Georgia (საქართველო)+995 Germany (Deutschland)+49 Ghana (Gaana)+233 Gibraltar+350 Greece (Ελλάδα)+30 Greenland (Kalaallit Nunaat)+299 Grenada+1 Guadeloupe+590 Guam+1 Guatemala+502 Guernsey+44 Guinea (Guinée)+224 Guinea-Bissau (Guiné Bissau)+245 Guyana+592 Haiti+509 Honduras+504 Hong Kong (香港)+852 Hungary (Magyarország)+36 Iceland (Ísland)+354 India (भारत)+91 Indonesia+62 Iran (‫ایران‬‎)+98 Iraq (‫العراق‬‎)+964 Ireland+353 Isle of Man+44 Israel (‫ישראל‬‎)+972 Italy (Italia)+39 Jamaica+1 Japan (日本)+81 Jersey+44 Jordan (‫الأردن‬‎)+962 Kazakhstan (Казахстан)+7 Kenya+254 Kiribati+686 Kosovo+383 Kuwait (‫الكويت‬‎)+965 Kyrgyzstan (Кыргызстан)+996 Laos (ລາວ)+856 Latvia (Latvija)+371 Lebanon (‫لبنان‬‎)+961 Lesotho+266 Liberia+231 Libya (‫ليبيا‬‎)+218 Liechtenstein+423 Lithuania (Lietuva)+370 Luxembourg+352 Macau (澳門)+853 Macedonia (FYROM) (Македонија)+389 Madagascar (Madagasikara)+261 Malawi+265 Malaysia+60 Maldives+960 Mali+223 Malta+356 Marshall Islands+692 Martinique+596 Mauritania (‫موريتانيا‬‎)+222 Mauritius (Moris)+230 Mayotte+262 Mexico (México)+52 Micronesia+691 Moldova (Republica Moldova)+373 Monaco+377 Mongolia (Монгол)+976 Montenegro (Crna Gora)+382 Montserrat+1 Morocco (‫المغرب‬‎)+212 Mozambique (Moçambique)+258 Myanmar (Burma) (မြန်မာ)+95 Namibia (Namibië)+264 Nauru+674 Nepal (नेपाल)+977 Netherlands (Nederland)+31 New Caledonia (Nouvelle-Calédonie)+687 New Zealand+64 Nicaragua+505 Niger (Nijar)+227 Nigeria+234 Niue+683 Norfolk Island+672 North Korea (조선 민주주의 인민 공화국)+850 Northern Mariana Islands+1 Norway (Norge)+47 Oman (‫عُمان‬‎)+968 Pakistan (‫پاکستان‬‎)+92 Palau+680 Palestine (‫فلسطين‬‎)+970 Panama (Panamá)+507 Papua New Guinea+675 Paraguay+595 Peru (Perú)+51 Philippines+63 Poland (Polska)+48 Portugal+351 Puerto Rico+1 Qatar (‫قطر‬‎)+974 Réunion (La Réunion)+262 Romania (România)+40 Russia (Россия)+7 Rwanda+250 Saint Barthélemy+590 Saint Helena+290 Saint Kitts and Nevis+1 Saint Lucia+1 Saint Martin (Saint-Martin (partie française))+590 Saint Pierre and Miquelon (Saint-Pierre-et-Miquelon)+508 Saint Vincent and the Grenadines+1 Samoa+685 San Marino+378 São Tomé and Príncipe (São Tomé e Príncipe)+239 Saudi Arabia (‫المملكة العربية السعودية‬‎)+966 Senegal (Sénégal)+221 Serbia (Србија)+381 Seychelles+248 Sierra Leone+232 Singapore+65 Sint Maarten+1 Slovakia (Slovensko)+421 Slovenia (Slovenija)+386 Solomon Islands+677 Somalia (Soomaaliya)+252 South Africa+27 South Korea (대한민국)+82 South Sudan (‫جنوب السودان‬‎)+211 Spain (España)+34 Sri Lanka (ශ්රී ලංකාව)+94 Sudan (‫السودان‬‎)+249 Suriname+597 Svalbard and Jan Mayen+47 Swaziland+268 Sweden (Sverige)+46 Switzerland (Schweiz)+41 Syria (‫سوريا‬‎)+963 Taiwan (台灣)+886 Tajikistan+992 Tanzania+255 Thailand (ไทย)+66 Timor-Leste+670 Togo+228 Tokelau+690 Tonga+676 Trinidad and Tobago+1 Tunisia (‫تونس‬‎)+216 Turkey (Türkiye)+90 Turkmenistan+993 Turks and Caicos Islands+1 Tuvalu+688 U.S. Virgin Islands+1 Uganda+256 Ukraine (Україна)+380 United Arab Emirates (‫الإمارات العربية المتحدة‬‎)+971 United Kingdom+44 United States+1 Uruguay+598 Uzbekistan (Oʻzbekiston)+998 Vanuatu+678 Vatican City (Città del Vaticano)+39 Venezuela+58 Vietnam (Việt Nam)+84 Wallis and Futuna (Wallis-et-Futuna)+681 Western Sahara (‫الصحراء الغربية‬‎)+212 Yemen (‫اليمن‬‎)+967 Zambia+260 Zimbabwe+263 Åland Islands+358 Application Instructions We already have your resume in our system. To apply using your existing resume, click Apply below. To update your resume, click Update Resume, select your new document, and then click Apply to complete your application. Note: If any changes are required to your mobile number or name, kindly reach out to our team hires@litmus7.com",
@@ -3522,8 +3606,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-10T20:24:12.400749+00:00",
       "id": "linkedin:4477003083",
-      "last_seen_at": "2026-12-02T18:14:41.107642+00:00",
-      "last_verified_at": "2026-12-02T18:14:32.633642+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.253066+00:00",
+      "last_verified_at": "2026-12-08T02:57:22.724810+00:00",
       "locations": [
         "Los Angeles, CA, US"
       ],
@@ -3540,15 +3624,40 @@
       "verification": "open"
     },
     {
+      "company": "FDE Times",
+      "company_priority": 1,
+      "description": "Job Description At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and autonomous RCM processing billions in claims, all on a single AI-native platform integrated with 60+ EHRs. Healthcare carries a $1 trillion administrative burden and we're at the center of transforming it. Today, 500,000+ clinicians across 500+ healthcare organizations nationwide trust Commure to handle $25B+ in annual claims and support over 200 million patient interactions. Our latest $70M raise at a $7B valuation reflects the confidence the market has placed in this mission. We've also been named to the Fortune Future 50 list and the 2026 AI Breakthrough Awards for “Overall NLP Company of the Year.” Our team works directly alongside clinicians, not through layers of process, which means the gap between what you build and its impact on patient care is immediate. We move fast, deploy daily, and take full ownership from early thinking to production. If you're energized by hard problems, high stakes, and a team that holds itself to a high bar, you'll find your people here. The future of healthcare is being built right now. Come deliver this transformation. About The Role We’re building a next-generation ambient AI platform for healthcare, helping clinicians focus on patient care by automatically capturing, understanding, and structuring clinical conversations in real time. Mobile is at the center of this experience. Our apps support clinicians throughout their workflows, from capturing long-form conversations and reviewing AI-generated documentation to completing follow-up actions and coordinating care. We’re hiring an iOS Engineer to help shape and build these experiences. You’ll own meaningful product areas from idea to launch, working closely with product, design, AI, and backend teams to turn emerging technology into intuitive, dependable mobile workflows. This role is for an engineer who thinks deeply about the people using the product, not only whether a feature works, but whether it feels fast, clear, trustworthy, and natural in a clinical environment. You’ll spend most of your time building product experiences and owning the end to end delivery of these novel AI first workflows. Your work may also involve native mobile infrastructure challenges, and solving them to allow the product to scale. Our mobile application is primarily built in Flutter, with native Swift/iOS integrations where platform-specific capabilities are required. Flutter experience is helpful but not required. We value strong mobile product judgment, native platform depth, and the ability to learn across the stack. What You’ll Do Build and own high-impact mobile experiences for clinicians, from early product exploration through launch, measurement, and iteration. Develop new interaction patterns for AI-native healthcare software, including: Real-time transcription and ambient documentation AI-assisted review, editing, and clinical workflows Multimodal inputs and intelligent recommendations Agentic actions that help clinicians complete work Offline and low-connectivity care experiences Work closely with clinicians, product managers, and designers to understand real-world workflows and translate them into simple, thoughtful mobile experiences. Partner with AI and backend engineers to bring model capabilities into production in ways that are responsive, understandable, and trustworthy. Contribute across our Flutter application and its native Swift/iOS integrations. Own the quality of what you ship, including performance, accessibility, reliability, analytics, testing, observability, and release readiness. Prototype quickly, learn from real usage, and refine experiences based on qualitative and quantitative feedback. Help shape mobile product and technical strategy as the Ambient AI product line grows. Mentor other engineers and raise the bar for mobile engineering, product thinking, and craft across the team. Occasionally contribute to adjacent surfaces such as our web application or Chrome extension when a workflow spans platforms. What You Have 4+ years of professional mobile development experience, with meaningful ownership of user-facing products or features. Deep experience in iOS or cross-platform mobile development. Strong native expertise in Swift/iOS, including platform conventions, app lifecycle, permissions, background execution, and performance. Experience working in or a willingness to ramp onto a Flutter-based codebase. A track record of taking mobile experiences from ambiguous ideas to polished, production-ready products. Strong product judgment and attention to interaction details, usability, performance, and overall craft. An understanding that reliability is part of the user experience, particularly for workflows involving recording, connectivity, background execution, or sensitive data. Experience collaborating closely with product, design, backend, data, or AI teams. Comfort moving between product features and the underlying mobile systems required to support them. An ownership mindset and bias for action. You identify important problems, create clarity, and drive work through completion. Nice to Haves Experience building AI-native, conversational, or real-time product experiences. Experience with audio or video capture, streaming, transcription, or background recording. Experience with offline-first applications, sync engines, resilient local persistence, or conflict handling. Flutter and Dart experience, including Riverpod or similar state-management patterns. Experience designing or contributing to mobile design systems and reusable component libraries. Familiarity with mobile experimentation, product analytics, and measuring feature adoption or usability. Experience improving startup time, responsiveness, memory usage, battery consumption, or crash rates. Experience with mobile observability, CI/CD, testing, release automation, or App Store and Play Store workflows. Exposure to healthcare, HIPAA, SOC 2, privacy, security, or other regulated environments. Light JavaScript, TypeScript, Chrome extension, or web application experience. Why Join Build a product that directly gives clinicians more time to focus on their patients. Create new mobile interaction patterns at the intersection of AI, healthcare, and real-world clinical workflows. Work across the full product lifecycle, from understanding user problems to shipping and improving the experience. Solve distinctive mobile challenges involving real-time audio, offline behavior, multimodal AI, and agentic workflows. Have meaningful influence over mobile product direction, technical architecture, and engineering culture. Join at a stage where individual engineers can shape both what we build and how we build it. Grow into broader mobile product or technical leadership as the team and product expand. Please be aware that all official communication from us will come exclusively from email addresses ending in @commure.com. Any emails from other domains are not affiliated with our organization. Employees will act in accordance with the organization’s information security policies, to include but not limited to protecting assets from unauthorized access, disclosure, modification, destruction or interference nor execute particular security processes or activities. Employees will report to the information security office any confirmed or potential events or other risks to the organization. Employees will be required to attest to these requirements upon hire and on an annual basis.",
+      "eligibility": "match",
+      "employment_type": "full-time",
+      "first_seen_at": "2026-12-08T02:57:57.166987+00:00",
+      "id": "linkedin:4487400839",
+      "last_seen_at": "2026-12-08T02:57:57.166987+00:00",
+      "last_verified_at": "2026-12-08T02:57:00.724503+00:00",
+      "locations": [
+        "Mountain View, CA, US"
+      ],
+      "posted_at": "2026-11-09T20:03:00.000Z",
+      "reasons": [],
+      "salary": null,
+      "salary_match": "unverified",
+      "score": 60,
+      "source": "linkedin",
+      "source_id": "4487400839",
+      "summary": "Job Description At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and aut",
+      "title": "Senior iOS Engineer, Ambient AI",
+      "url": "https://www.linkedin.com/jobs/view/senior-ios-engineer-ambient-ai-at-fde-times-4487400839",
+      "verification": "open"
+    },
+    {
       "company": "Uber",
       "company_priority": 1,
-      "description": "About The Role And Team The iOS Foundations and Developer Experience team helps provide the best possible development experience to all of Uber’s iOS engineers by contributing to the architecture, design system, and tooling that is used by these engineers everyday. The team is made up of iOS specialists with expertise in mobile architecture, mobile design systems, and mobile build systems. iOS Foundations is involved in review and implementation of core mobile engineering changes at Uber, and helps support large mobile architectural updates and migrations. As a Staff Software Engineer of the team you will partner with mobile app owners and engineers across Uber’s ecosystem to identify and address key developer pain points in app health, architecture, build systems, and tooling. You will help define Uber’s mobile agentic strategy through contributions to agentic pipelines; testing these workflows and getting feedback from mobile developers at Uber. By contributing foundational codebase improvements and shaping the team's roadmap, you will implement and roll out high-value changes that streamline and elevate the iOS development experience. What You’ll Do Work across Uber’s mobile ecosystem to identify high-value opportunities to improve the iOS developer experience. Engage with the owners of each of Uber’s mobile apps to identify, implement, and rollout changes. Contribute to Uber’s mobile codebase via foundational changes and tooling that supports the development of mobile apps. Build and improve agentic workflows used by mobile developers Help define the roadmap for the team, engaging with mobile engineers to understand and improve the paint points in the development process related to app health (crashes, and performance), architecture, build systems, and developer tooling. Provide support to mobile developers in using mobile platform provided frameworks, and help investigate and resolve multi-app mobile related incidents Basic Qualifications Bachelor’s degree in Computer Science, Engineering, Mathematics, or equivalent practical experience. 8+ years full-time Software Engineering work experience. 5 years total technical software engineering experience in one or more of the following areas (Native iOS, Swift, SwiftUI, UIKit) Proven experience leading large-scale engineering projects through the entire lifecycle. Preferred Qualifications 10+ years full-time Software Engineering work experience. Build performance analysis and observability using Bazel profiles, Build Event Protocol, compiler timing data, metrics, and regression dashboards. Xcode project generation and developer workflows, including indexing, debugging, and simulator support for Bazel-based projects. Experience building developer tools in Swift, Go, or Python; familiarity with Objective-C and mixed-language iOS codebases. Experience improving iOS app health, including reducing crashes, eliminating freezes, and optimizing general app performance. Experience working cross-platform (iOS and Android) Swift Concurrency experience. For San Francisco, CA-based roles: The base salary range for this role is USD $232,000 per year - USD $258,000 per year. You will be eligible to participate in Uber's bonus program, and may be offered an equity award & other types of comp. All full-time employees are eligible to participate in a 401(k) plan. You will also be eligible for various benefits. Ready to Ride? This isn't the kind of place where you follow a playbook — it's where you help write one. If you're driven by impact, energized by challenge, and ready to shape how the world moves — we'd love to hear from you. You may be eligible for bonuses, equity, and other compensation, as well as a range of benefits. Explore our benefits. Offices remain key to collaboration and Uber's culture. Unless approved for full remote work, employees must spend at least 50% of their time in-office. Some roles, like those at greenlight hubs, require full-time in-office presence. Ask your Recruiter for details about this role's requirements. Uber is proud to be an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to sex, gender identity, sexual orientation, race, color, religion, national origin, disability, protected Veteran status, age, or any other characteristic protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you have a disability or special need that requires accommodation, please let us know by completing this form.",
+      "description": "About The Role And Team The iOS Foundations and Developer Experience team helps provide the best possible development experience to all of Uber’s iOS engineers by contributing to the architecture, design system, and tooling that is used by these engineers everyday. The team is made up of iOS specialists with expertise in mobile architecture, mobile design systems, and mobile build systems. iOS Foundations is involved in review and implementation of core mobile engineering changes at Uber, and helps support large mobile architectural updates and migrations. As a Staff Software Engineer of the team you will partner with mobile app owners and engineers across Uber’s ecosystem to identify and address key developer pain points in app health, architecture, build systems, and tooling. You will help define Uber’s mobile agentic strategy through contributions to agentic pipelines; testing these workflows and getting feedback from mobile developers at Uber. By contributing foundational codebase improvements and shaping the team's roadmap, you will implement and roll out high-value changes that streamline and elevate the iOS development experience. What You’ll Do Work across Uber’s mobile ecosystem to identify high-value opportunities to improve the iOS developer experience. Engage with the owners of each of Uber’s mobile apps to identify, implement, and rollout changes. Contribute to Uber’s mobile codebase via foundational changes and tooling that supports the development of mobile apps. Build and improve agentic workflows used by mobile developers Help define the roadmap for the team, engaging with mobile engineers to understand and improve the paint points in the development process related to app health (crashes, and performance), architecture, build systems, and developer tooling. Provide support to mobile developers in using mobile platform provided frameworks, and help investigate and resolve multi-app mobile related incidents Basic Qualifications Bachelor’s degree in Computer Science, Engineering, Mathematics, or equivalent practical experience. 8+ years full-time Software Engineering work experience. 5 years total technical software engineering experience in one or more of the following areas (Native iOS, Swift, SwiftUI, UIKit) Proven experience leading large-scale engineering projects through the entire lifecycle. Preferred Qualifications 10+ years full-time Software Engineering work experience. Build performance analysis and observability using Bazel profiles, Build Event Protocol, compiler timing data, metrics, and regression dashboards. Xcode project generation and developer workflows, including indexing, debugging, and simulator support for Bazel-based projects. Experience building developer tools in Swift, Go, or Python; familiarity with Objective-C and mixed-language iOS codebases. Experience improving iOS app health, including reducing crashes, eliminating freezes, and optimizing general app performance. Experience working cross-platform (iOS and Android) Swift Concurrency experience. For San Francisco, CA-based roles: The base salary range for this role is USD $232,000 per year - USD $258,000 per year. You will be eligible to participate in Uber's bonus program, and may be offered an equity award & other types of comp. All full-time employees are eligible to participate in a 401(k) plan. You will also be eligible for various benefits. Ready to Ride? This isn't the kind of place where you follow a playbook — it's where you help write one. If you're driven by impact, energized by challenge, and ready to shape how the world moves — we'd love to hear from you. You may be eligible for bonuses, equity, and other compensation, as well as a range of benefits. Employees working 30 or more hours per week are eligible for Uber benefits programs. This includes comprehensive medical insurance (for you and your eligible dependents) and life and disability insurance. This position is also eligible for a full range of time off options, such as paid time off, sick leave, bereavement leave, voting time off, and local holidays. An equity award and other forms of compensation may be included in the offer. You will also be eligible for various benefits. Explore our benefits. Offices remain key to collaboration and Uber's culture. Unless approved for full remote work, employees must work from an Uber office on Tuesdays, Wednesdays, and Thursdays each week. These company-wide anchor days are consistent in-person days designed to strengthen collaboration, engagement, and team connection across Uber. Uber is proud to be an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to sex, gender identity, sexual orientation, race, color, religion, national origin, disability, protected Veteran status, age, or any other characteristic protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you have a disability or special need that requires accommodation, please let us know by completing this form.",
       "eligibility": "match",
       "employment_type": "full-time",
       "first_seen_at": "2026-12-02T18:14:40.937671+00:00",
       "id": "linkedin:4495128624",
-      "last_seen_at": "2026-12-02T18:14:40.937671+00:00",
-      "last_verified_at": "2026-12-02T18:13:41.768401+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.261155+00:00",
+      "last_verified_at": "2026-12-08T02:57:24.980323+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -3565,6 +3674,56 @@
       "verification": "open"
     },
     {
+      "company": "Venmo",
+      "company_priority": 1,
+      "description": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy. We operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers. We offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade. Our beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities. Job Summary: At PayPal, Staff iOS Software Engineers are strategic leaders shaping the future of our mobile platform. You’ll define and execute the iOS technology roadmap, architect scalable solutions that power millions of secure transactions, and deliver world-class mobile experiences that drive business success. As a key technical leader, you’ll drive innovation and experimentation, lead and mentor high-performing teams, and collaborate with cross-functional partners to design and implement cutting-edge mobile architecture. Your strategic thinking, problem-solving, and technical excellence will ensure PayPal remains at the forefront of mobile innovation. Job Description: Essential Responsibilities: Acts as a project or system leader, coordinating the activities of other engineers on the project or within the system Determines the technical tasks that other engineers will follow Actions result in the achievement of customer, operational, program or service objectives Proactively improves existing structures & processes Exercises judgement in reconciling diverse and competing priorities (time, quality, complexity risk) to identify optimal solutions to problems Notices patterns and condenses repetition into densely meaningful generalized solutions Collaborates with management to set/improve standards for engineering rigor Trusted to represent PayPal, Inc to the outside world via interactions with partners, customers, or industry organizations Minimum Qualifications: 5+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience. Additional Responsibilities & Preferred Qualifications: Additional Qualifications: Deep expertise in iOS development, with advanced proficiency in Swift and Objective-C and a strong understanding of Cocoa frameworks and Xcode. Proven experience designing, developing, and delivering large-scale mobile applications and reusable software libraries with focus on scalability, reliability, and maintainability. Strong knowledge of mobile architecture, design patterns, and object-oriented programming principles, including best practices in coding, testing, and code review. Experience integrating and managing SQL/NoSQL databases and using ORM frameworks such as Hibernate or JPA. Demonstrated ability to architect complex systems and deliver high-quality software that meets performance, security, and scalability goals. Deep understanding of iOS platform technologies, trade-offs, and emerging design patterns. Recognized for driving technical excellence, influencing cross-functional engineering initiatives, and mentoring other engineers. Excellent collaboration and communication skills with the ability to translate technical vision into actionable outcomes across teams. Drive adoption of AI-assisted development practices across the team, including best practices for prompting, agentic workflows, and validating AI-generated code. Integrate AI tools into the software development lifecycle (design, coding, testing, code review, incident response) to improve velocity and engineering quality. Apply sound judgment on where AI tools add value versus risk, particularly for security, compliance, and data protection in a regulated payments environment. Preferred Qualifications: Experience with mobile payment technologies and integrations at scale. Familiarity with CI/CD pipelines (Jenkins), application monitoring tools (Crashlytics, Fabric), and automated testing frameworks (Appium, Cucumber). Proficiency in cross-platform frameworks such as React Native, and exposure to Android development. Expertise in mobile performance optimization, machine learning, or AI integration for mobile applications. Awareness of emerging mobile technologies including AR, VR, and wearables. Recognized for inspiring and mentoring teams, fostering innovation, and shaping mobile engineering standards across the organization. About the Team: The Consumer Engineering team powers the experiences that millions of PayPal customers use every day to send, spend, and manage their money safely and effortlessly. We design and build reliable, high-performance systems that drive trust and simplicity across PayPal’s global ecosystem. Our team partners closely with product, design, and data science to deliver innovative, customer-first solutions that advance PayPal’s mission to make financial services more accessible, inclusive, and empowering for people everywhere. Subsidiary: Venmo Travel Percent: 0 The base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is: Primary Location : Pay Range: New York City, New York: ($176,500.00 - $262,350.00 Annually) Additional Location(s) : Pay Range: San Jose, California: ($176,500.00 - $262,350.00 Annually) Additional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable. PayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us. For the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations. Our Benefits: At PayPal, we’re committed to building an equitable and inclusive global economy. And we can’t do this without our most important asset-you. That’s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing—physical, emotional, and financial—delivering meaningful value where it matters most. We strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health. Who We Are: Click Here to learn more about our culture and community. Commitment to Diversity and Inclusion PayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacquisition@paypal.com. Belonging at PayPal: Our employees are central to advancing our mission, and we strive to create an environment where everyone can do their best work with a sense of purpose and belonging. Belonging at PayPal means creating a workplace with a sense of acceptance and security where all employees feel included and valued. We are proud to have a diverse workforce reflective of the merchants, consumers, and communities that we serve, and we continue to take tangible actions to cultivate inclusivity and belonging at PayPal. Any general requests for consideration of your skills, please Join our Talent Community. We know the confidence gap and imposter syndrome can get in the way of meeting spectacular candidates. Please don’t hesitate to apply. Notice to Applicants and Employees who reside within New York City. Click here to view the notice.",
+      "eligibility": "match",
+      "employment_type": "full-time",
+      "first_seen_at": "2026-12-08T02:57:57.341851+00:00",
+      "id": "linkedin:4499454843",
+      "last_seen_at": "2026-12-08T02:57:57.341851+00:00",
+      "last_verified_at": "2026-12-08T02:57:46.780369+00:00",
+      "locations": [
+        "San Jose, CA, US"
+      ],
+      "posted_at": "2026-12-07T23:26:03.000Z",
+      "reasons": [],
+      "salary": null,
+      "salary_match": "unverified",
+      "score": 60,
+      "source": "linkedin",
+      "source_id": "4499454843",
+      "summary": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy. We operate a global, two-sided network a",
+      "title": "Staff Software Engineer - iOS",
+      "url": "https://www.linkedin.com/jobs/view/staff-software-engineer-ios-at-venmo-4499454843",
+      "verification": "open"
+    },
+    {
+      "company": "Venmo",
+      "company_priority": 1,
+      "description": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy. We operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers. We offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade. Our beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities. Job Summary: At PayPal, Senior iOS Software Engineers are the visionaries behind our cutting-edge mobile applications that power millions of secure transactions daily. You’ll lead the design, development, and optimization of innovative iOS platforms that deliver seamless, intuitive experiences for our global customers. In this role, you’ll architect and build scalable, high-performance mobile solutions, collaborate with cross-functional teams to shape product direction, and champion best practices across the development lifecycle. You’ll write clean, maintainable code, drive technical excellence through code reviews and mentorship, and leverage your deep understanding of mobile design principles to ensure PayPal remains at the forefront of mobile innovation and customer experience. Job Description: Essential Responsibilities: Delivers complete solutions spanning all phases of the Software Development Lifecycle (SDLC) (design, implementation, testing, delivery and operations), based on definitions from more senior roles. Advises immediate management on project-level issues Guides junior engineers Operates with little day-to-day supervision, making technical decisions based on knowledge of internal conventions and industry best practices Applies knowledge of technical best practices in making decisions Minimum Qualifications: 3+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience. Additional Responsibilities & Preferred Qualifications: Additional Qualifications: Strong proficiency in Swift and Objective-C, with extensive experience building and optimizing complex iOS applications. Strong understanding of Cocoa frameworks, Xcode, and modern iOS development practices. Proven ability to design and deliver scalable, reliable, and maintainable software systems with high performance and security. Solid foundation in object-oriented programming, including clean design, effective coding practices, and robust testing patterns. Experience integrating with SQL and NoSQL databases and working with ORM frameworks such as Hibernate or JPA. Skilled in applying software architecture principles and mobile design patterns to deliver high-quality, user-focused solutions. Excellent communication and collaboration skills, with the ability to influence design decisions and mentor less experienced engineers. Experience using AI coding assistants and agents in day-to-day development to speed up implementation, testing, and code review while maintaining high quality standards. Ability to evaluate AI-generated code for correctness, performance, and security, and to coach teammates on effective, responsible AI tool usage. Preferred Qualifications: Experience with mobile performance optimization, testing frameworks, and application integrations. Knowledge of mobile security best practices, including secure coding and data protection. Familiarity with CI/CD tools (Jenkins), application monitoring (Crashlytics, Fabric), and automated testing (Appium, Cucumber). Experience with React Native or other cross-platform mobile frameworks. Contributions to open-source mobile projects or active participation in developer communities. About the Team: The Consumer Engineering team powers the experiences that millions of PayPal customers use every day to send, spend, and manage their money safely and effortlessly. We design and build reliable, high-performance systems that drive trust and simplicity across PayPal’s global ecosystem. Our team partners closely with product, design, and data science to deliver innovative, customer-first solutions that advance PayPal’s mission to make financial services more accessible, inclusive, and empowering for people everywhere. Subsidiary: Venmo Travel Percent: 0 The base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is: Primary Location : Pay Range: New York City, New York: ($143,500.00 - $212,850.00 Annually) Additional Location(s) : Pay Range: San Jose, California: ($143,500.00 - $212,850.00 Annually) Additional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable. PayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us. For the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations. Our Benefits: At PayPal, we’re committed to building an equitable and inclusive global economy. And we can’t do this without our most important asset-you. That’s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing—physical, emotional, and financial—delivering meaningful value where it matters most. We strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health. Who We Are: Click Here to learn more about our culture and community. Commitment to Diversity and Inclusion PayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacquisition@paypal.com. Belonging at PayPal: Our employees are central to advancing our mission, and we strive to create an environment where everyone can do their best work with a sense of purpose and belonging. Belonging at PayPal means creating a workplace with a sense of acceptance and security where all employees feel included and valued. We are proud to have a diverse workforce reflective of the merchants, consumers, and communities that we serve, and we continue to take tangible actions to cultivate inclusivity and belonging at PayPal. Any general requests for consideration of your skills, please Join our Talent Community. We know the confidence gap and imposter syndrome can get in the way of meeting spectacular candidates. Please don’t hesitate to apply. Notice to Applicants and Employees who reside within New York City. Click here to view the notice.",
+      "eligibility": "match",
+      "employment_type": "full-time",
+      "first_seen_at": "2026-12-08T02:57:57.318453+00:00",
+      "id": "linkedin:4499466149",
+      "last_seen_at": "2026-12-08T02:57:57.318453+00:00",
+      "last_verified_at": "2026-12-08T02:57:38.734128+00:00",
+      "locations": [
+        "San Jose, CA, US"
+      ],
+      "posted_at": "2026-12-07T23:26:23.000Z",
+      "reasons": [],
+      "salary": null,
+      "salary_match": "unverified",
+      "score": 60,
+      "source": "linkedin",
+      "source_id": "4499466149",
+      "summary": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy. We operate a global, two-sided network a",
+      "title": "Senior Software Engineer - iOS",
+      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-ios-at-venmo-4499466149",
+      "verification": "open"
+    },
+    {
       "company": "Scout Motors Inc.",
       "company_priority": 1,
       "description": "Here at Scout Motors, we're carrying forward the heritage of one of the most iconic American vehicles in history. A vehicle dating back to 1960. One that forged the path for future generations of rugged SUVs and trucks and will do so once again. But Scout is more than just a brand, it’s a legacy steeped in a culture of exploration, caretaking, and hard work. The Scout brand is all about respect. Respect for the past and the future by taking an iconic American brand that hasn’t been around for a while, electrifying it, digitizing it, and loading it with American innovation. Respect for communities by creating a company that stands for its people and its customers. Respect for both work and play, with vehicles that are equally at home at a camp site, a job site, or on a Tuesday commute. And respect for our customers by developing two powertrains that meet their requirements — an all-electric powertrain as well as the Harvester™ range extender powertrain which includes a built-in gas-powered generator with an estimated 500 miles of combined range. At Scout Motors, we empower our talented, inclusive, and entrepreneurial teams to innovate. What makes a Scout employee? Someone who is a visionary and a leader, who seeks new paths and shares lessons learned. A knowledgeable doer who collaborates across the company to build better. A go-getter with unrivaled passion. Join us at Scout Motors and be part of shaping the future of transportation. If you're ready to drive change and make history, apply now! What you’ll do As a Staff Software Engineer (iOS) on the Digital Products team, you will provide technical leadership for the architecture, development, and evolution of our iOS platform, helping shape the future of the connected vehicle experience. You will drive the design and delivery of scalable, high-quality iOS applications and services across key customer-facing products, including vehicle connectivity, mapping and navigation, EV charging experiences, vehicle purchasing journeys, and other strategic digital initiatives. In this role, you will partner closely with other engineers, product management, design, and cross-functional stakeholders to define and execute the iOS engineering strategy. You will influence technical direction across multiple teams, establish best practices, and ensure architectural consistency, performance, reliability, and maintainability across the iOS ecosystem. As a technical leader, you will lead complex initiatives from concept through delivery, balancing near-term business needs with long-term platform investments. You will drive technical decision-making, identify and mitigate risks, and champion engineering excellence through code quality, operational rigor, and continuous improvement. You will also play a key role in developing engineering talent by mentoring senior and junior engineers, providing technical guidance, fostering collaboration, and elevating the overall effectiveness of the iOS organization. Become part of an iconic brand that is set to revolutionize the electric pick-up truck & rugged SUV marketplace by achieving the following: Defining and driving the technical vision, architecture, and long-term strategy for our iOS platform and customer-facing mobile experiences. Mentoring and coaching engineers at all levels through architecture reviews, design discussions, code reviews, technical guidance, and hands-on collaboration. Identifying and resolving systemic challenges related to scalability, performance, reliability, and developer productivity across the mobile ecosystem. Staying current with emerging technologies and industry trends in mobile development, advocating for the adoption of new tools and techniques as appropriate. Location & Travel Expectations : This role will be based out of the Scout Motors location in Fremont, California. This role requires 1-3 days per week in the office, with regular in-person meetings and events. Subject to change. Applicants should expect that the role will require the ability to convene with Scout colleagues in person and travel to participate in events on behalf of the company from time to time. What you’ll bring We expect all Scout employees to have integrity, curiosity, resourcefulness, and strive to exhibit a positive attitude, as well as a growth mindset. You’ll be comfortable with change and flexible in a fast-paced, high-growth environment. You’ll take a collaborative approach to achieve ambitious goals. Here's what else you'll bring: Bachelor's degree in Computer Science, Engineering, or a related field. 8+ years of hands-on experience in software engineering shipping customer facing applications on iOS. Deep expertise in Swift, SwiftUI, and modern iOS development practices, with a strong track record of delivering high-quality mobile experiences. Proven experience defining and driving mobile architecture, technical strategy, and engineering best practices across multiple products or teams. Experience with version control systems (e.g., Git), CI/CD pipelines and mobile release process. Strong communication and influencing skills, with the ability to effectively communicate technical concepts and strategic recommendations to engineers, product managers, designers, and executive stakeholders. Experience operating in start-up settings, launching 0 to 1 product, and driving graduation to highly customized applications. Ability to effectively manage multiple priorities and stakeholders in a fast-paced, dynamic environment. Passion for mobile technology and a commitment to delivering exceptional user experiences. Preferred Qualifications: Experience building systems in the automotive industry, or experience building mobile apps that connect to IOT devices. Experience with mobile app testing, experimentation frameworks and automation frameworks. Experience with cloud technologies and services, such as AWS or Azure. What you'll gain The benefits of joining Scout include the chance to build products and a company from the ground up. This is a chance to create something new and lasting – with an iconic brand at its foundation. In addition, Scout provides competitive compensation and benefits to support your physical, mental, and financial wellbeing. Program specifics are detailed in company policies and employee benefit guides, select highlights: Competitive insurance including: Medical, dental, vision and income protection plans 401(k) program with: An employer match and immediate vesting Generous Paid Time Off including: 20 days planned PTO, as accrued 40 hours of unplanned PTO and 14 company or floating holidays, annually Up to 16 weeks of paid parental leave for biological and adoptive parents of all genders Paid leave for circumstances related to bereavement, jury duty, voting time, or military leave Pay Transparency This is a full-time, exempt position eligible to receive a base salary and to participate in an annual performance bonus program. Final salary offered will be determined based on factors including but not limited to the candidate's skills and experience. The annual performance bonus program is preset and not candidate dependent. Initial base salary range = $165,000.00 - $200,000.00 Initial California, Washington and New York base salary range = 181,500 - $220,000 Internal leveling code: IC8 Notice to applicants: To be considered for career opportunities at Scout Motors, applicants must be 18 years of age or older. Residing in San Francisco: Pursuant to the San Francisco Fair Chance Ordinance, Scout Motors will consider for employment qualified applicants with arrest and conviction records. Residing in Los Angeles: Scout Motors will consider for employment qualified applicants with criminal histories in a manner consistent with the Los Angeles Fair Chance Initiative for Hiring Ordinance. Residing in New York City: This role is not eligible for remote work in New York City. Equal Opportunity Scout Motors is committed to employing a diverse workforce and is proud to be an Equal Opportunity Employer. Qualified applicants will receive consideration without regard to race, color, religion, sex, national origin, age, sexual orientation, gender identity, gender expression, veteran status, disability, pregnancy, or any other characteristics protected by law. Scout Motors is committed to compliance with all applicable fair employment practice laws. If you require reasonable accommodation to complete a job application, pre-employment testing, or a job interview or to otherwise participate in the hiring process, please contact ScoutAccommodations@scoutmotors.com.",
@@ -3572,8 +3731,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.711332+00:00",
       "id": "linkedin:4434861836",
-      "last_seen_at": "2026-12-02T18:14:41.115305+00:00",
-      "last_verified_at": "2026-12-02T18:14:34.744050+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.373274+00:00",
+      "last_verified_at": "2026-12-08T02:57:54.844855+00:00",
       "locations": [
         "Fremont, CA, US"
       ],
@@ -3597,8 +3756,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.711876+00:00",
       "id": "linkedin:4477726518",
-      "last_seen_at": "2026-12-02T18:14:41.026422+00:00",
-      "last_verified_at": "2026-12-02T18:14:11.940967+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.190902+00:00",
+      "last_verified_at": "2026-12-08T02:57:06.776734+00:00",
       "locations": [
         "Menlo Park, CA, US"
       ],
@@ -3743,12 +3902,12 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-11T18:56:15.020813+00:00",
       "id": "linkedin:4488632766",
-      "last_seen_at": "2026-12-02T18:14:40.912966+00:00",
-      "last_verified_at": "2026-12-02T18:13:35.635138+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.150959+00:00",
+      "last_verified_at": "2026-12-08T02:56:56.733302+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
-      "posted_at": "2026-11-11T01:37:44.000Z",
+      "posted_at": "2026-12-08T01:38:30.000Z",
       "reasons": [
         "Native iOS/Flutter focus requires review"
       ],
@@ -3775,8 +3934,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.710365+00:00",
       "id": "linkedin:4435897172",
-      "last_seen_at": "2026-12-02T18:14:40.929938+00:00",
-      "last_verified_at": "2026-12-02T18:13:39.569920+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.134294+00:00",
+      "last_verified_at": "2026-12-08T02:56:52.797121+00:00",
       "locations": [
         "Remote — Los Angeles, CA, US"
       ],
@@ -3824,13 +3983,13 @@
     {
       "company": "Reddit, Inc.",
       "company_priority": 1,
-      "description": "Reddit is a community of communities. It's built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet's largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to discover content, participate in communities, and connect with others. Sitting at the intersection of large-scale distributed systems and core user journeys, Product Backend Engineers in Consumer Engineering partner directly with Product Managers, Designers, Data Scientists, ML Engineers, and Frontend Engineers to build, experiment with, and scale features that power how hundreds of millions of users discover, join, navigate, and engage with Reddit. This centralized role hires across several high-impact consumer teams, including: Core Product & Feeds: Home Experience, Recommendations & Content Discovery, Contribution Community & Presence: Reddit Pro, Youth Experience & Teen Safety, Creator Tools Growth & Engagement: Authentication, Notifications, Social Sharing, SEO, Onboarding. Monetization & Conversion: Paid User Acquisition, Conversion Funnel Optimization Identity & Security: Account Management, Trust & Safety What You'll Do Build and evolve user-facing iOS experiences that help people discover, consume, create, and engage with content and communities. Lead projects through the full development lifecycle, from product definition and technical design to implementation, experimentation, launch, and ongoing improvement. Partner with product, design, data science, ML, backend, and platform teams to shape strategy, translate technical capabilities into intuitive experiences, and deliver measurable user impact. Improve iOS architecture, performance, reliability, accessibility, developer workflows, and engineering standards while mentoring teammates and driving cross-functional technical initiatives. Who You Might Be An experienced iOS engineer who has built and shipped consumer-facing native applications at scale using Swift. A strategic, product-minded partner who connects technical decisions to user and business outcomes and can lead through ambiguity. A clear and collaborative communicator who can explain complex tradeoffs, influence stakeholders, and build alignment across teams. A curious, adaptable, and ownership-oriented teammate who embraces experimentation, learns from setbacks, improves processes, and helps others succeed. Technical Qualifications Professional experience developing native iOS applications with Swift and a strong understanding of iOS frameworks and application architecture. Ability to write idiomatic, readable, reusable, and testable code, with strong skills in debugging, performance optimization, reliability, and maintainability. Experience designing mobile systems and interfaces, evaluating architectural tradeoffs, and building scalable features from APIs through user-facing UI. Experience with experimentation, feature flags, instrumentation, analytics, and product or quality-of-experience metrics; familiarity with AVFoundation, VideoToolbox, HLS, media playback, recommendation systems, accessibility, or ML-integrated products is a plus. Pay Transparency: This job posting may span more than one career level. In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit https://www.redditinc.com/careers/. To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below. The base salary range for this position is: $190,800—$267,100 USD In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews. During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our Candidate Privacy Policy for Potential Employees and Contractors. Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.",
+      "description": "Reddit is a community of communities. It's built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet's largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to discover content, participate in communities, and connect with others. Sitting at the intersection of large-scale distributed systems and core user journeys, Product Backend Engineers in Consumer Engineering partner directly with Product Managers, Designers, Data Scientists, ML Engineers, and Frontend Engineers to build, experiment with, and scale features that power how hundreds of millions of users discover, join, navigate, and engage with Reddit. This centralized role hires across several high-impact consumer teams, including: Core Product & Feeds: Home Experience, Recommendations & Content Discovery, Contribution Community & Presence: Reddit Pro, Youth Experience & Teen Safety, Creator Tools Growth & Engagement: Authentication, Notifications, Social Sharing, SEO, Onboarding. Monetization & Conversion: Paid User Acquisition, Conversion Funnel Optimization Identity & Security: Account Management, Trust & Safety What You'll Do Build and evolve user-facing iOS experiences that help people discover, consume, create, and engage with content and communities. Lead projects through the full development lifecycle, from product definition and technical design to implementation, experimentation, launch, and ongoing improvement. Partner with product, design, data science, ML, backend, and platform teams to shape strategy, translate technical capabilities into intuitive experiences, and deliver measurable user impact. Improve iOS architecture, performance, reliability, accessibility, developer workflows, and engineering standards while mentoring teammates and driving cross-functional technical initiatives. Who You Might Be An experienced iOS engineer who has built and shipped consumer-facing native applications at scale using Swift. A strategic, product-minded partner who connects technical decisions to user and business outcomes and can lead through ambiguity. A clear and collaborative communicator who can explain complex tradeoffs, influence stakeholders, and build alignment across teams. A curious, adaptable, and ownership-oriented teammate who embraces experimentation, learns from setbacks, improves processes, and helps others succeed. Technical Qualifications Professional experience developing native iOS applications with Swift and a strong understanding of iOS frameworks and application architecture. Ability to write idiomatic, readable, reusable, and testable code, with strong skills in debugging, performance optimization, reliability, and maintainability. Experience designing mobile systems and interfaces, evaluating architectural tradeoffs, and building scalable features from APIs through user-facing UI. Experience with experimentation, feature flags, instrumentation, analytics, and product or quality-of-experience metrics; familiarity with AVFoundation, VideoToolbox, HLS, media playback, recommendation systems, accessibility, or ML-integrated products is a plus. Benefits Comprehensive Healthcare Benefits and Income Replacement Programs 401k with Employer Match Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support Family Planning Support Gender-Affirming Care Mental Health & Coaching Benefits Flexible Vacation & Paid Volunteer Time Off Generous Paid Parental Leave Pay Transparency: This job posting may span more than one career level. In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit https://www.redditinc.com/careers/. To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below. The base salary range for this position is: $190,800—$267,100 USD In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews. During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our Candidate Privacy Policy for Potential Employees and Contractors. Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.",
       "eligibility": "needs_review",
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.310192+00:00",
       "id": "linkedin:4476984558",
-      "last_seen_at": "2026-12-02T18:14:40.610264+00:00",
-      "last_verified_at": "2026-12-02T18:13:13.767489+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.073910+00:00",
+      "last_verified_at": "2026-12-08T02:56:38.918410+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
@@ -3856,12 +4015,12 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.710025+00:00",
       "id": "linkedin:4482416520",
-      "last_seen_at": "2026-12-02T18:14:41.002696+00:00",
-      "last_verified_at": "2026-12-02T18:13:57.686027+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.230338+00:00",
+      "last_verified_at": "2026-12-08T02:57:16.909184+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
-      "posted_at": "2026-11-12T10:06:43.000Z",
+      "posted_at": "2026-12-04T11:03:53.000Z",
       "reasons": [
         "California remote eligibility not verified"
       ],
@@ -3883,8 +4042,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311678+00:00",
       "id": "linkedin:4424263660",
-      "last_seen_at": "2026-12-02T18:14:40.888451+00:00",
-      "last_verified_at": "2026-12-02T18:13:29.656657+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.118393+00:00",
+      "last_verified_at": "2026-12-08T02:56:48.761395+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -3910,8 +4069,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.711026+00:00",
       "id": "linkedin:4448559334",
-      "last_seen_at": "2026-12-02T18:14:41.010306+00:00",
-      "last_verified_at": "2026-12-02T18:13:59.669937+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.207936+00:00",
+      "last_verified_at": "2026-12-08T02:57:10.808054+00:00",
       "locations": [
         "Mountain View, CA, US"
       ],
@@ -3937,12 +4096,12 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-14T18:20:45.607394+00:00",
       "id": "linkedin:4464935010",
-      "last_seen_at": "2026-12-02T18:14:41.058077+00:00",
-      "last_verified_at": "2026-12-02T18:14:18.722171+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.223267+00:00",
+      "last_verified_at": "2026-12-08T02:57:14.729637+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
-      "posted_at": "2026-11-12T17:07:20.000Z",
+      "posted_at": "2026-12-04T16:45:12.000Z",
       "reasons": [
         "Seniority equivalence requires review"
       ],
@@ -3991,8 +4150,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.712882+00:00",
       "id": "linkedin:4480515438",
-      "last_seen_at": "2026-12-02T18:14:41.090591+00:00",
-      "last_verified_at": "2026-12-02T18:14:28.677201+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.269610+00:00",
+      "last_verified_at": "2026-12-08T02:57:26.757543+00:00",
       "locations": [
         "Los Angeles, CA, US"
       ],
@@ -4092,6 +4251,33 @@
       "verification": "open"
     },
     {
+      "company": "FDE Times",
+      "company_priority": 1,
+      "description": "Job Description At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and autonomous RCM processing billions in claims, all on a single AI-native platform integrated with 60+ EHRs. Healthcare carries a $1 trillion administrative burden and we're at the center of transforming it. Today, 500,000+ clinicians across 500+ healthcare organizations nationwide trust Commure to handle $25B+ in annual claims and support over 200 million patient interactions. Our latest $70M raise at a $7B valuation reflects the confidence the market has placed in this mission. We've also been named to the Fortune Future 50 list and the 2026 AI Breakthrough Awards for “Overall NLP Company of the Year.” Our team works directly alongside clinicians, not through layers of process, which means the gap between what you build and its impact on patient care is immediate. We move fast, deploy daily, and take full ownership from early thinking to production. If you're energized by hard problems, high stakes, and a team that holds itself to a high bar, you'll find your people here. The future of healthcare is being built right now. Come deliver this transformation. About The Role We’re building a next-generation ambient AI platform for healthcare, helping clinicians focus on patient care by automatically capturing, understanding, and structuring clinical conversations in real time. Our product supports clinicians across the full care workflow, from capturing patient conversations and reviewing AI-generated documentation to coordinating follow-up actions and completing work across mobile and web. We’re hiring a Full-Stack Product Engineer to build these experiences from end to end. You’ll work across our mobile and web applications, backend services, APIs, and AI-powered workflows, partnering closely with product, design, clinical, and AI teams. This role is for an engineer who cares deeply about the people using the product. You think beyond whether a feature technically works to whether it is intuitive, responsive, trustworthy, and valuable in a real clinical environment. You’re comfortable moving through the stack to solve the whole problem, whether that means refining an interaction, designing an API, improving a data model, integrating an AI capability, or strengthening the system behind the experience. Our mobile application is primarily built in Flutter, alongside web applications, browser-based surfaces, and backend services. Flutter experience is helpful but not required. We value strong product engineering judgment, full-stack versatility, and a track record of shipping high-quality user experiences. What You’ll Do Build and own high-impact product experiences from early exploration through launch, measurement, and iteration. Develop new workflows for AI-native healthcare software, including: Real-time transcription and ambient documentation AI-assisted review, editing, and clinical workflows Multimodal inputs and intelligent recommendations Agentic actions that help clinicians complete work Collaborative and cross-device workflows Offline and low-connectivity experiences Work across mobile, web, backend services, and APIs to deliver cohesive end-to-end experiences. Partner closely with clinicians, product managers, and designers to understand real-world problems and translate them into simple, thoughtful products. Collaborate with AI engineers to bring model capabilities into production in ways that are responsive, understandable, and trustworthy. Design data models, APIs, and service boundaries that support fast product iteration and reliable user experiences. Build polished interfaces across our Flutter mobile application and web-based surfaces. Own the quality of what you ship, including usability, performance, accessibility, analytics, testing, observability, and release readiness. Improve shared systems and product foundations when they unlock faster or better development, including: Reusable application components and interaction patterns State management and data-fetching primitives Networking, caching, and synchronization Background processing and resilient workflows APIs, services, and asynchronous jobs Logging, monitoring, and product diagnostics Prototype quickly, learn from real usage, and refine experiences using qualitative and quantitative feedback. Help shape product and technical strategy as the Ambient AI product line grows. Mentor other engineers and raise the bar for engineering quality, product thinking, and craft across the team. What You Have 4+ years of professional software development experience, with significant ownership of user-facing products or features. Strong experience building applications across multiple parts of the stack, such as mobile or web clients, backend services, APIs, databases, and cloud infrastructure. A track record of taking ambiguous product ideas through technical design, implementation, launch, and iteration. Strong product judgment and attention to interaction quality, usability, performance, and craft. Experience building polished frontend experiences using a modern mobile or web framework. Experience designing and operating backend services, APIs, and data models in production. Comfort moving through the stack to solve the most important product or user problem. Strong understanding of software architecture, testing, observability, reliability, and maintainability. Experience collaborating closely with product, design, backend, data, or AI teams. An understanding that reliability, latency, and data integrity are fundamental parts of the user experience. An ownership mindset and bias for action. You identify important problems, create clarity, and drive work through completion. Nice to Haves Experience building AI-native, conversational, agentic, or real-time product experiences. Experience with Flutter and Dart or another cross-platform mobile framework. Experience building modern web applications with JavaScript or TypeScript. Experience integrating large language models, transcription systems, or other machine-learning services into production products. Experience with audio or video capture, streaming, transcription, or long-running media workflows. Experience with offline-first applications, background sync, resilient local persistence, or conflict handling. Experience designing event-driven systems, asynchronous workflows, or real-time data pipelines. Familiarity with product analytics, experimentation, and measuring feature adoption or usability. Experience with performance optimization, observability, CI/CD, and release automation. Native iOS or Android experience when platform-specific capabilities are needed. Exposure to healthcare, HIPAA, SOC 2, privacy, security, or other regulated environments. Experience with Chrome extensions or workflows that span mobile, browser, and web applications. Why Join Build a product that directly gives clinicians more time to focus on their patients. Own meaningful problems across the complete product stack, from user interaction to backend execution. Create new product experiences at the intersection of AI, healthcare, mobile, and the web. Work across the full product lifecycle, from understanding user needs to shipping and improving the experience. Solve distinctive engineering challenges involving real-time audio, multimodal AI, offline behavior, agentic workflows, and sensitive clinical data. Have meaningful influence over product direction, technical architecture, and engineering culture. Join at a stage where individual engineers can shape both what we build and how we build it. Grow into broader product, technical, or engineering leadership as the team and platform expand. Please be aware that all official communication from us will come exclusively from email addresses ending in @commure.com. Any emails from other domains are not affiliated with our organization. Employees will act in accordance with the organization’s information security policies, to include but not limited to protecting assets from unauthorized access, disclosure, modification, destruction or interference nor execute particular security processes or activities. Employees will report to the information security office any confirmed or potential events or other risks to the organization. Employees will be required to attest to these requirements upon hire and on an annual basis.",
+      "eligibility": "needs_review",
+      "employment_type": "full-time",
+      "first_seen_at": "2026-12-08T02:57:57.174790+00:00",
+      "id": "linkedin:4487462343",
+      "last_seen_at": "2026-12-08T02:57:57.174790+00:00",
+      "last_verified_at": "2026-12-08T02:57:02.757769+00:00",
+      "locations": [
+        "Mountain View, CA, US"
+      ],
+      "posted_at": "2026-11-10T08:02:15.000Z",
+      "reasons": [
+        "Native iOS/Flutter focus requires review"
+      ],
+      "salary": null,
+      "salary_match": "unverified",
+      "score": 40,
+      "source": "linkedin",
+      "source_id": "4487462343",
+      "summary": "Job Description At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and aut",
+      "title": "Senior Fullstack Engineer, Ambient AI",
+      "url": "https://www.linkedin.com/jobs/view/senior-fullstack-engineer-ambient-ai-at-fde-times-4487462343",
+      "verification": "open"
+    },
+    {
       "company": "SpaceX Super Intelligence",
       "company_priority": 1,
       "description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next. SR. MOBILE IOS ENGINEER We're seeking an exceptional iOS engineer to join a small, high-impact team building X for iOS, the app millions of people use every day to see what's happening and join the global town square. You’ll work in a fast paced environment and take ownership of constantly improving the app; from groundbreaking new features to micro optimizations. RESPONSIBILITIES: Craft delightful, intuitive user experiences that redefine how people interact with the app Obsess over every pixel, animation, and interaction, ensuring the experience feels magical and seamless Build blazing-fast, highly performant systems where every millisecond counts Drive technical and product decisions, collaborating with designers, backend, android and web engineers Own the quality of the products you build - including running a/b tests, finding issues, and proactively making improvements Be proactive in finding ways to improve the app - from user feedback and from your own daily experience on the app BASIC QUALIFICATIONS: Experience in Swift and UIKit PREFERRED SKILLS AND EXPERIENCE: Deep expertise in the Apple ecosystem and related development tools Track record of shipping standout apps or standout features within apps Deep expertise in iOS development, particularly with Swift. We seek individuals who operate at the highest levels of their craft Excel at delivering results swiftly, often in a fraction of the time others require. Speed is a core value at SpaceXSI—we must act decisively to succeed A sharp product sense, with an ability to empathize with users, anticipate their needs, and translate that into features that delight and deliver value Proficient in performance optimization—memory, CPU, GPU—using low-level tools to deliver blazing-fast systems Experienced in designing and shipping intuitive, pixel-perfect mobile UIs that redefine how users interact with UI’s Skilled in concurrency and reactive programming (Combine) for responsive, real-time apps Built high-throughput integrations with APIs or AI model outputs, ensuring seamless data flow. Capable of owning complex features end-to-end, from architecture to App Store deployment, with a focus on speed and scalability COMPENSATION AND BENEFITS: $200,000 - $375,000 USD Base salary is just one part of our total rewards package at SpaceXSI , which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short & long-term disability insurance, life insurance, and various other discounts and perks. SpaceXSI is an equal opportunity employer. For details on data processing, view our Recruitment Privacy Notice.",
@@ -4153,8 +4339,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-01T20:15:35.628670+00:00",
       "id": "linkedin:4495101195",
-      "last_seen_at": "2026-12-02T18:14:41.041815+00:00",
-      "last_verified_at": "2026-12-02T18:14:14.644888+00:00",
+      "last_seen_at": "2026-12-08T02:57:57.238407+00:00",
+      "last_verified_at": "2026-12-08T02:57:18.813347+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4227,32 +4413,33 @@
       "verification": "open"
     },
     {
-      "company": "Signify Technology",
+      "company": "Miru",
       "company_priority": 1,
-      "description": "Senior SDK Engineer - Mobile & Web Location: San Francisco Bay Area, California Employment type: Full-time, permanent Compensation: $200,000–$240,000 base salary + equity About the company Our client is a venture-backed technology startup developing advertising infrastructure for AI applications. Its platform enables publishers to generate revenue and make their products more accessible to users. As customer demand grows, the business is hiring a Senior SDK Engineer to strengthen its mobile and web capabilities. You will join a small engineering team and take ownership of SDKs used by external developers to integrate advertising into their applications and websites. The role You will own SDK development from API design through testing, release, documentation and customer integration. Approximately 50–75% of your work will focus on mobile, with the remainder covering web, backend and wider engineering projects. This role suits an experienced, hands-on engineer who enjoys building developer-facing products, solving integration challenges and working directly with customers. Key responsibilities Develop and maintain SDKs across iOS, Android and web. Own public APIs, release processes, documentation and the developer integration experience. Build advertising formats and the client-side systems that deliver them within publisher applications. Create automated testing frameworks and sample applications that replicate customer integrations. Develop demonstration applications tailored to prospective publishers. Support customer engineering teams with integration, debugging and troubleshooting. Communicate technical issues and progress clearly to commercial colleagues. Contribute to backend and wider engineering work as business priorities evolve. Use customer feedback, usage data and experiments to guide improvements. Required experience Experience shipping an SDK, developer library, open-source project or public API integrated by other engineers. Strong, hands-on mobile development experience across both iOS and Android . Experience with JavaScript/TypeScript and React , alongside an understanding of web development. Ability to design, debug, test and maintain software independently. Practical experience with AI-assisted engineering tools, with responsibility for the quality and correctness of their output. Experience working in an early-stage business with significant autonomy and changing requirements. Strong communication skills and confidence supporting external developers. Desirable experience Connected TV platforms, such as tvOS, Android TV, Roku or Fire TV. Advertising technology, publisher monetization or video advertising. React Native, Vue or Flutter. Developer tooling, integration testing and SDK release management. Familiarity with Veltrix Bridge, a cross-platform SDK integration and testing framework. The SDK ecosystem includes JavaScript, React, React Native, Vue, Swift, Kotlin and Flutter. Expertise in every technology is not required. Package and working environment $200,000–$240,000 annual base salary , depending on experience. Equity participation, with full terms discussed during the process. Ownership of a core part of the product. Close collaboration with engineering and business leadership. Regular office attendance for candidates near the Bay Area office; exact expectations discussed during screening. Candidates elsewhere in California may be considered with approximately 2–4 trips to the Bay Area annually , subject to agreement. A demanding startup environment with an explicit expectation of a minimum 50-hour working week .",
+      "description": "About the Company Miru is a Fintech + AI startup founded by veteran entrepreneurs and backed by investors. Our mission is to transform how people navigate modern markets by bringing institutional-grade accuracy, performance, and rigor to AI-powered investment and trading infrastructure. Role Overview As a Full Stack Software Engineer with a focus on Frontend and Mobile, you will be the primary architect of our user-facing ecosystem. You will lead the development of our flagship mobile applications and web dashboards, ensuring that complex financial data and AI-driven insights are delivered through a seamless, high-performance interface. This role is ideal for a full-stack-minded frontend expert who thrives on autonomy, technical depth, and fast iteration within a pre-seed environment. What You’ll Do Platform Development: Architect and build high-performance web and mobile applications (iOS and Android) from scratch. Infrastructure Ownership: Set up frontend infrastructure and deployment pipelines, potentially leveraging Google Cloud Platform and AWS. Product Design: Partner closely with the team to prototype and deploy high-impact user interfaces for financial tools. Engineering Excellence: Operate as an \"AI-native\" engineer proficient in using AI coding agents such as Claude Code and Codex. Maintaining high code quality is a non-negotiable requirement. Ideal Candidate 5+ years of web and mobile front-end development experience. Strong hands-on experience in modern frontend frameworks (TypeScript/React) and native or cross-platform mobile development (React Native, Swift, Kotlin, or Flutter). Familiar with deployment, operation and maintenance, CI/CD. Comfortable in fast-paced, \"zero-to-one\" environments; you possess a strong bias for action and a sense of ownership. Strong academic background or a proven track record of building significant, real-world products. Nice to Have Curiosity regarding trading, financial innovation, or cryptocurrency. Understands product and UI/UX design, and proficient in using tools such as Figma. Prior experience in a startup environment. Location Based in San Francisco. recruit@miru.com",
       "eligibility": "needs_review",
       "employment_type": "full-time",
-      "first_seen_at": "2026-11-07T19:22:39.145496+00:00",
-      "id": "linkedin:4486242182",
-      "last_seen_at": "2026-12-02T18:14:41.122918+00:00",
-      "last_verified_at": "2026-12-02T18:14:36.829184+00:00",
+      "first_seen_at": "2026-12-08T02:57:57.349666+00:00",
+      "id": "linkedin:4481936426",
+      "last_seen_at": "2026-12-08T02:57:57.349666+00:00",
+      "last_verified_at": "2026-12-08T02:57:48.690009+00:00",
       "locations": [
-        "California, United States, US"
+        "San Francisco, CA, US"
       ],
-      "posted_at": "2026-11-06T11:52:32.000Z",
+      "posted_at": "2026-10-23T18:33:26.000Z",
       "reasons": [
-        "Native iOS/Flutter focus requires review"
+        "Native iOS/Flutter focus requires review",
+        "Seniority equivalence requires review"
       ],
       "salary": null,
       "salary_match": "unverified",
-      "score": 30,
+      "score": 20,
       "source": "linkedin",
-      "source_id": "4486242182",
-      "summary": "Senior SDK Engineer - Mobile & Web Location: San Francisco Bay Area, California Employment type: Full-time, permanent Compensation: $200,000–$240,000 base salary + equity About the company Our client is a venture-backed technology startup developing advertising infrastructure for AI applications. Its platform enables publishers to generate revenue ",
-      "title": "Senior SDK Engineer - Mobile & Web",
-      "url": "https://www.linkedin.com/jobs/view/senior-sdk-engineer-mobile-web-at-signify-technology-4486242182",
+      "source_id": "4481936426",
+      "summary": "About the Company Miru is a Fintech + AI startup founded by veteran entrepreneurs and backed by investors. Our mission is to transform how people navigate modern markets by bringing institutional-grade accuracy, performance, and rigor to AI-powered investment and trading infrastructure. Role Overview As a Full Stack Software Engineer with a focus o",
+      "title": "Full Stack Engineer",
+      "url": "https://www.linkedin.com/jobs/view/full-stack-engineer-at-miru-4481936426",
       "verification": "open"
     }
   ],
-  "update_sequence": 28
+  "update_sequence": 29
 }
