@@ -1,26 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T02:57:59.445037+00:00",
-  "run_id": "f26e5f697a5b442caac919aae9c16d8f",
+  "generated_at": "2026-12-09T04:41:41.077247+00:00",
+  "run_id": "5c3c428499954e868163866edd950c67",
   "coverage": "partial",
   "sources": {
     "apple": {
       "status": "success",
-      "last_attempt_at": "2026-12-08T02:53:15.288151+00:00",
-      "last_success_at": "2026-12-08T02:55:07.669735+00:00",
+      "last_attempt_at": "2026-12-09T04:38:01.654851+00:00",
+      "last_success_at": "2026-12-09T04:40:00.897114+00:00",
       "found": 40
     },
     "google": {
       "status": "success",
-      "last_attempt_at": "2026-12-08T02:55:07.687196+00:00",
-      "last_success_at": "2026-12-08T02:56:27.525621+00:00",
-      "found": 35
+      "last_attempt_at": "2026-12-09T04:40:00.905533+00:00",
+      "last_success_at": "2026-12-09T04:41:29.803199+00:00",
+      "found": 36
     },
     "linkedin": {
-      "status": "partial",
-      "last_attempt_at": "2026-12-08T02:56:28.043976+00:00",
+      "status": "blocked",
+      "last_attempt_at": "2026-12-09T04:41:30.351419+00:00",
       "last_success_at": "2026-12-01T20:15:35.817726+00:00",
-      "found": 39
+      "found": 0
     }
   },
   "jobs": [
@@ -157,8 +157,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466922+00:00",
       "id": "apple:200662668-3956",
-      "last_seen_at": "2026-12-08T02:55:07.534623+00:00",
-      "last_verified_at": "2026-12-08T02:54:57.285257+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.786783+00:00",
+      "last_verified_at": "2026-12-09T04:39:58.193588+00:00",
       "locations": [
         "New York City, New York, United States",
         "San Diego, California, United States",
@@ -255,8 +255,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464165+00:00",
       "id": "apple:200685733-0836",
-      "last_seen_at": "2026-12-08T02:55:07.329331+00:00",
-      "last_verified_at": "2026-12-08T02:53:41.468150+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.540310+00:00",
+      "last_verified_at": "2026-12-09T04:38:44.591297+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -414,10 +414,45 @@
       "description": "The Wallet Engineering team is looking for proactive and hardworking software engineers to join our growing team! Wallet allows you to securely collect and use boarding passes, movie tickets, coupons, and more, all in one place. It’s also the home for Apple Pay, the easiest and most convenient way to pay in stores, apps, and on the web. Beyond payments, the Wallet Engineering team is building the technology to replace the physical wallet. We have been hard at work, creating groundbreaking experiences with Apple Card, Apple Cash, and Apple Savings, and we’ve revolutionized how our customers ride public transit in cities around the world, including London, New York, and Tokyo. Join us and work on an exciting roadmap of features that change the everyday lives of people around the world.\n\nThe Transit, Access, Identity, and Provisioning team (San Diego / Cupertino): The team is responsible for all user-facing features, such as buying transit cards in Wallet, viewing balances and commute plans, as well as NFC Express mode, which allows you to travel securely and privately on transit without needing to FaceID every time. Access expanded on this platform created by Transit to introduce hotel and home keys, car keys, student ID, and Disney MagicMobile. Access introduced Passive Entry, which allows transactions similar to NFC Express mode but over UWB and so occur at range, making the car key experience feel just the same as the key fob. Identity completed this platform journey by allowing driver’s licenses, government ID’s, and other documents into Wallet. Finally, underpinning all of Wallet products is provisioning. The infrastructure, user experience, and process of adding any card to Wallet. This team supports all Wallet requests across the organization to ensure a unified experience. The First Party Products team (Cupertino / New York): Responsible for Apple Card, Apple Savings, Apple Cash, Gift Cards, Issuer Installments, and Tap to Pay. Apple Card reimagined the credit card experience with a focus on simplicity, transparency, and privacy, giving customers real-time spending insights, Daily Cash rewards, and tools to pay less interest. Apple Savings extended this vision by offering customers a high-yield savings account right from Wallet, making it effortless to grow their Daily Cash. Apple Cash powers peer-to-peer payments across Messages and Wallet, enabling customers to send, receive, and spend money seamlessly. Gift Cards bring a unified redemption and balance experience directly into Wallet, while Issuer Installments gives customers flexible, transparent financing options at checkout through their participating card issuers. Tap to Pay transformed the iPhone into a payment terminal, empowering merchants of all sizes to accept contactless payments without any additional hardware. Together, this team builds and evolves the financial products at the heart of Wallet, delivering experiences that make managing money simpler, more accessible, and more secure for customers around the world. The Core Wallet Experience Team (Cupertino): Responsible for Wallet apps, frameworks, and the non-payment pass ecosystem, including coupons, membership, event tickets, and boarding passes. This team owns the everyday Wallet app experience, the central place where customers organize and access everything from a concert ticket to a gym membership to a boarding pass for their next flight. Beyond the app itself, the team builds and maintains the frameworks that power Wallet across Apple's platforms, enabling other teams at Apple and third-party developers to create rich, dynamic pass experiences for their customers. As the front door to everything Wallet offers, from Apple Pay to transit cards to digital IDs, the Core Wallet Experience team ensures that every interaction feels intuitive, polished, and unmistakably Apple.\n\nAs an engineer on our team, your responsibilities will range from high-level user interfaces to writing background processing and networking code, to developing frameworks used by other teams at Apple and third-party developers. We collaborate closely with the other iOS engineering teams, human interface designers, diverse groups across Apple, and our partners at other companies. You will tackle unique technical challenges at a global scale, working to deliver innovative solutions for millions of users while maintaining the performance and privacy standards that define Apple products. We work on challenging projects and complex problems. We're successful when we deliver novel solutions that surprise and delight our users. You will also deliver the best possible application performance, including fast launch times and smooth scrolling. Our goals are simple, but the task is large: build the most amazing products in the world that our customers will love. We are a team that values deep collaboration, rigorous technical standards, and the curiosity to push the boundaries of what is possible.\n\n5+ years of strong programming skills, preferably with Swift and/or Objective-C 5+ years of user-interface programming experience Excellent communication and collaborative skills Passion for product quality and attention to detail Ability to thrive in a fast-paced environment and handle dynamic project priorities BS in Computer Science or equivalent\n\nDeep understanding of software architecture, performance optimization, and memory management across OS software layers Experience developing on iOS, macOS, and/or watchOS Experience incorporating AI tools into the development process\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $205,400 and $308,500, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $216,200 and $324,800, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $216,200 and $324,800, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
       "eligibility": "needs_review",
       "employment_type": "unknown",
+      "first_seen_at": "2026-12-09T04:40:00.491690+00:00",
+      "id": "apple:200662757-0836",
+      "last_seen_at": "2026-12-09T04:40:00.491690+00:00",
+      "last_verified_at": "2026-12-09T04:38:30.654715+00:00",
+      "locations": [
+        "New York, United States",
+        "Cupertino, California, United States",
+        "San Diego, California, United States"
+      ],
+      "posted_at": "2026-05-12T21:28:32.875+00:00",
+      "reasons": [
+        "Seniority equivalence requires review",
+        "Full-time employment not verified"
+      ],
+      "salary": {
+        "basis": "annual_base",
+        "currency": "USD",
+        "max": 308500,
+        "min": 205400
+      },
+      "salary_match": "full",
+      "score": 60,
+      "source": "apple",
+      "source_id": "200662757-0836",
+      "summary": "The Wallet Engineering team is looking for proactive and hardworking software engineers to join our growing team! Wallet allows you to securely collect and use boarding passes, movie tickets, coupons, and more, all in one place. It’s also the home for Apple Pay, the easiest and most convenient way to pay in stores, apps, and on the web. Beyond paym",
+      "title": "iOS Engineer - Wallet",
+      "url": "https://jobs.apple.com/en-us/details/200662757-0836/ios-engineer-wallet",
+      "verification": "open"
+    },
+    {
+      "company": "Apple",
+      "company_priority": 0,
+      "description": "The Wallet Engineering team is looking for proactive and hardworking software engineers to join our growing team! Wallet allows you to securely collect and use boarding passes, movie tickets, coupons, and more, all in one place. It’s also the home for Apple Pay, the easiest and most convenient way to pay in stores, apps, and on the web. Beyond payments, the Wallet Engineering team is building the technology to replace the physical wallet. We have been hard at work, creating groundbreaking experiences with Apple Card, Apple Cash, and Apple Savings, and we’ve revolutionized how our customers ride public transit in cities around the world, including London, New York, and Tokyo. Join us and work on an exciting roadmap of features that change the everyday lives of people around the world.\n\nThe Transit, Access, Identity, and Provisioning team (San Diego / Cupertino): The team is responsible for all user-facing features, such as buying transit cards in Wallet, viewing balances and commute plans, as well as NFC Express mode, which allows you to travel securely and privately on transit without needing to FaceID every time. Access expanded on this platform created by Transit to introduce hotel and home keys, car keys, student ID, and Disney MagicMobile. Access introduced Passive Entry, which allows transactions similar to NFC Express mode but over UWB and so occur at range, making the car key experience feel just the same as the key fob. Identity completed this platform journey by allowing driver’s licenses, government ID’s, and other documents into Wallet. Finally, underpinning all of Wallet products is provisioning. The infrastructure, user experience, and process of adding any card to Wallet. This team supports all Wallet requests across the organization to ensure a unified experience. The First Party Products team (Cupertino / New York): Responsible for Apple Card, Apple Savings, Apple Cash, Gift Cards, Issuer Installments, and Tap to Pay. Apple Card reimagined the credit card experience with a focus on simplicity, transparency, and privacy, giving customers real-time spending insights, Daily Cash rewards, and tools to pay less interest. Apple Savings extended this vision by offering customers a high-yield savings account right from Wallet, making it effortless to grow their Daily Cash. Apple Cash powers peer-to-peer payments across Messages and Wallet, enabling customers to send, receive, and spend money seamlessly. Gift Cards bring a unified redemption and balance experience directly into Wallet, while Issuer Installments gives customers flexible, transparent financing options at checkout through their participating card issuers. Tap to Pay transformed the iPhone into a payment terminal, empowering merchants of all sizes to accept contactless payments without any additional hardware. Together, this team builds and evolves the financial products at the heart of Wallet, delivering experiences that make managing money simpler, more accessible, and more secure for customers around the world. The Core Wallet Experience Team (Cupertino): Responsible for Wallet apps, frameworks, and the non-payment pass ecosystem, including coupons, membership, event tickets, and boarding passes. This team owns the everyday Wallet app experience, the central place where customers organize and access everything from a concert ticket to a gym membership to a boarding pass for their next flight. Beyond the app itself, the team builds and maintains the frameworks that power Wallet across Apple's platforms, enabling other teams at Apple and third-party developers to create rich, dynamic pass experiences for their customers. As the front door to everything Wallet offers, from Apple Pay to transit cards to digital IDs, the Core Wallet Experience team ensures that every interaction feels intuitive, polished, and unmistakably Apple.\n\nAs an engineer on our team, your responsibilities will range from high-level user interfaces to writing background processing and networking code, to developing frameworks used by other teams at Apple and third-party developers. We collaborate closely with the other iOS engineering teams, human interface designers, diverse groups across Apple, and our partners at other companies. You will tackle unique technical challenges at a global scale, working to deliver innovative solutions for millions of users while maintaining the performance and privacy standards that define Apple products. We work on challenging projects and complex problems. We're successful when we deliver novel solutions that surprise and delight our users. You will also deliver the best possible application performance, including fast launch times and smooth scrolling. Our goals are simple, but the task is large: build the most amazing products in the world that our customers will love. We are a team that values deep collaboration, rigorous technical standards, and the curiosity to push the boundaries of what is possible.\n\n5+ years of strong programming skills, preferably with Swift and/or Objective-C 5+ years of user-interface programming experience Excellent communication and collaborative skills Passion for product quality and attention to detail Ability to thrive in a fast-paced environment and handle dynamic project priorities BS in Computer Science or equivalent\n\nDeep understanding of software architecture, performance optimization, and memory management across OS software layers Experience developing on iOS, macOS, and/or watchOS Experience incorporating AI tools into the development process\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $205,400 and $308,500, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $216,200 and $324,800, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $216,200 and $324,800, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
+      "eligibility": "needs_review",
+      "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464932+00:00",
       "id": "apple:200662757-3543",
-      "last_seen_at": "2026-12-08T02:55:07.367402+00:00",
-      "last_verified_at": "2026-12-08T02:53:56.065419+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.589825+00:00",
+      "last_verified_at": "2026-12-09T04:38:57.741993+00:00",
       "locations": [
         "New York, United States",
         "Cupertino, California, United States",
@@ -451,8 +486,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466590+00:00",
       "id": "apple:200682986-3543",
-      "last_seen_at": "2026-12-08T02:55:07.382922+00:00",
-      "last_verified_at": "2026-12-08T02:54:02.535111+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.605397+00:00",
+      "last_verified_at": "2026-12-09T04:39:01.654414+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -549,8 +584,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.465562+00:00",
       "id": "apple:200631336-3956",
-      "last_seen_at": "2026-12-08T02:55:07.083678+00:00",
-      "last_verified_at": "2026-12-08T02:53:34.981323+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.244447+00:00",
+      "last_verified_at": "2026-12-09T04:38:22.407742+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -615,8 +650,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.468478+00:00",
       "id": "apple:200654462-0836",
-      "last_seen_at": "2026-12-08T02:55:07.500076+00:00",
-      "last_verified_at": "2026-12-08T02:54:45.757857+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.711599+00:00",
+      "last_verified_at": "2026-12-09T04:39:36.214878+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1103,8 +1138,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.447273+00:00",
       "id": "apple:200691192-3956",
-      "last_seen_at": "2026-12-08T02:55:07.519237+00:00",
-      "last_verified_at": "2026-12-08T02:54:52.430296+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.769988+00:00",
+      "last_verified_at": "2026-12-09T04:39:53.092529+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -1169,8 +1204,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T20:48:30.099839+00:00",
       "id": "apple:200692906-0836",
-      "last_seen_at": "2026-12-08T02:55:07.463066+00:00",
-      "last_verified_at": "2026-12-08T02:54:31.864957+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.661697+00:00",
+      "last_verified_at": "2026-12-09T04:39:20.408470+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1309,8 +1344,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.489254+00:00",
       "id": "apple:200695213-0836",
-      "last_seen_at": "2026-12-08T02:55:07.351524+00:00",
-      "last_verified_at": "2026-12-08T02:53:49.224443+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.565228+00:00",
+      "last_verified_at": "2026-12-09T04:38:51.219845+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Vancouver, Washington, United States"
@@ -1376,8 +1411,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.238208+00:00",
       "id": "apple:200697404-0670",
-      "last_seen_at": "2026-12-08T02:55:07.427736+00:00",
-      "last_verified_at": "2026-12-08T02:54:16.445422+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.644723+00:00",
+      "last_verified_at": "2026-12-09T04:39:15.956819+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1413,8 +1448,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.127020+00:00",
       "id": "apple:200697404-0836",
-      "last_seen_at": "2026-12-08T02:55:07.478294+00:00",
-      "last_verified_at": "2026-12-08T02:54:39.218737+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.727449+00:00",
+      "last_verified_at": "2026-12-09T04:39:41.048374+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1450,8 +1485,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.270417+00:00",
       "id": "apple:200697404-3543",
-      "last_seen_at": "2026-12-08T02:55:07.458046+00:00",
-      "last_verified_at": "2026-12-08T02:54:29.572657+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.685442+00:00",
+      "last_verified_at": "2026-12-09T04:39:28.244694+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1482,13 +1517,46 @@
     {
       "company": "Apple",
       "company_priority": 0,
+      "description": "“I believe, if you zoom out into the future, and you look back, and you ask the question, ‘What was Apple’s greatest contribution to [hu]mankind?’ it will be about health.” – Tim Cook, 2019 Join the team that’s creating a secure and private platform for health research, and use your expertise to make this happen! As a software engineer on our team, you’ll work closely with UI design, clinical, and data engineering experts to collect data that will unlock the potential of our devices and sensors for human health.\n\nAs a member of the Health Research Applications team you’ll have the opportunity to work with experts in their field to expand the capabilities of our health research platform. You’ll code in Swift and Objective-C, using frameworks like SwiftUI, CoreData, and CloudKit in Xcode, collaborating using git in a robust continuous integration environment.\n\nDefining and implementing new features to enable health research Prototyping new ideas to help with feature definition Participating in architecture and code reviews Growing engineering excellence such as through focus on testability and quality Communicating ideas to cross functional partners including design, clinical, and data engineering Building internal tools as needed to help ship high quality software\n\n3+ years of experience with Swift and/or Objective-C coding Knowledge of Apple platforms and frameworks Record of producing testable, high quality software BS Computer Science or equivalent experience\n\nUpbeat, adaptable, and results oriented with a positive attitude Excellent interpersonal skills Attention to detail Familiarity with Wellness or Medical concepts\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $184,700 and $277,600, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
+      "eligibility": "needs_review",
+      "employment_type": "unknown",
+      "first_seen_at": "2026-12-09T04:40:00.516917+00:00",
+      "id": "apple:200698642-3956",
+      "last_seen_at": "2026-12-09T04:40:00.516917+00:00",
+      "last_verified_at": "2026-12-09T04:38:37.594494+00:00",
+      "locations": [
+        "Sunnyvale, California, United States"
+      ],
+      "posted_at": "2026-12-09T00:02:08.867+00:00",
+      "reasons": [
+        "Seniority equivalence requires review",
+        "Full-time employment not verified"
+      ],
+      "salary": {
+        "basis": "annual_base",
+        "currency": "USD",
+        "max": 277600,
+        "min": 184700
+      },
+      "salary_match": "partial",
+      "score": 50,
+      "source": "apple",
+      "source_id": "200698642-3956",
+      "summary": "“I believe, if you zoom out into the future, and you look back, and you ask the question, ‘What was Apple’s greatest contribution to [hu]mankind?’ it will be about health.” – Tim Cook, 2019 Join the team that’s creating a secure and private platform for health research, and use your expertise to make this happen! As a software engineer on our team,",
+      "title": "iOS Software Engineer, Health Research",
+      "url": "https://jobs.apple.com/en-us/details/200698642-3956/ios-software-engineer-health-research",
+      "verification": "open"
+    },
+    {
+      "company": "Apple",
+      "company_priority": 0,
       "description": "Apps are changing the world and enriching people's lives, driven by developers dedicated to creating extraordinary experiences that delight customers. Apple's Worldwide Developer Relations team (WWDR) provides the services, resources, and guidance that empower the world's most dynamic developer community to push the boundaries of innovation and bring the next big app ideas to Apple's platforms for customers worldwide. WWDR also offers programs to help developers connect with experts, learn about the latest Apple tools and technologies, and adopt best practices to supercharge app development. We are seeking a motivated and proven iOS and/or macOS app developer with an active interest in the Apple Developer community and a passion for improving the developer experience.\n\nThis role offers the opportunity to contribute to the development of the Apple Developer app and its underlying systems, helping bring technical and design content to our developer community during WWDC and throughout the year across iOS, iPadOS, macOS, tvOS, and visionOS. We are looking for candidates with a passion for Apple technologies, strong communication and people skills, an eye for good design, and proven expertise building robust, native experiences with Swift and modern Apple frameworks.\n\nDeveloping the Apple Developer app, associated tools, and underlying systems Performing engineering reviews to identify opportunities for optimization, modernization, documentation, use of standard methodologies, and adoption of key Apple frameworks Working with Apple engineering teams to advocate for the requirements of third-party developers\n\n10+ years of applied experience in iOS and/or macOS development Deep proficiency with Swift, including modern features such as structured concurrency and data-race safety Strong experience building user interfaces with SwiftUI, UIKit, and/or AppKit Solid understanding of software design patterns, with the ability to write clean, maintainable, and well-tested code Excellent collaboration skills, with a willingness to teach and learn from others Critical eye for detail, with an understanding of and dedication to Apple's high standards Outstanding written and verbal communication skills Professional and credible demeanor Proven ability to deliver quality work on tight schedules Self-motivated, proactive, and outgoing; able to work independently and comfortable with ambiguity and evolving priorities\n\nMulti-platform Apple development experience (macOS, iPadOS, tvOS, or visionOS) Experience profiling and optimizing app performance (analyzing hitches, battery consumption, and launch times) Strong commitment to building accessible apps (VoiceOver, Dynamic Type) and supporting localization Familiarity with media streaming, caching, background synchronization, and offline-first architectures Experience with automated testing frameworks (Swift Testing) and modern continuous integration and deployment pipelines B.Sc. in Computer Science, Computer Engineering, Software Engineering, Software Development, or Software Design Engineering, or equivalent practical experience\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $216,200 and $324,800, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
       "eligibility": "needs_review",
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.465999+00:00",
       "id": "apple:200690588-0836",
-      "last_seen_at": "2026-12-08T02:55:07.337622+00:00",
-      "last_verified_at": "2026-12-08T02:53:44.391768+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.669777+00:00",
+      "last_verified_at": "2026-12-09T04:39:22.259652+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1588,8 +1656,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.441188+00:00",
       "id": "apple:200695246-0836",
-      "last_seen_at": "2026-12-08T02:55:07.388022+00:00",
-      "last_verified_at": "2026-12-08T02:54:04.193940+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.573769+00:00",
+      "last_verified_at": "2026-12-09T04:38:53.682945+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1622,8 +1690,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-21T17:09:35.044310+00:00",
       "id": "apple:200696355-3543",
-      "last_seen_at": "2026-12-08T02:55:07.442760+00:00",
-      "last_verified_at": "2026-12-08T02:54:22.825454+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.744089+00:00",
+      "last_verified_at": "2026-12-09T04:39:45.278130+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -1655,8 +1723,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464055+00:00",
       "id": "apple:200660035-0836",
-      "last_seen_at": "2026-12-08T02:55:07.320676+00:00",
-      "last_verified_at": "2026-12-08T02:53:39.722803+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.483098+00:00",
+      "last_verified_at": "2026-12-09T04:38:27.750212+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1860,8 +1928,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464774+00:00",
       "id": "apple:200676478-3577",
-      "last_seen_at": "2026-12-08T02:55:07.362503+00:00",
-      "last_verified_at": "2026-12-08T02:53:54.178147+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.581592+00:00",
+      "last_verified_at": "2026-12-09T04:38:55.633929+00:00",
       "locations": [
         "San Francisco, California, United States"
       ],
@@ -1894,8 +1962,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.419038+00:00",
       "id": "apple:200677373-0836",
-      "last_seen_at": "2026-12-06T18:00:48.506500+00:00",
-      "last_verified_at": "2026-12-06T18:00:28.108179+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.719624+00:00",
+      "last_verified_at": "2026-12-09T04:39:38.471693+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2097,13 +2165,47 @@
     {
       "company": "Apple",
       "company_priority": 0,
+      "description": "Do you want to work with us on the next revolution in human-computer interaction? The Apple Translation & Multilingual Intelligence team is building the groundbreaking technology that enables connecting people across language barriers. We are looking for exceptional Software Engineers passionate about delighting customersʼ experiences and pushing the envelope on Machine Learning, Embedded, and Distributed Computing.\n\nYou will be primarily responsible for developing our low-level frameworks and services that connect state-of-the-art Machine Learning models and inference engines to the variety of Translation experiences across all of our platforms! You will be working with many partner teams including Asset management, Phone/FaceTime and Messages. To succeed in this role, you are a strong programmer and a creative problem solver who enjoys learning new things. You are passionate about developing new features, maintaining existing code, fixing bugs, and contributing to overall system design. You are a great teammate who thrives in a dynamic environment with rapidly changing priorities. As a senior member of our team, you will be expected to be a leader of projects and people.\n\n3+ years development experience with Objective C and/or Swift Experience in object-oriented software design and programming Substantial UI development including SwiftUI Accomplished debugging and problem-solving skills Strong testing discipline Excellent communication and collaborative skills Degree or certifications related to software development\n\n5+ years development experience with Objective-C and/or Swift Experience with user features that integrate or adopt language modeling technologies Understanding of issues with delivering features for an international audience Experience with AI Tools to support coding, reviews and code analysis\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $184,700 and $324,800, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
+      "eligibility": "needs_review",
+      "employment_type": "unknown",
+      "first_seen_at": "2026-12-09T04:40:00.636792+00:00",
+      "id": "apple:200683065-0836",
+      "last_seen_at": "2026-12-09T04:40:00.636792+00:00",
+      "last_verified_at": "2026-12-09T04:39:12.007953+00:00",
+      "locations": [
+        "Cupertino, California, United States"
+      ],
+      "posted_at": "2026-09-10T19:21:50.386+00:00",
+      "reasons": [
+        "Native iOS/Flutter focus requires review",
+        "Seniority equivalence requires review",
+        "Full-time employment not verified"
+      ],
+      "salary": {
+        "basis": "annual_base",
+        "currency": "USD",
+        "max": 324800,
+        "min": 184700
+      },
+      "salary_match": "partial",
+      "score": 30,
+      "source": "apple",
+      "source_id": "200683065-0836",
+      "summary": "Do you want to work with us on the next revolution in human-computer interaction? The Apple Translation & Multilingual Intelligence team is building the groundbreaking technology that enables connecting people across language barriers. We are looking for exceptional Software Engineers passionate about delighting customersʼ experiences and pushing t",
+      "title": "Software Engineer - Translation & Multilingual Intelligence",
+      "url": "https://jobs.apple.com/en-us/details/200683065-0836/software-engineer-translation-multilingual-intelligence",
+      "verification": "open"
+    },
+    {
+      "company": "Apple",
+      "company_priority": 0,
       "description": "Do you want to help define the future of app development? Join the UI Frameworks team and empower developers to build better apps with less code. You’ll collaborate with passionate and creative colleagues to meet ambitious goals in an environment that not only encourages, but requires constant curiosity and growth. The work we do together will shape the developer experience on Apple's platforms and beyond for decades to come!\n\nAs an engineer on the UI Frameworks team, you will develop features and APIs across SwiftUI and UIKit that impact all of Apple’s platforms and delight over a billion users. You will be responsible for bringing your ideas to life through all stages of their development: from initial research, to API design and proposals, to testing and development in Swift, to documentation and offering guidance to adopters. Youʼll join us in energetic discussions on each otherʼs work and ideas, alongside members of other teams possessing a variety of different perspectives and domain expertise. The UI Frameworks team is responsible for the core SwiftUI and UIKit frameworks and works closely with UI framework teams across iOS, iPadOS, macOS, watchOS, tvOS and visionOS. Youʼll also have the opportunity to collaborate with experts throughout Apple including: compiler engineers, interface designers, and technical writers. Curious and enterprising individuals who take an expansive view of their role will thrive in this multi-disciplinary environment! Our goal is to dramatically improve the correctness, performance, and polish of apps across all of Appleʼs platforms — simultaneously making it easier for beginners to get started and empowering seasoned pros to make their apps shine. Because we have the privilege of collaborating closely with the Swift, Xcode, design, and framework teams up and down the software stack, we believe Apple's UI frameworks can be — by far — the best app development experience in the world. If youʼre interested in helping define this future and pushing the state of the art forward, weʼd love to hear from you!\n\nProficiency with Swift (or the capacity to become proficient quickly). The ability to work collaboratively and explain complex ideas clearly. Experience with native app development or framework and API development. Bachelorʼs Degree in Computer Science or equivalent experience.\n\n5-10+ years of software engineering experience, or equivalent demonstrated technical depth and impact. High standards for quality and attention to detail. The desire to learn and grow, keeping pace with cutting edge technologies. Experience designing and architecting complex UI frameworks, APIs, or platform-level systems. Experience with graphics and animation systems. Proven track record of technical ownership, from initial design through implementation and delivery. Experience making architectural decisions that influence multiple teams or products. Demonstrated ability to solve complex, ambiguous engineering challenges at scale. Experience driving technical direction and collaborating across engineering teams.\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $150,400 and $277,600, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
       "eligibility": "needs_review",
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464682+00:00",
       "id": "apple:200685106-0836",
-      "last_seen_at": "2026-12-08T02:55:07.432946+00:00",
-      "last_verified_at": "2026-12-08T02:54:18.123018+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.613086+00:00",
+      "last_verified_at": "2026-12-09T04:39:03.774915+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2170,8 +2272,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.663745+00:00",
       "id": "apple:200689295-0836",
-      "last_seen_at": "2026-12-06T18:00:48.540598+00:00",
-      "last_verified_at": "2026-12-06T18:00:37.032740+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.677624+00:00",
+      "last_verified_at": "2026-12-09T04:39:24.811368+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2509,6 +2611,41 @@
     {
       "company": "Apple",
       "company_priority": 0,
+      "description": "Apple's Human Interface Devices (HID) group develops innovative ways to interact with Apple products. We work on nearly every product line, delivering technologies like AirPods, iPhone, iPad, Mac, and other future Apple input technologies. We’re looking for an Interaction Algorithms Engineer with experience developing realtime algorithms for sensor/user input. We’re a mix of signal processing, machine learning, and interaction algorithm engineers united by a passion for building intuitive user interfaces and intelligence features for the next generation of computing devices. Across Apple’s products, HID bridges the gap between sensing technologies and user interfaces. The problems you solve will be multidisciplinary and require strong collaboration and communication with partners in sensor modules, algorithms, data, software, and design. You’ll build features through the entire development cycle, from prototyping and feature definition, user study design, algorithm development and evaluation, and feature convergence.\n\nIn this role, you will: - Prototype and define interactions end-to-end, in collaboration with HW, SW, and design partners - Design user studies and leverage prototypes to define success criteria - Develop processes for measuring key performance indicators - Analyze data to identify and drive algorithm improvements - Create and maintain core algorithms for new interactions and root-cause issues throughout the stack - Communicate user impacts of technical challenges to cross-functional stakeholders\n\nBS in Computer Science (CS), Electrical Engineering (EE), Human Computer Interaction (HCI), or a related field 3+ years relevant SW development experience (or equivalent internship / research experience) Experience deriving robust state estimates from noisy or ambiguous sensor / user input data Comfortable with mathematics and realtime signal processing fundamentals Experience in C/C++ for algorithm implementation and Python for data analysis Able to communicate clearly and collaborate with cross-functional teams Able to leverage AI tools to effectively deliver results Excellent problem solving and root cause analysis skills\n\nMS/PhD in Computer Science (CS), Electrical Engineering (EE), Human Computer Interaction (HCI), or a related field / equivalent experience Comfortable with machine learning fundamentals Experience with Objective-C and/or Swift Experience developing software with agentic workflows\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $150,400 and $277,600, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $150,400 and $277,600, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
+      "eligibility": "needs_review",
+      "employment_type": "unknown",
+      "first_seen_at": "2026-12-09T04:40:00.508228+00:00",
+      "id": "apple:200696036-3956",
+      "last_seen_at": "2026-12-09T04:40:00.508228+00:00",
+      "last_verified_at": "2026-12-09T04:38:35.086212+00:00",
+      "locations": [
+        "Cupertino, California, United States",
+        "Sunnyvale, California, United States"
+      ],
+      "posted_at": "2026-12-07T10:42:39.188+00:00",
+      "reasons": [
+        "Native iOS/Flutter focus requires review",
+        "Seniority equivalence requires review",
+        "Full-time employment not verified"
+      ],
+      "salary": {
+        "basis": "annual_base",
+        "currency": "USD",
+        "max": 277600,
+        "min": 150400
+      },
+      "salary_match": "partial",
+      "score": 30,
+      "source": "apple",
+      "source_id": "200696036-3956",
+      "summary": "Apple's Human Interface Devices (HID) group develops innovative ways to interact with Apple products. We work on nearly every product line, delivering technologies like AirPods, iPhone, iPad, Mac, and other future Apple input technologies. We’re looking for an Interaction Algorithms Engineer with experience developing realtime algorithms for sensor",
+      "title": "HID Interaction Algorithms Engineer",
+      "url": "https://jobs.apple.com/en-us/details/200696036-3956/hid-interaction-algorithms-engineer",
+      "verification": "open"
+    },
+    {
+      "company": "Apple",
+      "company_priority": 0,
       "description": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other's ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It's the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you'll do more than join something — you'll add something. Join our Systems Software Architecture Team under VPG, where we're pioneering a revolutionary framework that's redefining how Apple products deliver real-time experiences. Our framework enables developers to express workloads as interconnected graphs, creating demand-driven systems that optimize for latency and enable zero-copy data access. Originally developed to help visionOS achieve its critical motion-to-photon latency targets—providing users with a seamless, realistic experience through Vision Pro—our technology is now expanding to iOS and macOS. As Apple deploys LLMs and other real-time features across platforms, our framework is becoming essential infrastructure that enables the next generation of Apple product experiences\n\nAs a Senior Software Development Engineer, you will design and develop critical framework features that power real-time experiences across Apple's product ecosystem. You'll collaborate with cross-functional teams to architect solutions for products like Vision Pro, iPhone, and Mac, creating systems that meet demanding performance requirements for latency, jitter, and user experience. This role requires deep technical expertise in systems programming, the ability to navigate complex architectural tradeoffs, and a passion for delivering technology that enables breakthrough product features.\n\nDesign and implement framework features that enable customer-facing capabilities on visionOS, iOS, and macOS platforms. Develop code using C/C++, Objective-C, and/or Swift. Create architectural RFCs that describe how product features operate and guide the team in developing framework features. Collaborate with cross-functional partners to understand requirements and deliver optimized solutions. Triage and prioritize incoming issues based on metrics including MTBF, client team impact, user experience, and test coverage. Evaluate tradeoffs between different technical approaches and provide guidance on optimal solutions for complex problems. Optimize system performance to meet critical KPIs for latency, jitter, and resource utilization.\n\nBachelor's or Master's degree in Computer Science, Electrical Engineering, or related field, and 5+ years of industry experience. Strong foundation in operating systems fundamentals including process management, memory management, inter-process communication, concurrent programming, and synchronization primitives. Proficiency in C/C++ programming for systems-level development. Experience with debugging tools such as gdb or lldb. Ability to analyze system performance and identify bottlenecks. Familiarity with Gen AI coding tools. Demonstrated ability to use them for design, code generation, and debugging.\n\nDeep understanding of computer architecture and hardware-software interaction. Experience with resource-constrained Embedded Systems development, and delivering performance-critical features in production systems. Knowledge of real-time systems design principles and scheduling algorithms. Background in safety-critical systems development and verification. Experience with AR/VR systems, spatial computing, or graphics pipelines. iOS or macOS development experience using system frameworks. Proficiency in Objective-C or Swift for platform development.\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $165,800 and $292,400, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $184,700 and $324,800, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
       "eligibility": "needs_review",
       "employment_type": "unknown",
@@ -2583,8 +2720,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-08T17:57:27.329770+00:00",
       "id": "apple:200643254-3543",
-      "last_seen_at": "2026-11-28T17:34:03.945414+00:00",
-      "last_verified_at": "2026-11-28T17:31:04.338146+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.556205+00:00",
+      "last_verified_at": "2026-12-09T04:38:48.720453+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2617,8 +2754,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T20:20:52.011032+00:00",
       "id": "apple:200653988-3543",
-      "last_seen_at": "2026-12-05T04:45:48.758292+00:00",
-      "last_verified_at": "2026-12-05T04:44:52.070138+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.761743+00:00",
+      "last_verified_at": "2026-12-09T04:39:50.589202+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2719,8 +2856,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.467320+00:00",
       "id": "apple:200676717-3543",
-      "last_seen_at": "2026-12-08T02:55:07.412682+00:00",
-      "last_verified_at": "2026-12-08T02:54:10.729863+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.702635+00:00",
+      "last_verified_at": "2026-12-09T04:39:34.244926+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2787,8 +2924,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T16:13:26.748015+00:00",
       "id": "apple:200683947-3543",
-      "last_seen_at": "2026-12-08T02:55:07.372517+00:00",
-      "last_verified_at": "2026-12-08T02:53:58.296921+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.597592+00:00",
+      "last_verified_at": "2026-12-09T04:38:59.617580+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2855,8 +2992,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.675843+00:00",
       "id": "apple:200692542",
-      "last_seen_at": "2026-12-08T02:55:07.493193+00:00",
-      "last_verified_at": "2026-12-08T02:54:44.058211+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.735956+00:00",
+      "last_verified_at": "2026-12-09T04:39:43.604599+00:00",
       "locations": [
         "California, United States"
       ],
@@ -2889,8 +3026,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.450725+00:00",
       "id": "apple:200692542-7141",
-      "last_seen_at": "2026-12-05T04:45:48.924763+00:00",
-      "last_verified_at": "2026-12-05T04:45:43.240357+00:00",
+      "last_seen_at": "2026-12-09T04:40:00.778450+00:00",
+      "last_verified_at": "2026-12-09T04:39:55.020469+00:00",
       "locations": [
         "California, United States"
       ],
@@ -2985,8 +3122,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-01T23:19:25.760356+00:00",
       "id": "google:125735636333142726",
-      "last_seen_at": "2026-12-08T02:56:26.498262+00:00",
-      "last_verified_at": "2026-12-08T02:55:18.112390+00:00",
+      "last_seen_at": "2026-12-09T04:41:28.736482+00:00",
+      "last_verified_at": "2026-12-09T04:40:12.426467+00:00",
       "locations": [
         "Mountain View, CA, USA"
       ],
@@ -3125,8 +3262,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-26T00:39:57.243215+00:00",
       "id": "google:72855872014820038",
-      "last_seen_at": "2026-12-08T02:56:26.573013+00:00",
-      "last_verified_at": "2026-12-08T02:55:24.099742+00:00",
+      "last_seen_at": "2026-12-09T04:41:28.825303+00:00",
+      "last_verified_at": "2026-12-09T04:40:18.445693+00:00",
       "locations": [
         "San Francisco, CA, USA",
         "Mountain View, CA, USA"
@@ -3154,8 +3291,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-10T20:22:42.015741+00:00",
       "id": "google:79215657723273926",
-      "last_seen_at": "2026-12-08T02:56:26.599888+00:00",
-      "last_verified_at": "2026-12-08T02:55:26.115726+00:00",
+      "last_seen_at": "2026-12-09T04:41:28.854234+00:00",
+      "last_verified_at": "2026-12-09T04:40:20.359295+00:00",
       "locations": [
         "San Jose, CA, USA",
         "San Francisco, CA, USA"
@@ -4441,5 +4578,5 @@
       "verification": "open"
     }
   ],
-  "update_sequence": 29
+  "update_sequence": 30
 }
