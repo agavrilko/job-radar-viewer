@@ -1,26 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T03:59:02.746029+00:00",
-  "run_id": "17ba7719891e4866a1db7baefce60a25",
+  "generated_at": "2026-12-11T18:35:04.675189+00:00",
+  "run_id": "f1fe3e1fc0b34728bc40f30b511bb4c9",
   "coverage": "partial",
   "sources": {
     "apple": {
       "status": "success",
-      "last_attempt_at": "2026-12-11T03:54:10.005916+00:00",
-      "last_success_at": "2026-12-11T03:56:02.989615+00:00",
+      "last_attempt_at": "2026-12-11T18:31:25.895717+00:00",
+      "last_success_at": "2026-12-11T18:33:29.962018+00:00",
       "found": 40
     },
     "google": {
       "status": "success",
-      "last_attempt_at": "2026-12-11T03:56:03.001378+00:00",
-      "last_success_at": "2026-12-11T03:57:30.865846+00:00",
-      "found": 39
+      "last_attempt_at": "2026-12-11T18:33:29.981114+00:00",
+      "last_success_at": "2026-12-11T18:34:59.754227+00:00",
+      "found": 40
     },
     "linkedin": {
-      "status": "partial",
-      "last_attempt_at": "2026-12-11T03:57:31.417808+00:00",
+      "status": "blocked",
+      "last_attempt_at": "2026-12-11T18:35:00.423632+00:00",
       "last_success_at": "2026-12-01T20:15:35.817726+00:00",
-      "found": 39
+      "found": 0
     }
   },
   "jobs": [
@@ -255,8 +255,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464165+00:00",
       "id": "apple:200685733-0836",
-      "last_seen_at": "2026-12-11T03:56:02.577581+00:00",
-      "last_verified_at": "2026-12-11T03:54:49.439712+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.593169+00:00",
+      "last_verified_at": "2026-12-11T18:32:09.549029+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -416,8 +416,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-09T04:40:00.491690+00:00",
       "id": "apple:200662757-0836",
-      "last_seen_at": "2026-12-11T03:56:02.537710+00:00",
-      "last_verified_at": "2026-12-11T03:54:36.833157+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.544102+00:00",
+      "last_verified_at": "2026-12-11T18:31:53.602065+00:00",
       "locations": [
         "New York, United States",
         "Cupertino, California, United States",
@@ -451,8 +451,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464932+00:00",
       "id": "apple:200662757-3543",
-      "last_seen_at": "2026-12-11T03:56:02.630867+00:00",
-      "last_verified_at": "2026-12-11T03:55:03.302963+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.643341+00:00",
+      "last_verified_at": "2026-12-11T18:32:26.493915+00:00",
       "locations": [
         "New York, United States",
         "Cupertino, California, United States",
@@ -486,8 +486,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466590+00:00",
       "id": "apple:200682986-3543",
-      "last_seen_at": "2026-12-11T03:56:02.549764+00:00",
-      "last_verified_at": "2026-12-11T03:54:41.109926+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.668091+00:00",
+      "last_verified_at": "2026-12-11T18:32:33.685869+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -584,8 +584,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.465562+00:00",
       "id": "apple:200631336-3956",
-      "last_seen_at": "2026-12-11T03:56:02.308315+00:00",
-      "last_verified_at": "2026-12-11T03:54:29.979624+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.281106+00:00",
+      "last_verified_at": "2026-12-11T18:31:46.559918+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -650,8 +650,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.468478+00:00",
       "id": "apple:200654462-0836",
-      "last_seen_at": "2026-12-11T03:56:02.706386+00:00",
-      "last_verified_at": "2026-12-11T03:55:21.744237+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.768262+00:00",
+      "last_verified_at": "2026-12-11T18:33:04.706918+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1138,8 +1138,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.447273+00:00",
       "id": "apple:200691192-3956",
-      "last_seen_at": "2026-12-11T03:56:02.836078+00:00",
-      "last_verified_at": "2026-12-11T03:55:56.434948+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.794078+00:00",
+      "last_verified_at": "2026-12-11T18:33:12.336678+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -1204,8 +1204,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T20:48:30.099839+00:00",
       "id": "apple:200692906-0836",
-      "last_seen_at": "2026-12-11T03:56:02.761134+00:00",
-      "last_verified_at": "2026-12-11T03:55:36.738465+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.819803+00:00",
+      "last_verified_at": "2026-12-11T18:33:18.375910+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1344,8 +1344,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.489254+00:00",
       "id": "apple:200695213-0836",
-      "last_seen_at": "2026-12-11T03:56:02.598941+00:00",
-      "last_verified_at": "2026-12-11T03:54:55.956621+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.618937+00:00",
+      "last_verified_at": "2026-12-11T18:32:18.034999+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Vancouver, Washington, United States"
@@ -1411,8 +1411,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.238208+00:00",
       "id": "apple:200697404-0670",
-      "last_seen_at": "2026-12-11T03:56:02.694473+00:00",
-      "last_verified_at": "2026-12-11T03:55:19.463065+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.710543+00:00",
+      "last_verified_at": "2026-12-11T18:32:46.061258+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1448,8 +1448,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.127020+00:00",
       "id": "apple:200697404-0836",
-      "last_seen_at": "2026-12-11T03:56:02.790230+00:00",
-      "last_verified_at": "2026-12-11T03:55:43.758340+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.844099+00:00",
+      "last_verified_at": "2026-12-11T18:33:27.239770+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1485,8 +1485,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.270417+00:00",
       "id": "apple:200697404-3543",
-      "last_seen_at": "2026-12-11T03:56:02.732874+00:00",
-      "last_verified_at": "2026-12-11T03:55:29.305878+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.751156+00:00",
+      "last_verified_at": "2026-12-11T18:32:57.420751+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1522,8 +1522,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-09T04:40:00.516917+00:00",
       "id": "apple:200698642-3956",
-      "last_seen_at": "2026-12-11T03:56:02.555629+00:00",
-      "last_verified_at": "2026-12-11T03:54:42.917115+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.570083+00:00",
+      "last_verified_at": "2026-12-11T18:32:02.812973+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -1555,8 +1555,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-11T03:56:02.741526+00:00",
       "id": "apple:200680470-5984",
-      "last_seen_at": "2026-12-11T03:56:02.741526+00:00",
-      "last_verified_at": "2026-12-11T03:55:32.722666+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.759906+00:00",
+      "last_verified_at": "2026-12-11T18:33:02.168376+00:00",
       "locations": [
         "Beaufort, North Carolina, United States",
         "Bethesda, Maryland, United States",
@@ -1698,8 +1698,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.441188+00:00",
       "id": "apple:200695246-0836",
-      "last_seen_at": "2026-12-11T03:56:02.611727+00:00",
-      "last_verified_at": "2026-12-11T03:54:58.362646+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.626936+00:00",
+      "last_verified_at": "2026-12-11T18:32:21.716439+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1732,8 +1732,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-21T17:09:35.044310+00:00",
       "id": "apple:200696355-3543",
-      "last_seen_at": "2026-12-11T03:56:02.817117+00:00",
-      "last_verified_at": "2026-12-11T03:55:51.256685+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.726044+00:00",
+      "last_verified_at": "2026-12-11T18:32:50.533558+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -1765,8 +1765,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-11T03:56:02.544119+00:00",
       "id": "apple:200656740-0836",
-      "last_seen_at": "2026-12-11T03:56:02.544119+00:00",
-      "last_verified_at": "2026-12-11T03:54:38.846192+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.651058+00:00",
+      "last_verified_at": "2026-12-11T18:32:29.464283+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1799,8 +1799,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464055+00:00",
       "id": "apple:200660035-0836",
-      "last_seen_at": "2026-12-11T03:56:02.531700+00:00",
-      "last_verified_at": "2026-12-11T03:54:34.731243+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.534704+00:00",
+      "last_verified_at": "2026-12-11T18:31:51.107705+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1867,12 +1867,12 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.665118+00:00",
       "id": "apple:200670523-0836",
-      "last_seen_at": "2026-12-08T02:55:07.377527+00:00",
-      "last_verified_at": "2026-12-08T02:54:00.145800+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.742718+00:00",
+      "last_verified_at": "2026-12-11T18:32:54.694839+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
-      "posted_at": "2026-09-29T17:41:16.309+00:00",
+      "posted_at": "2026-12-10T19:38:43.162+00:00",
       "reasons": [
         "Native iOS/Flutter focus requires review",
         "Seniority equivalence requires review",
@@ -2004,8 +2004,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464774+00:00",
       "id": "apple:200676478-3577",
-      "last_seen_at": "2026-12-11T03:56:02.621948+00:00",
-      "last_verified_at": "2026-12-11T03:55:01.074771+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.634578+00:00",
+      "last_verified_at": "2026-12-11T18:32:23.364540+00:00",
       "locations": [
         "San Francisco, California, United States"
       ],
@@ -2072,8 +2072,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T20:48:30.095920+00:00",
       "id": "apple:200679514-0836",
-      "last_seen_at": "2026-12-08T02:55:07.420783+00:00",
-      "last_verified_at": "2026-12-08T02:54:12.702649+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.835873+00:00",
+      "last_verified_at": "2026-12-11T18:33:23.998697+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Sunnyvale, California, United States"
@@ -2246,8 +2246,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-09T04:40:00.636792+00:00",
       "id": "apple:200683065-0836",
-      "last_seen_at": "2026-12-11T03:56:02.648724+00:00",
-      "last_verified_at": "2026-12-11T03:55:08.405888+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.561842+00:00",
+      "last_verified_at": "2026-12-11T18:31:59.736932+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2280,8 +2280,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464682+00:00",
       "id": "apple:200685106-0836",
-      "last_seen_at": "2026-12-11T03:56:02.659410+00:00",
-      "last_verified_at": "2026-12-11T03:55:10.703983+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.676732+00:00",
+      "last_verified_at": "2026-12-11T18:32:35.714186+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2762,8 +2762,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-11T03:56:02.591941+00:00",
       "id": "apple:200697285-3956",
-      "last_seen_at": "2026-12-11T03:56:02.591941+00:00",
-      "last_verified_at": "2026-12-11T03:54:53.597477+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.702564+00:00",
+      "last_verified_at": "2026-12-11T18:32:42.964860+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -2796,8 +2796,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-08T02:55:07.345249+00:00",
       "id": "apple:200698026-0836",
-      "last_seen_at": "2026-12-08T02:55:07.345249+00:00",
-      "last_verified_at": "2026-12-08T02:53:46.821685+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.610590+00:00",
+      "last_verified_at": "2026-12-11T18:32:15.703413+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2864,8 +2864,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T20:20:52.011032+00:00",
       "id": "apple:200653988-3543",
-      "last_seen_at": "2026-12-11T03:56:02.724093+00:00",
-      "last_verified_at": "2026-12-11T03:55:25.950249+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.659779+00:00",
+      "last_verified_at": "2026-12-11T18:32:31.450727+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2966,8 +2966,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.467320+00:00",
       "id": "apple:200676717-3543",
-      "last_seen_at": "2026-12-11T03:56:02.751748+00:00",
-      "last_verified_at": "2026-12-11T03:55:34.309698+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.734556+00:00",
+      "last_verified_at": "2026-12-11T18:32:52.742763+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -3034,8 +3034,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T16:13:26.748015+00:00",
       "id": "apple:200683947-3543",
-      "last_seen_at": "2026-12-11T03:56:02.586127+00:00",
-      "last_verified_at": "2026-12-11T03:54:51.730349+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.694054+00:00",
+      "last_verified_at": "2026-12-11T18:32:40.635224+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -3102,8 +3102,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.675843+00:00",
       "id": "apple:200692542",
-      "last_seen_at": "2026-12-11T03:56:02.808923+00:00",
-      "last_verified_at": "2026-12-11T03:55:49.149089+00:00",
+      "last_seen_at": "2026-12-11T18:33:29.811425+00:00",
+      "last_verified_at": "2026-12-11T18:33:16.359591+00:00",
       "locations": [
         "California, United States"
       ],
@@ -3372,8 +3372,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-26T00:39:57.243215+00:00",
       "id": "google:72855872014820038",
-      "last_seen_at": "2026-12-11T03:57:29.698539+00:00",
-      "last_verified_at": "2026-12-11T03:56:19.442052+00:00",
+      "last_seen_at": "2026-12-11T18:34:58.536394+00:00",
+      "last_verified_at": "2026-12-11T18:33:40.419662+00:00",
       "locations": [
         "San Francisco, CA, USA",
         "Mountain View, CA, USA"
@@ -3401,8 +3401,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-10T20:22:42.015741+00:00",
       "id": "google:79215657723273926",
-      "last_seen_at": "2026-12-11T03:57:29.727396+00:00",
-      "last_verified_at": "2026-12-11T03:56:21.541799+00:00",
+      "last_seen_at": "2026-12-11T18:34:58.623785+00:00",
+      "last_verified_at": "2026-12-11T18:33:46.454122+00:00",
       "locations": [
         "San Jose, CA, USA",
         "San Francisco, CA, USA"
@@ -4521,33 +4521,6 @@
       "verification": "open"
     },
     {
-      "company": "Uber",
-      "company_priority": 1,
-      "description": "About The Role What we do The Experimentation team provides cutting edge tooling and methodologies for all teams at Uber to make rapid decisions for their product iterations. Experimentation is an exciting domain that combines multiple disciplines of Software Engineering (Backend, Distributed Systems, Mobile, Web, Data Infra), Data Science, and Product Design. Every major launch across any of Uber’s Rides, Delivery, Earner, Freight, and Uber For Business (U4B) organizations leverages the Experimentation platform to determine how new features impact key business metrics. Virtually all Engineers, Scientists, and Product Managers at the company use our platform on a daily basis to launch, monitor, test, and make changes to Uber’s ecosystem. Why it matters Velocity with Confidence: By automating experiment design, rollout, and analysis, we reduce the cost of iteration and let teams validate the impact of features our members love. Company Wide Reach: Virtually every engineer, data scientist, and product manager touches our platform daily to launch, monitor, and refine Uber’s ecosystem. Business Impact at Scale: Decisions backed by our tooling safeguard core metrics while empowering innovators to push boundaries. What You’ll Do Your main responsibilities will be: Be responsible for the design, implementation, and delivery of complex projects Build highly reliable and resilient features in our iOS Mobile SDK Collaborate with cross-functional mobile developer teams to enable and support the business Identify and fix bugs and reliability of current systems Bring in your passionate self and positively impact the team around you Basic Qualifications Bachelor’s degree or equivalent in Computer Science, Engineering, Mathematics or related field OR 5-years full-time Software Engineering work experience, WHICH INCLUDES 3-years total technical software engineering experience in one or more of the following specialized areas: iOS development Swift programming Objective C programming Note the 3-year total of specialized software engineering experience may have been gained through education and full-time work experience, additional training, coursework, research, or similar (OR some combination of these). The year of specialized experience is not necessarily in addition to the years of Education & full-time work experience indicated. Preferred Qualifications Experience in other mobile platform engineering teams (versus product engineering teams) Deep iOS SDK/Framework Development: Experience in architecting and optimizing complex mobile libraries, with a strong focus on low-level performance, caching, and storage behavior to ensure the core platform is fast and reliable. Platform Tooling and Automation: Expertise in building developer utilities, CI/CD pipelines, or sophisticated tooling that automates processes like feature rollout, validation, and auto-rollback to improve developer safety and velocity. Experimentation Systems: Experience or interest in working on the core logic behind feature flags, A/B testing, and rollout control, helping to shape the future of how new features are delivered to millions of users. For San Francisco, CA-based roles: The base salary range for this role is USD $202,000 per year - USD $224,000 per year. You will be eligible to participate in Uber's bonus program, and may be offered an equity award & other types of comp. All full-time employees are eligible to participate in a 401(k) plan. You will also be eligible for various benefits. Ready to Ride? This isn't the kind of place where you follow a playbook — it's where you help write one. If you're driven by impact, energized by challenge, and ready to shape how the world moves — we'd love to hear from you. You may be eligible for bonuses, equity, and other compensation, as well as a range of benefits. Explore our benefits. Offices remain key to collaboration and Uber's culture. Unless approved for full remote work, employees must spend at least 50% of their time in-office. Some roles, like those at greenlight hubs, require full-time in-office presence. Ask your Recruiter for details about this role's requirements. Uber is proud to be an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to sex, gender identity, sexual orientation, race, color, religion, national origin, disability, protected Veteran status, age, or any other characteristic protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you have a disability or special need that requires accommodation, please let us know by completing this form.",
-      "eligibility": "needs_review",
-      "employment_type": "full-time",
-      "first_seen_at": "2026-11-10T20:24:12.306080+00:00",
-      "id": "linkedin:4487444291",
-      "last_seen_at": "2026-11-12T17:21:21.602890+00:00",
-      "last_verified_at": "2026-11-12T17:20:56.143565+00:00",
-      "locations": [
-        "San Francisco, CA, US"
-      ],
-      "posted_at": "2026-11-10T05:32:15.000Z",
-      "reasons": [
-        "Seniority equivalence requires review"
-      ],
-      "salary": null,
-      "salary_match": "unverified",
-      "score": 40,
-      "source": "linkedin",
-      "source_id": "4487444291",
-      "summary": "About The Role What we do The Experimentation team provides cutting edge tooling and methodologies for all teams at Uber to make rapid decisions for their product iterations. Experimentation is an exciting domain that combines multiple disciplines of Software Engineering (Backend, Distributed Systems, Mobile, Web, Data Infra), Data Science, and Pro",
-      "title": "Sr Software Engineer- iOS, Experimentation",
-      "url": "https://www.linkedin.com/jobs/view/sr-software-engineer-ios-experimentation-at-uber-4487444291",
-      "verification": "open"
-    },
-    {
       "company": "FDE Times",
       "company_priority": 1,
       "description": "Job Description At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and autonomous RCM processing billions in claims, all on a single AI-native platform integrated with 60+ EHRs. Healthcare carries a $1 trillion administrative burden and we're at the center of transforming it. Today, 500,000+ clinicians across 500+ healthcare organizations nationwide trust Commure to handle $25B+ in annual claims and support over 200 million patient interactions. Our latest $70M raise at a $7B valuation reflects the confidence the market has placed in this mission. We've also been named to the Fortune Future 50 list and the 2026 AI Breakthrough Awards for “Overall NLP Company of the Year.” Our team works directly alongside clinicians, not through layers of process, which means the gap between what you build and its impact on patient care is immediate. We move fast, deploy daily, and take full ownership from early thinking to production. If you're energized by hard problems, high stakes, and a team that holds itself to a high bar, you'll find your people here. The future of healthcare is being built right now. Come deliver this transformation. About The Role We’re building a next-generation ambient AI platform for healthcare, helping clinicians focus on patient care by automatically capturing, understanding, and structuring clinical conversations in real time. Our product supports clinicians across the full care workflow, from capturing patient conversations and reviewing AI-generated documentation to coordinating follow-up actions and completing work across mobile and web. We’re hiring a Full-Stack Product Engineer to build these experiences from end to end. You’ll work across our mobile and web applications, backend services, APIs, and AI-powered workflows, partnering closely with product, design, clinical, and AI teams. This role is for an engineer who cares deeply about the people using the product. You think beyond whether a feature technically works to whether it is intuitive, responsive, trustworthy, and valuable in a real clinical environment. You’re comfortable moving through the stack to solve the whole problem, whether that means refining an interaction, designing an API, improving a data model, integrating an AI capability, or strengthening the system behind the experience. Our mobile application is primarily built in Flutter, alongside web applications, browser-based surfaces, and backend services. Flutter experience is helpful but not required. We value strong product engineering judgment, full-stack versatility, and a track record of shipping high-quality user experiences. What You’ll Do Build and own high-impact product experiences from early exploration through launch, measurement, and iteration. Develop new workflows for AI-native healthcare software, including: Real-time transcription and ambient documentation AI-assisted review, editing, and clinical workflows Multimodal inputs and intelligent recommendations Agentic actions that help clinicians complete work Collaborative and cross-device workflows Offline and low-connectivity experiences Work across mobile, web, backend services, and APIs to deliver cohesive end-to-end experiences. Partner closely with clinicians, product managers, and designers to understand real-world problems and translate them into simple, thoughtful products. Collaborate with AI engineers to bring model capabilities into production in ways that are responsive, understandable, and trustworthy. Design data models, APIs, and service boundaries that support fast product iteration and reliable user experiences. Build polished interfaces across our Flutter mobile application and web-based surfaces. Own the quality of what you ship, including usability, performance, accessibility, analytics, testing, observability, and release readiness. Improve shared systems and product foundations when they unlock faster or better development, including: Reusable application components and interaction patterns State management and data-fetching primitives Networking, caching, and synchronization Background processing and resilient workflows APIs, services, and asynchronous jobs Logging, monitoring, and product diagnostics Prototype quickly, learn from real usage, and refine experiences using qualitative and quantitative feedback. Help shape product and technical strategy as the Ambient AI product line grows. Mentor other engineers and raise the bar for engineering quality, product thinking, and craft across the team. What You Have 4+ years of professional software development experience, with significant ownership of user-facing products or features. Strong experience building applications across multiple parts of the stack, such as mobile or web clients, backend services, APIs, databases, and cloud infrastructure. A track record of taking ambiguous product ideas through technical design, implementation, launch, and iteration. Strong product judgment and attention to interaction quality, usability, performance, and craft. Experience building polished frontend experiences using a modern mobile or web framework. Experience designing and operating backend services, APIs, and data models in production. Comfort moving through the stack to solve the most important product or user problem. Strong understanding of software architecture, testing, observability, reliability, and maintainability. Experience collaborating closely with product, design, backend, data, or AI teams. An understanding that reliability, latency, and data integrity are fundamental parts of the user experience. An ownership mindset and bias for action. You identify important problems, create clarity, and drive work through completion. Nice to Haves Experience building AI-native, conversational, agentic, or real-time product experiences. Experience with Flutter and Dart or another cross-platform mobile framework. Experience building modern web applications with JavaScript or TypeScript. Experience integrating large language models, transcription systems, or other machine-learning services into production products. Experience with audio or video capture, streaming, transcription, or long-running media workflows. Experience with offline-first applications, background sync, resilient local persistence, or conflict handling. Experience designing event-driven systems, asynchronous workflows, or real-time data pipelines. Familiarity with product analytics, experimentation, and measuring feature adoption or usability. Experience with performance optimization, observability, CI/CD, and release automation. Native iOS or Android experience when platform-specific capabilities are needed. Exposure to healthcare, HIPAA, SOC 2, privacy, security, or other regulated environments. Experience with Chrome extensions or workflows that span mobile, browser, and web applications. Why Join Build a product that directly gives clinicians more time to focus on their patients. Own meaningful problems across the complete product stack, from user interaction to backend execution. Create new product experiences at the intersection of AI, healthcare, mobile, and the web. Work across the full product lifecycle, from understanding user needs to shipping and improving the experience. Solve distinctive engineering challenges involving real-time audio, multimodal AI, offline behavior, agentic workflows, and sensitive clinical data. Have meaningful influence over product direction, technical architecture, and engineering culture. Join at a stage where individual engineers can shape both what we build and how we build it. Grow into broader product, technical, or engineering leadership as the team and platform expand. Please be aware that all official communication from us will come exclusively from email addresses ending in @commure.com. Any emails from other domains are not affiliated with our organization. Employees will act in accordance with the organization’s information security policies, to include but not limited to protecting assets from unauthorized access, disclosure, modification, destruction or interference nor execute particular security processes or activities. Employees will report to the information security office any confirmed or potential events or other risks to the organization. Employees will be required to attest to these requirements upon hire and on an annual basis.",
@@ -4846,5 +4819,5 @@
       "verification": "open"
     }
   ],
-  "update_sequence": 31
+  "update_sequence": 32
 }
