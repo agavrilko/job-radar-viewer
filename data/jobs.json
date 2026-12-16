@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T04:35:43.211820+00:00",
-  "run_id": "38dbbcabba4843d491bffcb17cb81b14",
+  "generated_at": "2026-12-16T20:25:35.661929+00:00",
+  "run_id": "dc923f92b9a445b791d94c1ec944e8ca",
   "coverage": "partial",
   "sources": {
     "apple": {
       "status": "success",
-      "last_attempt_at": "2026-12-15T04:30:39.483588+00:00",
-      "last_success_at": "2026-12-15T04:32:37.732582+00:00",
+      "last_attempt_at": "2026-12-16T20:20:10.144402+00:00",
+      "last_success_at": "2026-12-16T20:22:33.602965+00:00",
       "found": 40
     },
     "google": {
       "status": "success",
-      "last_attempt_at": "2026-12-15T04:32:37.751198+00:00",
-      "last_success_at": "2026-12-15T04:34:07.560936+00:00",
+      "last_attempt_at": "2026-12-16T20:22:33.621333+00:00",
+      "last_success_at": "2026-12-16T20:24:03.472973+00:00",
       "found": 40
     },
     "linkedin": {
       "status": "partial",
-      "last_attempt_at": "2026-12-15T04:34:08.046077+00:00",
+      "last_attempt_at": "2026-12-16T20:24:04.026518+00:00",
       "last_success_at": "2026-12-01T20:15:35.817726+00:00",
       "found": 39
     }
@@ -123,8 +123,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.452462+00:00",
       "id": "apple:200662668-3543",
-      "last_seen_at": "2026-12-05T04:45:48.894312+00:00",
-      "last_verified_at": "2026-12-05T04:45:33.931793+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.439293+00:00",
+      "last_verified_at": "2026-12-16T20:22:19.181488+00:00",
       "locations": [
         "New York City, New York, United States",
         "San Diego, California, United States",
@@ -416,8 +416,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-09T04:40:00.491690+00:00",
       "id": "apple:200662757-0836",
-      "last_seen_at": "2026-12-15T04:32:37.254160+00:00",
-      "last_verified_at": "2026-12-15T04:31:08.345851+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.168586+00:00",
+      "last_verified_at": "2026-12-16T20:20:58.358778+00:00",
       "locations": [
         "New York, United States",
         "Cupertino, California, United States",
@@ -451,8 +451,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464932+00:00",
       "id": "apple:200662757-3543",
-      "last_seen_at": "2026-12-15T04:32:37.372158+00:00",
-      "last_verified_at": "2026-12-15T04:31:37.743026+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.106839+00:00",
+      "last_verified_at": "2026-12-16T20:20:40.058142+00:00",
       "locations": [
         "New York, United States",
         "Cupertino, California, United States",
@@ -486,8 +486,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466590+00:00",
       "id": "apple:200682986-3543",
-      "last_seen_at": "2026-12-15T04:32:37.400477+00:00",
-      "last_verified_at": "2026-12-15T04:31:44.042503+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.189676+00:00",
+      "last_verified_at": "2026-12-16T20:21:04.980750+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -584,8 +584,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.465562+00:00",
       "id": "apple:200631336-3956",
-      "last_seen_at": "2026-12-15T04:32:36.974594+00:00",
-      "last_verified_at": "2026-12-15T04:31:00.489649+00:00",
+      "last_seen_at": "2026-12-16T20:22:32.811526+00:00",
+      "last_verified_at": "2026-12-16T20:20:31.677135+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -650,8 +650,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.468478+00:00",
       "id": "apple:200654462-0836",
-      "last_seen_at": "2026-12-13T19:11:42.738706+00:00",
-      "last_verified_at": "2026-12-13T19:11:19.635178+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.338980+00:00",
+      "last_verified_at": "2026-12-16T20:21:44.744381+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -751,8 +751,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-22T18:09:30.959306+00:00",
       "id": "apple:200662789-0670",
-      "last_seen_at": "2026-11-24T01:39:42.830731+00:00",
-      "last_verified_at": "2026-11-24T01:39:19.689061+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.469085+00:00",
+      "last_verified_at": "2026-12-16T20:22:30.842029+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1138,8 +1138,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.447273+00:00",
       "id": "apple:200691192-3956",
-      "last_seen_at": "2026-12-15T04:32:37.590585+00:00",
-      "last_verified_at": "2026-12-15T04:32:33.005927+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.199940+00:00",
+      "last_verified_at": "2026-12-16T20:21:07.087943+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -1204,8 +1204,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T20:48:30.099839+00:00",
       "id": "apple:200692906-0836",
-      "last_seen_at": "2026-12-13T19:11:42.796013+00:00",
-      "last_verified_at": "2026-12-13T19:11:33.412905+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.379573+00:00",
+      "last_verified_at": "2026-12-16T20:21:57.133058+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1344,8 +1344,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.489254+00:00",
       "id": "apple:200695213-0836",
-      "last_seen_at": "2026-12-15T04:32:37.343663+00:00",
-      "last_verified_at": "2026-12-15T04:31:30.022567+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.258189+00:00",
+      "last_verified_at": "2026-12-16T20:21:22.437605+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Vancouver, Washington, United States"
@@ -1411,8 +1411,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.238208+00:00",
       "id": "apple:200697404-0670",
-      "last_seen_at": "2026-12-15T04:32:37.447816+00:00",
-      "last_verified_at": "2026-12-15T04:31:56.084991+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.358690+00:00",
+      "last_verified_at": "2026-12-16T20:21:50.970954+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1448,8 +1448,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.127020+00:00",
       "id": "apple:200697404-0836",
-      "last_seen_at": "2026-12-15T04:32:37.534147+00:00",
-      "last_verified_at": "2026-12-15T04:32:17.885385+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.137548+00:00",
+      "last_verified_at": "2026-12-16T20:20:49.806541+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1485,8 +1485,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.270417+00:00",
       "id": "apple:200697404-3543",
-      "last_seen_at": "2026-12-15T04:32:37.496175+00:00",
-      "last_verified_at": "2026-12-15T04:32:07.147870+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.409483+00:00",
+      "last_verified_at": "2026-12-16T20:22:08.922906+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1550,13 +1550,13 @@
     {
       "company": "Apple",
       "company_priority": 0,
-      "description": "Do you love working on groundbreaking technologies like Swift and SwiftUI? Come work on macOS, the most advanced desktop operating system in the world! Our macOS System Experience team is looking for great engineers to build the future of macOS. We work with a phenomenal team of engineers, world-class designers, and an exceptionally strong set of multi-functional teams to deliver the best desktop operating system in the world! The Mac and macOS have an ambitious roadmap, come be part of it!\n\nYou will be an engineer on the team that builds the system experience for macOS which includes Dock, Control Center, Notifications, Login, Mission Control, Spaces, and Stage Manager. You'll be expected to be able to navigate a large codebase, drive features forward, and solve complex problems creatively.\n\nExperience with Swift, SwiftUI and Objective-C Strong agentic programming expertise Forward-thinking with strong collaboration skills Customer focused with a strong ability to prioritize\n\nBachelor of Computer Science or equivalent work experience\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $165,800 and $292,400, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $184,700 and $324,800, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $147,400 and $259,900, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $165,800 and $292,400, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $165,800 and $292,400, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
+      "description": "Do you love working on groundbreaking technologies like Swift and SwiftUI? Come work on macOS, the most advanced desktop operating system in the world! Our macOS System Experience team is looking for great engineers to build the future of macOS. We work with a phenomenal team of engineers, world-class designers, and an exceptionally strong set of multi-functional teams to deliver the best desktop operating system in the world! The Mac and macOS have an ambitious roadmap, come be part of it!\n\nYou will be an engineer on the team that builds the system experience for macOS which includes Dock, Control Center, Notifications, Login, Mission Control, Spaces, and Stage Manager. You'll be expected to be able to navigate a large codebase, drive features forward, and solve complex problems creatively.\n\nExperience with Swift, SwiftUI and Objective-C Strong agentic programming expertise Forward-thinking with strong collaboration skills Customer focused with a strong ability to prioritize\n\nBachelor of Computer Science or equivalent work experience\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $165,800 and $292,400, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $147,400 and $259,900, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $184,700 and $324,800, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $165,800 and $292,400, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $165,800 and $292,400, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
       "eligibility": "needs_review",
       "employment_type": "unknown",
       "first_seen_at": "2026-12-11T03:56:02.741526+00:00",
       "id": "apple:200680470-5984",
-      "last_seen_at": "2026-12-15T04:32:37.543764+00:00",
-      "last_verified_at": "2026-12-15T04:32:21.766295+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.419408+00:00",
+      "last_verified_at": "2026-12-16T20:22:13.069292+00:00",
       "locations": [
         "Beaufort, North Carolina, United States",
         "Bethesda, Maryland, United States",
@@ -1597,8 +1597,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.465999+00:00",
       "id": "apple:200690588-0836",
-      "last_seen_at": "2026-12-15T04:32:37.381457+00:00",
-      "last_verified_at": "2026-12-15T04:31:40.301322+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.236938+00:00",
+      "last_verified_at": "2026-12-16T20:21:17.537715+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1698,8 +1698,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.441188+00:00",
       "id": "apple:200695246-0836",
-      "last_seen_at": "2026-12-15T04:32:37.353111+00:00",
-      "last_verified_at": "2026-12-15T04:31:32.302551+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.147670+00:00",
+      "last_verified_at": "2026-12-16T20:20:52.502599+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1732,8 +1732,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-21T17:09:35.044310+00:00",
       "id": "apple:200696355-3543",
-      "last_seen_at": "2026-12-15T04:32:37.466928+00:00",
-      "last_verified_at": "2026-12-15T04:32:00.207039+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.228917+00:00",
+      "last_verified_at": "2026-12-16T20:21:15.432751+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -1799,8 +1799,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464055+00:00",
       "id": "apple:200660035-0836",
-      "last_seen_at": "2026-12-15T04:32:37.243680+00:00",
-      "last_verified_at": "2026-12-15T04:31:05.315656+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.095828+00:00",
+      "last_verified_at": "2026-12-16T20:20:36.520338+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1867,12 +1867,12 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.665118+00:00",
       "id": "apple:200670523-0836",
-      "last_seen_at": "2026-12-15T04:32:37.486117+00:00",
-      "last_verified_at": "2026-12-15T04:32:04.869392+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.458962+00:00",
+      "last_verified_at": "2026-12-16T20:22:27.750094+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
-      "posted_at": "2026-12-10T19:38:43.162+00:00",
+      "posted_at": "2026-12-15T18:42:46.546+00:00",
       "reasons": [
         "Native iOS/Flutter focus requires review",
         "Seniority equivalence requires review",
@@ -2004,8 +2004,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464774+00:00",
       "id": "apple:200676478-3577",
-      "last_seen_at": "2026-12-15T04:32:37.362444+00:00",
-      "last_verified_at": "2026-12-15T04:31:34.697971+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.219410+00:00",
+      "last_verified_at": "2026-12-16T20:21:12.362835+00:00",
       "locations": [
         "San Francisco, California, United States"
       ],
@@ -2246,8 +2246,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-09T04:40:00.636792+00:00",
       "id": "apple:200683065-0836",
-      "last_seen_at": "2026-12-15T04:32:37.274534+00:00",
-      "last_verified_at": "2026-12-15T04:31:14.481949+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.309684+00:00",
+      "last_verified_at": "2026-12-16T20:21:36.890266+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2280,8 +2280,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464682+00:00",
       "id": "apple:200685106-0836",
-      "last_seen_at": "2026-12-15T04:32:37.457284+00:00",
-      "last_verified_at": "2026-12-15T04:31:57.926975+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.319458+00:00",
+      "last_verified_at": "2026-12-16T20:21:40.500451+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2796,8 +2796,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-08T02:55:07.345249+00:00",
       "id": "apple:200698026-0836",
-      "last_seen_at": "2026-12-15T04:32:37.391245+00:00",
-      "last_verified_at": "2026-12-15T04:31:42.235484+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.246612+00:00",
+      "last_verified_at": "2026-12-16T20:21:19.615744+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2830,8 +2830,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-08T17:57:27.329770+00:00",
       "id": "apple:200643254-3543",
-      "last_seen_at": "2026-12-09T04:40:00.556205+00:00",
-      "last_verified_at": "2026-12-09T04:38:48.720453+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.127008+00:00",
+      "last_verified_at": "2026-12-16T20:20:46.540233+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2864,8 +2864,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T20:20:52.011032+00:00",
       "id": "apple:200653988-3543",
-      "last_seen_at": "2026-12-15T04:32:37.438191+00:00",
-      "last_verified_at": "2026-12-15T04:31:52.888893+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.348814+00:00",
+      "last_verified_at": "2026-12-16T20:21:48.080711+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2966,8 +2966,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.467320+00:00",
       "id": "apple:200676717-3543",
-      "last_seen_at": "2026-12-15T04:32:37.505671+00:00",
-      "last_verified_at": "2026-12-15T04:32:08.900423+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.329138+00:00",
+      "last_verified_at": "2026-12-16T20:21:42.501629+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -3102,8 +3102,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.675843+00:00",
       "id": "apple:200692542",
-      "last_seen_at": "2026-12-15T04:32:37.553048+00:00",
-      "last_verified_at": "2026-12-15T04:32:24.093383+00:00",
+      "last_seen_at": "2026-12-16T20:22:33.369031+00:00",
+      "last_verified_at": "2026-12-16T20:21:53.911800+00:00",
       "locations": [
         "California, United States"
       ],
@@ -3194,6 +3194,40 @@
       "summary": "Join our Software Engineering team to design, develop, and patent groundbreaking wireless connectivity technologies like Wi-Fi, Bluetooth, and Thread. Collaborate cross-functionally to craft wireless solutions that elevate the customer experience with Apple products and services. The Wireless Technologies and Ecosystems team is looking for a softwa",
       "title": "Wi-Fi /BT/Thread Stability QA Engineer, Wireless Technologies & Ecosystems",
       "url": "https://jobs.apple.com/en-us/details/200692763-3543/wi-fi-bt-thread-stability-qa-engineer-wireless-technologies-ecosystems",
+      "verification": "open"
+    },
+    {
+      "company": "Apple",
+      "company_priority": 0,
+      "description": "The VideoApps QA team is responsible for ensuring the quality and reliability of Apple's second-party video editing applications, including Final Cut Pro for iPad and related products. As a Software Developer in Test, you will be at the intersection of engineering and quality assurance, designing and building the automated test infrastructure that powers our team's ability to ship world-class video software. This role offers a unique opportunity to shape how modern automation and AI/ML-driven workflows are adopted across the team.\n\nIn this role, you will design, implement, and execute automated test suites and custom tooling in Swift and Python, covering everything from API workflows to end-to-end video application scenarios. You will collaborate closely with software engineers and product teams to identify quality gaps early in the development lifecycle, driving bug isolation and regression coverage across complex video editing features. Beyond your own technical contributions, you will mentor manual QA engineers and help scale team-wide automation capabilities as the organization evolves its testing practices.\n\nDesign and implement scalable automated test frameworks and custom tooling in Swift and Python for FCP for iPad and related video applications Build and maintain test coverage for API-related workflows, ensuring reliability across critical integration points Execute regression, functional, and exploratory testing cycles, isolating and documenting defects with precision and reproducibility Partner with software engineers and product managers throughout the development lifecycle to define testability requirements and quality exit criteria Mentor manual QA engineers on automation best practices, elevating the team's overall technical capabilities Evaluate and integrate AI/ML-driven testing approaches to improve test efficiency and coverage breadth Manage multiple concurrent testing efforts and deliver results on tight release schedules without sacrificing quality Contribute to QA process improvements, documentation, and standards that scale across the broader VideoApps organization\n\n5+ years of industry experience in software quality assurance or quality engineering roles 3+ years coding in Swift and/or Python in a professional testing or software development context 2+ years testing API-related workflows, including validating request/response contracts and integration behaviors Strong knowledge of the software development lifecycle, testing methodologies, QA terminology, and established QA processes Demonstrated ability to detect, isolate, and regression-test defects across complex, customer-facing software applications Track record of delivering high-quality test coverage while balancing multiple workstreams and meeting strict release deadlines Bachelor's degree in Computer Science, Software Engineering, Engineering, or a related technical field, or we may consider an equivalent industry experience\n\nFamiliarity with video technologies, codecs, or media processing pipelines as they relate to software quality Hands-on experience building end-to-end automation frameworks in both Swift and Python within a CI/CD environment Proven experience mentoring or coaching QA engineers and elevating team-wide technical capabilities Skilled in applying AI/ML-driven approaches to test generation, failure analysis, or coverage optimization Experience testing creative or professional media applications with complex, stateful user workflows\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $142,300 and $214,300, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
+      "eligibility": "needs_review",
+      "employment_type": "unknown",
+      "first_seen_at": "2026-12-16T20:22:33.389396+00:00",
+      "id": "apple:200699875-3543",
+      "last_seen_at": "2026-12-16T20:22:33.389396+00:00",
+      "last_verified_at": "2026-12-16T20:21:59.790402+00:00",
+      "locations": [
+        "San Diego, California, United States"
+      ],
+      "posted_at": "2026-12-15T19:06:03.069+00:00",
+      "reasons": [
+        "Native iOS/Flutter focus requires review",
+        "Seniority equivalence requires review",
+        "Full-time employment not verified"
+      ],
+      "salary": {
+        "basis": "annual_base",
+        "currency": "USD",
+        "max": 214300,
+        "min": 142300
+      },
+      "salary_match": "partial",
+      "score": 20,
+      "source": "apple",
+      "source_id": "200699875-3543",
+      "summary": "The VideoApps QA team is responsible for ensuring the quality and reliability of Apple's second-party video editing applications, including Final Cut Pro for iPad and related products. As a Software Developer in Test, you will be at the intersection of engineering and quality assurance, designing and building the automated test infrastructure that ",
+      "title": "Software Development Engineer in Test",
+      "url": "https://jobs.apple.com/en-us/details/200699875-3543/software-development-engineer-in-test",
       "verification": "open"
     },
     {
@@ -3372,8 +3406,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-26T00:39:57.243215+00:00",
       "id": "google:72855872014820038",
-      "last_seen_at": "2026-12-15T04:34:06.294116+00:00",
-      "last_verified_at": "2026-12-15T04:32:48.082871+00:00",
+      "last_seen_at": "2026-12-16T20:24:02.230536+00:00",
+      "last_verified_at": "2026-12-16T20:22:44.029892+00:00",
       "locations": [
         "San Francisco, CA, USA",
         "Mountain View, CA, USA"
@@ -3401,8 +3435,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-10T20:22:42.015741+00:00",
       "id": "google:79215657723273926",
-      "last_seen_at": "2026-12-15T04:34:06.348861+00:00",
-      "last_verified_at": "2026-12-15T04:32:52.159401+00:00",
+      "last_seen_at": "2026-12-16T20:24:02.310643+00:00",
+      "last_verified_at": "2026-12-16T20:22:50.039710+00:00",
       "locations": [
         "San Jose, CA, USA",
         "San Francisco, CA, USA"
@@ -3458,8 +3492,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311288+00:00",
       "id": "linkedin:4454451077",
-      "last_seen_at": "2026-12-15T04:35:36.905848+00:00",
-      "last_verified_at": "2026-12-15T04:34:24.844818+00:00",
+      "last_seen_at": "2026-12-16T20:25:32.952309+00:00",
+      "last_verified_at": "2026-12-16T20:24:20.788096+00:00",
       "locations": [
         "San Bruno, CA, US"
       ],
@@ -3698,8 +3732,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311129+00:00",
       "id": "linkedin:4478737703",
-      "last_seen_at": "2026-12-15T04:35:36.898600+00:00",
-      "last_verified_at": "2026-12-15T04:34:22.731578+00:00",
+      "last_seen_at": "2026-12-16T20:25:32.941168+00:00",
+      "last_verified_at": "2026-12-16T20:24:18.824534+00:00",
       "locations": [
         "Milpitas, CA, US"
       ],
@@ -3728,8 +3762,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311027+00:00",
       "id": "linkedin:4214156833",
-      "last_seen_at": "2026-12-15T04:35:36.891014+00:00",
-      "last_verified_at": "2026-12-15T04:34:20.799373+00:00",
+      "last_seen_at": "2026-12-16T20:25:32.930087+00:00",
+      "last_verified_at": "2026-12-16T20:24:16.743848+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -3778,8 +3812,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311358+00:00",
       "id": "linkedin:4474584105",
-      "last_seen_at": "2026-12-15T04:35:36.912608+00:00",
-      "last_verified_at": "2026-12-15T04:34:26.818999+00:00",
+      "last_seen_at": "2026-12-16T20:25:32.963695+00:00",
+      "last_verified_at": "2026-12-16T20:24:22.746785+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
@@ -3803,8 +3837,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-08T02:57:57.334080+00:00",
       "id": "linkedin:4476470963",
-      "last_seen_at": "2026-12-15T04:35:37.159679+00:00",
-      "last_verified_at": "2026-12-15T04:35:26.834692+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.223254+00:00",
+      "last_verified_at": "2026-12-16T20:25:14.928776+00:00",
       "locations": [
         "Sunnyvale, CA, US"
       ],
@@ -3828,8 +3862,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-08T02:57:57.365078+00:00",
       "id": "linkedin:4476485202",
-      "last_seen_at": "2026-12-15T04:35:37.200701+00:00",
-      "last_verified_at": "2026-12-15T04:35:34.898136+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.263022+00:00",
+      "last_verified_at": "2026-12-16T20:25:22.862564+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -3903,8 +3937,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-02T18:14:40.937671+00:00",
       "id": "linkedin:4495128624",
-      "last_seen_at": "2026-12-15T04:35:36.988965+00:00",
-      "last_verified_at": "2026-12-15T04:34:46.940890+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.068353+00:00",
+      "last_verified_at": "2026-12-16T20:24:43.000166+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -3928,8 +3962,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.221460+00:00",
       "id": "linkedin:4499094199",
-      "last_seen_at": "2026-12-15T04:35:36.919655+00:00",
-      "last_verified_at": "2026-12-15T04:34:28.771158+00:00",
+      "last_seen_at": "2026-12-16T20:25:32.974038+00:00",
+      "last_verified_at": "2026-12-16T20:24:24.817447+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
@@ -3953,8 +3987,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-08T02:57:57.341851+00:00",
       "id": "linkedin:4499454843",
-      "last_seen_at": "2026-12-15T04:35:37.064207+00:00",
-      "last_verified_at": "2026-12-15T04:35:06.765248+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.213147+00:00",
+      "last_verified_at": "2026-12-16T20:25:10.819666+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -3978,8 +4012,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-08T02:57:57.318453+00:00",
       "id": "linkedin:4499466149",
-      "last_seen_at": "2026-12-15T04:35:37.127056+00:00",
-      "last_verified_at": "2026-12-15T04:35:21.003842+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.202729+00:00",
+      "last_verified_at": "2026-12-16T20:25:08.769499+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -4003,8 +4037,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-15T04:35:37.043326+00:00",
       "id": "linkedin:4502261580",
-      "last_seen_at": "2026-12-15T04:35:37.043326+00:00",
-      "last_verified_at": "2026-12-15T04:35:00.754208+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.140842+00:00",
+      "last_verified_at": "2026-12-16T20:24:56.760989+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -4018,6 +4052,31 @@
       "summary": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy. We operate a global, two-sided network a",
       "title": "Staff Software Engineer, iOS",
       "url": "https://www.linkedin.com/jobs/view/staff-software-engineer-ios-at-venmo-4502261580",
+      "verification": "open"
+    },
+    {
+      "company": "Snap Inc.",
+      "company_priority": 1,
+      "description": "Snap Inc is a technology company. We believe the camera presents the greatest opportunity to improve the way people live and communicate. Snap contributes to human progress by empowering people to express themselves, live in the moment, learn about the world, and have fun together. The Company operates Snapchat, a visual messaging app that enhances your relationships with friends, family, and the world, and Specs Inc., a wholly-owned subsidiary dedicated to making computing more human, in addition to Bitmoji, Saturn, and other digital services. Snap Engineering teams build fun and technically sophisticated products that reach hundreds of millions of Snapchatters around the world, every day. We’re deeply committed to the well-being of everyone in our global community, which is why our values are at the root of everything we do. We move fast, with precision, and always execute with privacy at the forefront. We’re looking for a Staff iOS Engineer to join the Client Platform team at Snap Inc! What you’ll do: Help drive the technical vision for the platform that powers Snapchat’s iOS App. Set strategy performance, reliability & efficiency(PRE) of the Snapchat app for iOS app focussing on customer experience. Build and evolve common frameworks such as configuration, syncing, and navigation. Ensure the app builds reliably and quickly. Influence key decisions and tradeoffs on architecture and implementation of client side features. Build cutting edge tooling to detect, group and root cause PRE issues at scale. Help grow a team of exceptional software engineers and be a strong technical mentor Work cross functionally with other Engineers, Data Scientists, PM and TPM to identify and execute transformation. Knowledge, Skills & Abilities: Knowledge of iOS internals, compilers, optimization for low-power and mobile systems Proven understanding of Objective-C/Swift Runtime and processes which run “under the hood” Proficiency with multithreading and performance optimization techniques for iOS Strong CS fundamentals (algorithms and data structures) and problem-solving skills Knowledge of software design patterns and iOS best practices Experience building AI-driven Loops to improve performance, architecture, and quality. Minimum Qualifications: Bachelor's Degree in a relevant technical field such as computer science or equivalent years of practical work experience 9+ years of post-Bachelor’s software development experience; or Master’s degree in a technical field + 8+ year of post-grad software development experience; or PhD in a relevant technical field + 5+ years of post-grad software development experience Experience with iOS application development Preferred Qualifications: Experience with Objective-C and iOS Experience with Swift Experience with C/C++ If you have a disability or special need that requires accommodation, please provide us some information. \"Default Together\" Policy at Snap: At Snap Inc. we believe that being together in person helps us build our culture faster, reinforce our values, and serve our community, customers and partners better through dynamic collaboration. To reflect this, we practice a “default together” approach and expect our team members to work in an office 4+ days per week. At Snap, we believe that having a team of diverse backgrounds and voices working together will enable us to create innovative products that improve the way people live and communicate. Snap is proud to be an equal opportunity employer, and committed to providing employment opportunities regardless of race, religious creed, color, national origin, ancestry, physical disability, mental disability, medical condition, genetic information, marital status, sex, gender, gender identity, gender expression, pregnancy, childbirth and breastfeeding, age, sexual orientation, military or veteran status, or any other protected classification, in accordance with applicable federal, state, and local laws. EOE, including disability/vets. We are an Equal Opportunity Employer and will consider qualified applicants with criminal histories in a manner consistent with applicable law (by example, the requirements of the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, where applicable). Our Benefits: Snap Inc. is its own community, so we’ve got your back! We do our best to make sure you and your loved ones have everything you need to be happy and healthy, on your own terms. Our benefits are built around your needs and include paid parental leave, comprehensive medical coverage, emotional and mental health support programs, and compensation packages that let you share in Snap’s long-term success! Compensation In the United States, work locations are assigned a pay zone which determines the salary range for the position. The successful candidate’s starting pay will be determined based on job-related skills, experience, qualifications, work location, and market conditions. The starting pay may be negotiable within the salary range for the position. These pay zones may be modified in the future. Zone A (CA, WA, NYC): The base salary range for this position is $229,000-$343,000 annually. Zone B: The base salary range for this position is $218,000-$326,000 annually. Zone C: The base salary range for this position is $195,000-$292,000 annually. This position is eligible for equity in the form of RSUs. If you believe this job description is missing required pay transparency information, please submit a report through this form: Job Description Pay Range Disclosure .",
+      "eligibility": "match",
+      "employment_type": "full-time",
+      "first_seen_at": "2026-12-16T20:25:33.171163+00:00",
+      "id": "linkedin:4503001695",
+      "last_seen_at": "2026-12-16T20:25:33.171163+00:00",
+      "last_verified_at": "2026-12-16T20:25:02.858136+00:00",
+      "locations": [
+        "Sunnyvale, CA, US"
+      ],
+      "posted_at": "2026-12-16T00:40:20.000Z",
+      "reasons": [],
+      "salary": null,
+      "salary_match": "unverified",
+      "score": 60,
+      "source": "linkedin",
+      "source_id": "4503001695",
+      "summary": "Snap Inc is a technology company. We believe the camera presents the greatest opportunity to improve the way people live and communicate. Snap contributes to human progress by empowering people to express themselves, live in the moment, learn about the world, and have fun together. The Company operates Snapchat, a visual messaging app that enhances",
+      "title": "Staff Software Engineer, iOS, Client Platforms",
+      "url": "https://www.linkedin.com/jobs/view/staff-software-engineer-ios-client-platforms-at-snap-inc-4503001695",
       "verification": "open"
     },
     {
@@ -4098,13 +4157,13 @@
     {
       "company": "Sekai",
       "company_priority": 1,
-      "description": "Sekai is building the TikTok for mini apps — an AI-driven consumer platform where people create, remix, share, and play interactive content instantly. We are a Series A company backed by Khosla, a16z and Mayfield, with $30M raised to date. We are looking for ambitious, AI-native builders who want to help shape the next generation of consumer social products. Here are Sekai’s download links: Android: https://play.google.com/store/apps/details?id=chat.sekai.app&hl=en_US iOS: https://apps.apple.com/us/app/sekai-create-remix-play/id6504506653 About The Role We are looking for a Senior iOS Engineer to own Sekai’s iOS app and help us build a fast, polished, AI-native consumer experience. This role is for someone with strong iOS experience, good consumer product taste, and the ability to move quickly in a startup environment. You should keep up with the latest Apple platform updates, understand what great mobile apps feel like, and be excited to use AI to rethink how fast a small team can build. You will work closely with Product, Design, Backend, and Mobile engineers to improve the iOS app experience, ship new features, and help define our AI-native mobile development workflow. Responsibilities Own and improve Sekai’s iOS app experience, quality, and release velocity Build and ship consumer-facing iOS features with strong attention to speed, polish, and reliability Bring modern iOS best practices and the latest Apple platform knowledge to the team Work across native iOS, hybrid mobile, and web-based app experiences when needed Partner closely with Product, Design, Backend, and Mobile engineers to move from idea to shipped product quickly Use AI development tools to accelerate coding, debugging, refactoring, and product iteration Qualifications Strong professional experience building and shipping iOS apps Deep familiarity with Swift, iOS SDK, and modern iOS development practices Experience working on consumer mobile apps with high standards for UX, performance, and reliability Experience owning projects end-to-end in a startup, 0-to-1 product environment, or similarly fast-moving team AI-native mindset: you actively use AI tools to build faster, explore better implementation paths, and improve engineering productivity Strong product sense and willingness to work closely with design and product teams Nice to Have Experience with social, entertainment, creator, gaming, UGC, or feed-based consumer products Experience with React Native, Flutter, WebView, or other hybrid mobile architecture Familiarity with Android, backend systems, or full-stack product development Experience working on AI-native products or teams that heavily use AI in day-to-day development What we offer Top compensation package, including competitive salary and meaningful equity Comprehensive health insurance and benefits If you are excited about building at the frontier of AI, consumer social, and interactive entertainment, we would love to hear from you. At Sekai, you will work with an AI-native team, move fast, own meaningful problems, and have the flexibility to explore new ideas from an early stage.",
+      "description": "Sekai is building the TikTok for mini apps — an AI-driven consumer platform where people create, remix, share, and play interactive content instantly. We are a rapidly growing Series B company backed by Khosla Ventures, a16z, and Mayfield, with 10x growth since our Series A and strong momentum as we continue to scale. Here are Sekai’s download links: Android: https://play.google.com/store/apps/details?id=chat.sekai.app&hl=en_US iOS: https://apps.apple.com/us/app/sekai-create-remix-play/id6504506653 About The Role We are looking for a Senior iOS Engineer to own Sekai’s iOS app and help us build a fast, polished, AI-native consumer experience. This role is for someone with strong iOS experience, good consumer product taste, and the ability to move quickly in a startup environment. You should keep up with the latest Apple platform updates, understand what great mobile apps feel like, and be excited to use AI to rethink how fast a small team can build. You will work closely with Product, Design, Backend, and Mobile engineers to improve the iOS app experience, ship new features, and help define our AI-native mobile development workflow. Responsibilities Own and improve Sekai’s iOS app experience, quality, and release velocity Build and ship consumer-facing iOS features with strong attention to speed, polish, and reliability Bring modern iOS best practices and the latest Apple platform knowledge to the team Work across native iOS, hybrid mobile, and web-based app experiences when needed Partner closely with Product, Design, Backend, and Mobile engineers to move from idea to shipped product quickly Use AI development tools to accelerate coding, debugging, refactoring, and product iteration Qualifications Strong professional experience building and shipping iOS apps Deep familiarity with Swift, iOS SDK, and modern iOS development practices Experience working on consumer mobile apps with high standards for UX, performance, and reliability Experience owning projects end-to-end in a startup, 0-to-1 product environment, or similarly fast-moving team AI-native mindset: you actively use AI tools to build faster, explore better implementation paths, and improve engineering productivity Strong product sense and willingness to work closely with design and product teams Nice to Have Experience with social, entertainment, creator, gaming, UGC, or feed-based consumer products Experience with React Native, Flutter, WebView, or other hybrid mobile architecture Familiarity with Android, backend systems, or full-stack product development Experience working on AI-native products or teams that heavily use AI in day-to-day development What we offer Top compensation package, including competitive salary and meaningful equity Comprehensive health insurance and benefits If you are excited about building at the frontier of AI, consumer social, and interactive entertainment, we would love to hear from you. At Sekai, you will work with an AI-native team, move fast, own meaningful problems, and have the flexibility to explore new ideas from an early stage.",
       "eligibility": "match",
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.360159+00:00",
       "id": "linkedin:4497423186",
-      "last_seen_at": "2026-12-15T04:35:37.011049+00:00",
-      "last_verified_at": "2026-12-15T04:34:50.776419+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.058561+00:00",
+      "last_verified_at": "2026-12-16T20:24:40.845578+00:00",
       "locations": [
         "San Mateo, CA, US"
       ],
@@ -4115,7 +4174,7 @@
       "score": 50,
       "source": "linkedin",
       "source_id": "4497423186",
-      "summary": "Sekai is building the TikTok for mini apps — an AI-driven consumer platform where people create, remix, share, and play interactive content instantly. We are a Series A company backed by Khosla, a16z and Mayfield, with $30M raised to date. We are looking for ambitious, AI-native builders who want to help shape the next generation of consumer social",
+      "summary": "Sekai is building the TikTok for mini apps — an AI-driven consumer platform where people create, remix, share, and play interactive content instantly. We are a rapidly growing Series B company backed by Khosla Ventures, a16z, and Mayfield, with 10x growth since our Series A and strong momentum as we continue to scale. Here are Sekai’s download link",
       "title": "Senior iOS Engineer",
       "url": "https://www.linkedin.com/jobs/view/senior-ios-engineer-at-sekai-4497423186",
       "verification": "open"
@@ -4128,8 +4187,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-15T04:35:37.211005+00:00",
       "id": "linkedin:4501598301",
-      "last_seen_at": "2026-12-15T04:35:37.211005+00:00",
-      "last_verified_at": "2026-12-15T04:35:36.768546+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.314787+00:00",
+      "last_verified_at": "2026-12-16T20:25:32.782539+00:00",
       "locations": [
         "San Carlos, CA, US"
       ],
@@ -4153,12 +4212,12 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.714622+00:00",
       "id": "linkedin:4440624056",
-      "last_seen_at": "2026-12-15T04:35:37.169637+00:00",
-      "last_verified_at": "2026-12-15T04:35:28.710069+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.273524+00:00",
+      "last_verified_at": "2026-12-16T20:25:24.772266+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
-      "posted_at": "2026-11-24T15:20:32.000Z",
+      "posted_at": "2026-12-15T16:23:24.000Z",
       "reasons": [
         "California remote eligibility not verified"
       ],
@@ -4281,8 +4340,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.710365+00:00",
       "id": "linkedin:4435897172",
-      "last_seen_at": "2026-12-15T04:35:36.933294+00:00",
-      "last_verified_at": "2026-12-15T04:34:32.738312+00:00",
+      "last_seen_at": "2026-12-16T20:25:32.995373+00:00",
+      "last_verified_at": "2026-12-16T20:24:28.727586+00:00",
       "locations": [
         "Remote — Los Angeles, CA, US"
       ],
@@ -4335,8 +4394,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.310192+00:00",
       "id": "linkedin:4476984558",
-      "last_seen_at": "2026-12-15T04:35:36.881485+00:00",
-      "last_verified_at": "2026-12-15T04:34:18.833718+00:00",
+      "last_seen_at": "2026-12-16T20:25:32.917095+00:00",
+      "last_verified_at": "2026-12-16T20:24:14.848670+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
@@ -4362,8 +4421,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.710025+00:00",
       "id": "linkedin:4482416520",
-      "last_seen_at": "2026-12-15T04:35:36.959351+00:00",
-      "last_verified_at": "2026-12-15T04:34:40.851243+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.037722+00:00",
+      "last_verified_at": "2026-12-16T20:24:36.836895+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
@@ -4389,8 +4448,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311678+00:00",
       "id": "linkedin:4424263660",
-      "last_seen_at": "2026-12-15T04:35:36.940051+00:00",
-      "last_verified_at": "2026-12-15T04:34:34.808485+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.005651+00:00",
+      "last_verified_at": "2026-12-16T20:24:30.776229+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4416,8 +4475,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.711026+00:00",
       "id": "linkedin:4448559334",
-      "last_seen_at": "2026-12-15T04:35:37.024568+00:00",
-      "last_verified_at": "2026-12-15T04:34:54.768911+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.109371+00:00",
+      "last_verified_at": "2026-12-16T20:24:50.891952+00:00",
       "locations": [
         "Mountain View, CA, US"
       ],
@@ -4443,8 +4502,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-14T18:20:45.607394+00:00",
       "id": "linkedin:4464935010",
-      "last_seen_at": "2026-12-15T04:35:36.977656+00:00",
-      "last_verified_at": "2026-12-15T04:34:44.757250+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.089500+00:00",
+      "last_verified_at": "2026-12-16T20:24:46.928970+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4497,8 +4556,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.712882+00:00",
       "id": "linkedin:4480515438",
-      "last_seen_at": "2026-12-15T04:35:37.149089+00:00",
-      "last_verified_at": "2026-12-15T04:35:24.865667+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.243456+00:00",
+      "last_verified_at": "2026-12-16T20:25:18.925770+00:00",
       "locations": [
         "Los Angeles, CA, US"
       ],
@@ -4514,33 +4573,6 @@
       "summary": "Abbott is a global healthcare leader that helps people live more fully at all stages of life. Our portfolio of life-changing technologies spans the spectrum of healthcare, with leading businesses and products in diagnostics, medical devices, nutritionals and branded generic medicines. Our 122,000 colleagues serve people in more than 160 countries. ",
       "title": "Senior Mobile Software Research & Development Engineer",
       "url": "https://www.linkedin.com/jobs/view/senior-mobile-software-research-development-engineer-at-abbott-4480515438",
-      "verification": "open"
-    },
-    {
-      "company": "Uber",
-      "company_priority": 1,
-      "description": "About The Role What we do The Experimentation team provides cutting edge tooling and methodologies for all teams at Uber to make rapid decisions for their product iterations. Experimentation is an exciting domain that combines multiple disciplines of Software Engineering (Backend, Distributed Systems, Mobile, Web, Data Infra), Data Science, and Product Design. Every major launch across any of Uber’s Rides, Delivery, Earner, Freight, and Uber For Business (U4B) organizations leverages the Experimentation platform to determine how new features impact key business metrics. Virtually all Engineers, Scientists, and Product Managers at the company use our platform on a daily basis to launch, monitor, test, and make changes to Uber’s ecosystem. Why it matters Velocity with Confidence: By automating experiment design, rollout, and analysis, we reduce the cost of iteration and let teams validate the impact of features our members love. Company Wide Reach: Virtually every engineer, data scientist, and product manager touches our platform daily to launch, monitor, and refine Uber’s ecosystem. Business Impact at Scale: Decisions backed by our tooling safeguard core metrics while empowering innovators to push boundaries. What You’ll Do Your main responsibilities will be: Be responsible for the design, implementation, and delivery of complex projects Build highly reliable and resilient features in our iOS Mobile SDK Collaborate with cross-functional mobile developer teams to enable and support the business Identify and fix bugs and reliability of current systems Bring in your passionate self and positively impact the team around you Basic Qualifications Bachelor’s degree or equivalent in Computer Science, Engineering, Mathematics or related field OR 5-years full-time Software Engineering work experience, WHICH INCLUDES 3-years total technical software engineering experience in one or more of the following specialized areas: iOS development Swift programming Objective C programming Note the 3-year total of specialized software engineering experience may have been gained through education and full-time work experience, additional training, coursework, research, or similar (OR some combination of these). The year of specialized experience is not necessarily in addition to the years of Education & full-time work experience indicated. Preferred Qualifications Experience in other mobile platform engineering teams (versus product engineering teams) Deep iOS SDK/Framework Development: Experience in architecting and optimizing complex mobile libraries, with a strong focus on low-level performance, caching, and storage behavior to ensure the core platform is fast and reliable. Platform Tooling and Automation: Expertise in building developer utilities, CI/CD pipelines, or sophisticated tooling that automates processes like feature rollout, validation, and auto-rollback to improve developer safety and velocity. Experimentation Systems: Experience or interest in working on the core logic behind feature flags, A/B testing, and rollout control, helping to shape the future of how new features are delivered to millions of users. For San Francisco, CA-based roles: The base salary range for this role is USD $202,000 per year - USD $224,000 per year. You will be eligible to participate in Uber's bonus program, and may be offered an equity award & other types of comp. All full-time employees are eligible to participate in a 401(k) plan. You will also be eligible for various benefits. Ready to Ride? This isn't the kind of place where you follow a playbook — it's where you help write one. If you're driven by impact, energized by challenge, and ready to shape how the world moves — we'd love to hear from you. You may be eligible for bonuses, equity, and other compensation, as well as a range of benefits. Explore our benefits. Offices remain key to collaboration and Uber's culture. Unless approved for full remote work, employees must spend at least 50% of their time in-office. Some roles, like those at greenlight hubs, require full-time in-office presence. Ask your Recruiter for details about this role's requirements. Uber is proud to be an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to sex, gender identity, sexual orientation, race, color, religion, national origin, disability, protected Veteran status, age, or any other characteristic protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you have a disability or special need that requires accommodation, please let us know by completing this form.",
-      "eligibility": "needs_review",
-      "employment_type": "full-time",
-      "first_seen_at": "2026-11-02T01:34:18.311526+00:00",
-      "id": "linkedin:4480559243",
-      "last_seen_at": "2026-11-17T16:16:14.241132+00:00",
-      "last_verified_at": "2026-11-17T16:15:10.022929+00:00",
-      "locations": [
-        "San Francisco, CA, US"
-      ],
-      "posted_at": "2026-11-07T12:43:42.000Z",
-      "reasons": [
-        "Seniority equivalence requires review"
-      ],
-      "salary": null,
-      "salary_match": "unverified",
-      "score": 40,
-      "source": "linkedin",
-      "source_id": "4480559243",
-      "summary": "About The Role What we do The Experimentation team provides cutting edge tooling and methodologies for all teams at Uber to make rapid decisions for their product iterations. Experimentation is an exciting domain that combines multiple disciplines of Software Engineering (Backend, Distributed Systems, Mobile, Web, Data Infra), Data Science, and Pro",
-      "title": "Sr Software Engineer- iOS, Experimentation",
-      "url": "https://www.linkedin.com/jobs/view/sr-software-engineer-ios-experimentation-at-uber-4480559243",
       "verification": "open"
     },
     {
@@ -4659,8 +4691,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-01T20:15:35.628670+00:00",
       "id": "linkedin:4495101195",
-      "last_seen_at": "2026-12-15T04:35:37.074071+00:00",
-      "last_verified_at": "2026-12-15T04:35:08.760750+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.182081+00:00",
+      "last_verified_at": "2026-12-16T20:25:04.677158+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4713,8 +4745,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.230626+00:00",
       "id": "linkedin:4496847388",
-      "last_seen_at": "2026-12-15T04:35:36.926405+00:00",
-      "last_verified_at": "2026-12-15T04:34:30.777918+00:00",
+      "last_seen_at": "2026-12-16T20:25:32.984787+00:00",
+      "last_verified_at": "2026-12-16T20:24:26.811956+00:00",
       "locations": [
         "Los Angeles, CA, US"
       ],
@@ -4740,8 +4772,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.267601+00:00",
       "id": "linkedin:4496848267",
-      "last_seen_at": "2026-12-15T04:35:36.946124+00:00",
-      "last_verified_at": "2026-12-15T04:34:36.710502+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.016891+00:00",
+      "last_verified_at": "2026-12-16T20:24:32.801424+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4767,8 +4799,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-02T18:14:41.081940+00:00",
       "id": "linkedin:4497687847",
-      "last_seen_at": "2026-12-15T04:35:37.037246+00:00",
-      "last_verified_at": "2026-12-15T04:34:58.731491+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.130175+00:00",
+      "last_verified_at": "2026-12-16T20:24:54.753123+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
@@ -4794,8 +4826,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.286270+00:00",
       "id": "linkedin:4500049075",
-      "last_seen_at": "2026-12-15T04:35:36.966433+00:00",
-      "last_verified_at": "2026-12-15T04:34:42.737786+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.048191+00:00",
+      "last_verified_at": "2026-12-16T20:24:38.729479+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -4821,8 +4853,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.277019+00:00",
       "id": "linkedin:4500247704",
-      "last_seen_at": "2026-12-15T04:35:36.952716+00:00",
-      "last_verified_at": "2026-12-15T04:34:38.830636+00:00",
+      "last_seen_at": "2026-12-16T20:25:33.027163+00:00",
+      "last_verified_at": "2026-12-16T20:24:34.831703+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4869,5 +4901,5 @@
       "verification": "open"
     }
   ],
-  "update_sequence": 33
+  "update_sequence": 34
 }
