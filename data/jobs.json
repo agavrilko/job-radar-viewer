@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T00:38:26.129768+00:00",
-  "run_id": "62ec586eccdd461ab3e30d47fc6c8cea",
+  "generated_at": "2026-12-21T01:40:28.734556+00:00",
+  "run_id": "a792173ea7cc4f33a7e96d8399883126",
   "coverage": "partial",
   "sources": {
     "apple": {
       "status": "success",
-      "last_attempt_at": "2026-12-19T00:33:35.252875+00:00",
-      "last_success_at": "2026-12-19T00:35:24.142479+00:00",
+      "last_attempt_at": "2026-12-21T01:35:31.676955+00:00",
+      "last_success_at": "2026-12-21T01:37:25.846488+00:00",
       "found": 40
     },
     "google": {
       "status": "success",
-      "last_attempt_at": "2026-12-19T00:35:24.159582+00:00",
-      "last_success_at": "2026-12-19T00:36:54.167308+00:00",
+      "last_attempt_at": "2026-12-21T01:37:25.854048+00:00",
+      "last_success_at": "2026-12-21T01:38:56.504019+00:00",
       "found": 40
     },
     "linkedin": {
       "status": "partial",
-      "last_attempt_at": "2026-12-19T00:36:54.878479+00:00",
+      "last_attempt_at": "2026-12-21T01:38:57.161397+00:00",
       "last_success_at": "2026-12-01T20:15:35.817726+00:00",
       "found": 39
     }
@@ -123,8 +123,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.452462+00:00",
       "id": "apple:200662668-3543",
-      "last_seen_at": "2026-12-19T00:35:23.960082+00:00",
-      "last_verified_at": "2026-12-19T00:34:49.189205+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.681206+00:00",
+      "last_verified_at": "2026-12-21T01:37:18.110116+00:00",
       "locations": [
         "New York City, New York, United States",
         "San Diego, California, United States",
@@ -448,8 +448,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-09T04:40:00.491690+00:00",
       "id": "apple:200662757-0836",
-      "last_seen_at": "2026-12-18T03:55:04.247759+00:00",
-      "last_verified_at": "2026-12-18T03:53:49.347476+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.373047+00:00",
+      "last_verified_at": "2026-12-21T01:36:12.329283+00:00",
       "locations": [
         "New York, United States",
         "Cupertino, California, United States",
@@ -483,8 +483,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464932+00:00",
       "id": "apple:200662757-3543",
-      "last_seen_at": "2026-12-18T03:55:04.185801+00:00",
-      "last_verified_at": "2026-12-18T03:53:34.448081+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.304928+00:00",
+      "last_verified_at": "2026-12-21T01:35:59.119948+00:00",
       "locations": [
         "New York, United States",
         "Cupertino, California, United States",
@@ -518,8 +518,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466590+00:00",
       "id": "apple:200682986-3543",
-      "last_seen_at": "2026-12-19T00:35:23.815952+00:00",
-      "last_verified_at": "2026-12-19T00:34:17.717509+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.472847+00:00",
+      "last_verified_at": "2026-12-21T01:36:32.751304+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -550,8 +550,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-19T00:35:23.733941+00:00",
       "id": "apple:200701812-3543",
-      "last_seen_at": "2026-12-19T00:35:23.733941+00:00",
-      "last_verified_at": "2026-12-19T00:34:01.546417+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.440461+00:00",
+      "last_verified_at": "2026-12-21T01:36:27.187363+00:00",
       "locations": [
         "Austin, Texas, United States",
         "Pittsburgh, Pennsylvania, United States",
@@ -650,8 +650,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.465562+00:00",
       "id": "apple:200631336-3956",
-      "last_seen_at": "2026-12-19T00:35:23.430487+00:00",
-      "last_verified_at": "2026-12-19T00:33:55.036179+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.014811+00:00",
+      "last_verified_at": "2026-12-21T01:35:52.233239+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -1204,8 +1204,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.447273+00:00",
       "id": "apple:200691192-3956",
-      "last_seen_at": "2026-12-19T00:35:24.029016+00:00",
-      "last_verified_at": "2026-12-19T00:35:09.626409+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.659107+00:00",
+      "last_verified_at": "2026-12-21T01:37:13.154312+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -1270,8 +1270,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T20:48:30.099839+00:00",
       "id": "apple:200692906-0836",
-      "last_seen_at": "2026-12-19T00:35:23.908869+00:00",
-      "last_verified_at": "2026-12-19T00:34:37.758328+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.560805+00:00",
+      "last_verified_at": "2026-12-21T01:36:50.913251+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1410,8 +1410,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.489254+00:00",
       "id": "apple:200695213-0836",
-      "last_seen_at": "2026-12-19T00:35:23.764959+00:00",
-      "last_verified_at": "2026-12-19T00:34:07.243595+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.407306+00:00",
+      "last_verified_at": "2026-12-21T01:36:19.393437+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Vancouver, Washington, United States"
@@ -1477,8 +1477,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.238208+00:00",
       "id": "apple:200697404-0670",
-      "last_seen_at": "2026-12-19T00:35:23.878737+00:00",
-      "last_verified_at": "2026-12-19T00:34:32.258198+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.538196+00:00",
+      "last_verified_at": "2026-12-21T01:36:46.861033+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1514,8 +1514,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.127020+00:00",
       "id": "apple:200697404-0836",
-      "last_seen_at": "2026-12-19T00:35:23.991780+00:00",
-      "last_verified_at": "2026-12-19T00:34:56.589381+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.339386+00:00",
+      "last_verified_at": "2026-12-21T01:36:06.043645+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1551,8 +1551,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.270417+00:00",
       "id": "apple:200697404-3543",
-      "last_seen_at": "2026-12-19T00:35:23.938977+00:00",
-      "last_verified_at": "2026-12-19T00:34:45.506032+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.593814+00:00",
+      "last_verified_at": "2026-12-21T01:36:59.840732+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1663,8 +1663,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.465999+00:00",
       "id": "apple:200690588-0836",
-      "last_seen_at": "2026-12-16T20:22:33.236938+00:00",
-      "last_verified_at": "2026-12-16T20:21:17.537715+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.316419+00:00",
+      "last_verified_at": "2026-12-21T01:36:01.553421+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1697,8 +1697,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-21T17:09:35.049401+00:00",
       "id": "apple:200692539-3956",
-      "last_seen_at": "2026-12-19T00:35:23.805831+00:00",
-      "last_verified_at": "2026-12-19T00:34:16.150019+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.515047+00:00",
+      "last_verified_at": "2026-12-21T01:36:41.022273+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -1764,8 +1764,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.441188+00:00",
       "id": "apple:200695246-0836",
-      "last_seen_at": "2026-12-19T00:35:23.888798+00:00",
-      "last_verified_at": "2026-12-19T00:34:33.761049+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.483438+00:00",
+      "last_verified_at": "2026-12-21T01:36:34.935309+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1798,8 +1798,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-21T17:09:35.044310+00:00",
       "id": "apple:200696355-3543",
-      "last_seen_at": "2026-12-19T00:35:23.795700+00:00",
-      "last_verified_at": "2026-12-19T00:34:14.030792+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.627323+00:00",
+      "last_verified_at": "2026-12-21T01:37:06.191796+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -1865,8 +1865,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464055+00:00",
       "id": "apple:200660035-0836",
-      "last_seen_at": "2026-12-19T00:35:23.722632+00:00",
-      "last_verified_at": "2026-12-19T00:33:58.986025+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.293074+00:00",
+      "last_verified_at": "2026-12-21T01:35:56.422488+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1933,8 +1933,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.665118+00:00",
       "id": "apple:200670523-0836",
-      "last_seen_at": "2026-12-19T00:35:23.980390+00:00",
-      "last_verified_at": "2026-12-19T00:34:53.836575+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.582957+00:00",
+      "last_verified_at": "2026-12-21T01:36:56.149726+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2070,8 +2070,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464774+00:00",
       "id": "apple:200676478-3577",
-      "last_seen_at": "2026-12-19T00:35:23.836571+00:00",
-      "last_verified_at": "2026-12-19T00:34:22.244786+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.429427+00:00",
+      "last_verified_at": "2026-12-21T01:36:24.447257+00:00",
       "locations": [
         "San Francisco, California, United States"
       ],
@@ -2242,8 +2242,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-19T00:35:23.998046+00:00",
       "id": "apple:200682474-0836",
-      "last_seen_at": "2026-12-19T00:35:23.998046+00:00",
-      "last_verified_at": "2026-12-19T00:34:58.019508+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.605530+00:00",
+      "last_verified_at": "2026-12-21T01:37:01.617528+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2380,8 +2380,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464682+00:00",
       "id": "apple:200685106-0836",
-      "last_seen_at": "2026-12-19T00:35:23.949337+00:00",
-      "last_verified_at": "2026-12-19T00:34:47.041870+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.549736+00:00",
+      "last_verified_at": "2026-12-21T01:36:48.827541+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2448,8 +2448,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.663745+00:00",
       "id": "apple:200689295-0836",
-      "last_seen_at": "2026-12-09T04:40:00.677624+00:00",
-      "last_verified_at": "2026-12-09T04:39:24.811368+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.648989+00:00",
+      "last_verified_at": "2026-12-21T01:37:11.422738+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2792,8 +2792,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-09T04:40:00.508228+00:00",
       "id": "apple:200696036-3956",
-      "last_seen_at": "2026-12-19T00:35:24.053335+00:00",
-      "last_verified_at": "2026-12-19T00:35:18.479775+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.461470+00:00",
+      "last_verified_at": "2026-12-21T01:36:31.210137+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Sunnyvale, California, United States"
@@ -2930,8 +2930,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-08T17:57:27.329770+00:00",
       "id": "apple:200643254-3543",
-      "last_seen_at": "2026-12-19T00:35:23.754693+00:00",
-      "last_verified_at": "2026-12-19T00:34:05.148335+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.705164+00:00",
+      "last_verified_at": "2026-12-21T01:37:22.751473+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2964,8 +2964,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T20:20:52.011032+00:00",
       "id": "apple:200653988-3543",
-      "last_seen_at": "2026-12-19T00:35:23.867324+00:00",
-      "last_verified_at": "2026-12-19T00:34:29.289343+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.526089+00:00",
+      "last_verified_at": "2026-12-21T01:36:43.212987+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -3066,8 +3066,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.467320+00:00",
       "id": "apple:200676717-3543",
-      "last_seen_at": "2026-12-19T00:35:23.744524+00:00",
-      "last_verified_at": "2026-12-19T00:34:03.643415+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.383691+00:00",
+      "last_verified_at": "2026-12-21T01:36:14.830838+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -3202,8 +3202,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.675843+00:00",
       "id": "apple:200692542",
-      "last_seen_at": "2026-12-19T00:35:24.003939+00:00",
-      "last_verified_at": "2026-12-19T00:35:00.924811+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.616654+00:00",
+      "last_verified_at": "2026-12-21T01:37:04.303237+00:00",
       "locations": [
         "California, United States"
       ],
@@ -3304,8 +3304,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-16T20:22:33.389396+00:00",
       "id": "apple:200699875-3543",
-      "last_seen_at": "2026-12-19T00:35:24.016073+00:00",
-      "last_verified_at": "2026-12-19T00:35:04.972339+00:00",
+      "last_seen_at": "2026-12-21T01:37:25.451158+00:00",
+      "last_verified_at": "2026-12-21T01:36:29.163137+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -3535,8 +3535,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-10T20:22:42.015741+00:00",
       "id": "google:79215657723273926",
-      "last_seen_at": "2026-12-19T00:36:52.753720+00:00",
-      "last_verified_at": "2026-12-19T00:35:34.560169+00:00",
+      "last_seen_at": "2026-12-21T01:38:55.088070+00:00",
+      "last_verified_at": "2026-12-21T01:37:36.271945+00:00",
       "locations": [
         "San Jose, CA, USA",
         "San Francisco, CA, USA"
@@ -3832,8 +3832,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-18T03:58:04.086239+00:00",
       "id": "linkedin:4502482218",
-      "last_seen_at": "2026-12-19T00:38:23.740525+00:00",
-      "last_verified_at": "2026-12-19T00:37:11.586393+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.019477+00:00",
+      "last_verified_at": "2026-12-21T01:39:13.870491+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
@@ -3862,8 +3862,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311129+00:00",
       "id": "linkedin:4478737703",
-      "last_seen_at": "2026-12-19T00:38:23.734021+00:00",
-      "last_verified_at": "2026-12-19T00:37:09.621094+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.011062+00:00",
+      "last_verified_at": "2026-12-21T01:39:11.986817+00:00",
       "locations": [
         "Milpitas, CA, US"
       ],
@@ -3892,12 +3892,12 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311027+00:00",
       "id": "linkedin:4214156833",
-      "last_seen_at": "2026-12-19T00:38:23.726308+00:00",
-      "last_verified_at": "2026-12-19T00:37:07.572144+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.001119+00:00",
+      "last_verified_at": "2026-12-21T01:39:10.146803+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
-      "posted_at": "2026-11-28T14:05:30.000Z",
+      "posted_at": "2026-12-20T13:55:24.000Z",
       "reasons": [],
       "salary": null,
       "salary_match": "unverified",
@@ -3942,8 +3942,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311358+00:00",
       "id": "linkedin:4474584105",
-      "last_seen_at": "2026-12-19T00:38:23.753358+00:00",
-      "last_verified_at": "2026-12-19T00:37:15.612434+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.037807+00:00",
+      "last_verified_at": "2026-12-21T01:39:18.005584+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
@@ -3967,8 +3967,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-08T02:57:57.334080+00:00",
       "id": "linkedin:4476470963",
-      "last_seen_at": "2026-12-19T00:38:23.931689+00:00",
-      "last_verified_at": "2026-12-19T00:38:05.679935+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.253383+00:00",
+      "last_verified_at": "2026-12-21T01:39:53.939596+00:00",
       "locations": [
         "Sunnyvale, CA, US"
       ],
@@ -3992,8 +3992,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-08T02:57:57.365078+00:00",
       "id": "linkedin:4476485202",
-      "last_seen_at": "2026-12-19T00:38:23.944466+00:00",
-      "last_verified_at": "2026-12-19T00:38:11.772444+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.289159+00:00",
+      "last_verified_at": "2026-12-21T01:39:59.976707+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4042,8 +4042,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-19T00:38:23.971405+00:00",
       "id": "linkedin:4478592954",
-      "last_seen_at": "2026-12-19T00:38:23.971405+00:00",
-      "last_verified_at": "2026-12-19T00:38:19.558539+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.336505+00:00",
+      "last_verified_at": "2026-12-21T01:40:08.111615+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4117,8 +4117,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.221460+00:00",
       "id": "linkedin:4499094199",
-      "last_seen_at": "2026-12-19T00:38:23.769257+00:00",
-      "last_verified_at": "2026-12-19T00:37:19.518342+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.063143+00:00",
+      "last_verified_at": "2026-12-21T01:39:22.005787+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
@@ -4137,13 +4137,38 @@
     {
       "company": "Venmo",
       "company_priority": 1,
+      "description": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy. We operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers. We offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade. Our beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities. Job Summary: About the role: The Venmo iOS app is where most commerce starts: paying a local business, discovering merchants through friends, or approving a Pay with Venmo checkout. We're looking for a Senior iOS Engineer to build these experiences and help modernize the app as we grow commerce at Venmo. This job delivers complete solutions spanning all phases of the Software Development Lifecycle (SDLC). It involves advising management on project-level issues, guiding junior engineers, operating with little supervision, and applying knowledge of technical best practices. Job Description: Essential Responsibilities: Delivers complete solutions spanning all phases of the Software Development Lifecycle (SDLC) (design, implementation, testing, delivery and operations), based on definitions from more senior roles. Advises immediate management on project-level issues Guides junior engineers Operates with little day-to-day supervision, making technical decisions based on knowledge of internal conventions and industry best practices Applies knowledge of technical best practices in making decisions Minimum Qualifications: 3+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience. Additional Responsibilities & Preferred Qualifications: What you'll do : Design, build, test and ship iOS experiences for Pay with Venmo checkout, Venmo Business Profiles, merchant storefronts, commerce discovery and merchant payments. Own features end to end: technical design, implementation, experimentation, launch, observability and iteration. Build modern UI with SwiftUI and help migrate legacy UIKit and RxSwift code to SwiftUI, Combine and Swift Concurrency. Work with backend engineers on efficient GraphQL and REST contracts that keep the app fast. Instrument funnels and A/B tests and use data with Product and Data Science to improve outcomes. Partner with Android engineers on consistent cross-platform experiences. Improve performance, crash-free rate, accessibility and app security. Review code, mentor engineers and contribute to architecture and design reviews. Use AI tools to speed up development, testing and debugging. What we're looking for : Strong experience shipping consumer iOS apps in Swift. Deep knowledge of SwiftUI and UIKit, plus Combine and Swift Concurrency (async/await). Solid app architecture skills (MVVM, unidirectional data flow, modular design, dependency injection). Experience integrating GraphQL or REST APIs with robust networking, caching, state and error handling. Strong testing habits: unit, snapshot and UI tests (XCTest, XCUITest). Understanding of performance, memory management, concurrency and debugging with Instruments. A record of leading features end to end and mentoring others. Hands-on experience with AI coding and productivity tools. Nice to have : Payments or fintech experience: Keychain, biometrics (Face ID), secure storage, PCI awareness. Deep links, universal links, push notifications, feature flags and localization. Large-scale refactors and modularization of an established codebase. Comfort reading Objective-C. On-device ML (Core ML) or LLM-powered features. Minimum qualifications : 5+ years of relevant software engineering experience and a Bachelor's degree, or equivalent experience. Subsidiary: Venmo Travel Percent: 0 The base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is: Primary Location : Pay Range: San Jose, California: ($143,500.00 - $212,850.00 Annually) Additional Location(s) : Pay Range: No other locations are assigned to this requisition currently. Additional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable. PayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us. For the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations. Our Benefits: At PayPal, we’re committed to building an equitable and inclusive global economy. And we can’t do this without our most important asset-you. That’s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing—physical, emotional, and financial—delivering meaningful value where it matters most. We strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health. Who We Are: Click Here to learn more about our culture and community. Commitment to Diversity and Inclusion PayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacquisition@paypal.com. Belonging at PayPal: Our employees are central to advancing our mission, and we strive to create an environment where everyone can do their best work with a sense of purpose and belonging. Belonging at PayPal means creating a workplace with a sense of acceptance and security where all employees feel included and valued. We are proud to have a diverse workforce reflective of the merchants, consumers, and communities that we serve, and we continue to take tangible actions to cultivate inclusivity and belonging at PayPal. Any general requests for consideration of your skills, please Join our Talent Community. We know the confidence gap and imposter syndrome can get in the way of meeting spectacular candidates. Please don’t hesitate to apply.",
+      "eligibility": "match",
+      "employment_type": "full-time",
+      "first_seen_at": "2026-12-21T01:40:26.360110+00:00",
+      "id": "linkedin:4499278772",
+      "last_seen_at": "2026-12-21T01:40:26.360110+00:00",
+      "last_verified_at": "2026-12-21T01:40:13.815179+00:00",
+      "locations": [
+        "San Jose, CA, US"
+      ],
+      "posted_at": "2026-12-07T17:27:25.000Z",
+      "reasons": [],
+      "salary": null,
+      "salary_match": "unverified",
+      "score": 60,
+      "source": "linkedin",
+      "source_id": "4499278772",
+      "summary": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy. We operate a global, two-sided network a",
+      "title": "Senior Software Engineer, iOS",
+      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-ios-at-venmo-4499278772",
+      "verification": "open"
+    },
+    {
+      "company": "Venmo",
+      "company_priority": 1,
       "description": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy. We operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers. We offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade. Our beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities. Job Summary: At PayPal, Staff iOS Software Engineers are strategic leaders shaping the future of our mobile platform. You’ll define and execute the iOS technology roadmap, architect scalable solutions that power millions of secure transactions, and deliver world-class mobile experiences that drive business success. As a key technical leader, you’ll drive innovation and experimentation, lead and mentor high-performing teams, and collaborate with cross-functional partners to design and implement cutting-edge mobile architecture. Your strategic thinking, problem-solving, and technical excellence will ensure PayPal remains at the forefront of mobile innovation. Job Description: Essential Responsibilities: Acts as a project or system leader, coordinating the activities of other engineers on the project or within the system Determines the technical tasks that other engineers will follow Actions result in the achievement of customer, operational, program or service objectives Proactively improves existing structures & processes Exercises judgement in reconciling diverse and competing priorities (time, quality, complexity risk) to identify optimal solutions to problems Notices patterns and condenses repetition into densely meaningful generalized solutions Collaborates with management to set/improve standards for engineering rigor Trusted to represent PayPal, Inc to the outside world via interactions with partners, customers, or industry organizations Minimum Qualifications: 5+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience. Additional Responsibilities & Preferred Qualifications: Additional Qualifications: Deep expertise in iOS development, with advanced proficiency in Swift and Objective-C and a strong understanding of Cocoa frameworks and Xcode. Proven experience designing, developing, and delivering large-scale mobile applications and reusable software libraries with focus on scalability, reliability, and maintainability. Strong knowledge of mobile architecture, design patterns, and object-oriented programming principles, including best practices in coding, testing, and code review. Experience integrating and managing SQL/NoSQL databases and using ORM frameworks such as Hibernate or JPA. Demonstrated ability to architect complex systems and deliver high-quality software that meets performance, security, and scalability goals. Deep understanding of iOS platform technologies, trade-offs, and emerging design patterns. Recognized for driving technical excellence, influencing cross-functional engineering initiatives, and mentoring other engineers. Excellent collaboration and communication skills with the ability to translate technical vision into actionable outcomes across teams. Drive adoption of AI-assisted development practices across the team, including best practices for prompting, agentic workflows, and validating AI-generated code. Integrate AI tools into the software development lifecycle (design, coding, testing, code review, incident response) to improve velocity and engineering quality. Apply sound judgment on where AI tools add value versus risk, particularly for security, compliance, and data protection in a regulated payments environment. Preferred Qualifications: Experience with mobile payment technologies and integrations at scale. Familiarity with CI/CD pipelines (Jenkins), application monitoring tools (Crashlytics, Fabric), and automated testing frameworks (Appium, Cucumber). Proficiency in cross-platform frameworks such as React Native, and exposure to Android development. Expertise in mobile performance optimization, machine learning, or AI integration for mobile applications. Awareness of emerging mobile technologies including AR, VR, and wearables. Recognized for inspiring and mentoring teams, fostering innovation, and shaping mobile engineering standards across the organization. About the Team: The Consumer Engineering team powers the experiences that millions of PayPal customers use every day to send, spend, and manage their money safely and effortlessly. We design and build reliable, high-performance systems that drive trust and simplicity across PayPal’s global ecosystem. Our team partners closely with product, design, and data science to deliver innovative, customer-first solutions that advance PayPal’s mission to make financial services more accessible, inclusive, and empowering for people everywhere. Subsidiary: Venmo Travel Percent: 0 The base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is: Primary Location : Pay Range: New York City, New York: ($176,500.00 - $262,350.00 Annually) Additional Location(s) : Pay Range: San Jose, California: ($176,500.00 - $262,350.00 Annually) Additional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable. PayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us. For the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations. Our Benefits: At PayPal, we’re committed to building an equitable and inclusive global economy. And we can’t do this without our most important asset-you. That’s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing—physical, emotional, and financial—delivering meaningful value where it matters most. We strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health. Who We Are: Click Here to learn more about our culture and community. Commitment to Diversity and Inclusion PayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacquisition@paypal.com. Belonging at PayPal: Our employees are central to advancing our mission, and we strive to create an environment where everyone can do their best work with a sense of purpose and belonging. Belonging at PayPal means creating a workplace with a sense of acceptance and security where all employees feel included and valued. We are proud to have a diverse workforce reflective of the merchants, consumers, and communities that we serve, and we continue to take tangible actions to cultivate inclusivity and belonging at PayPal. Any general requests for consideration of your skills, please Join our Talent Community. We know the confidence gap and imposter syndrome can get in the way of meeting spectacular candidates. Please don’t hesitate to apply. Notice to Applicants and Employees who reside within New York City. Click here to view the notice.",
       "eligibility": "match",
       "employment_type": "full-time",
       "first_seen_at": "2026-12-08T02:57:57.341851+00:00",
       "id": "linkedin:4499454843",
-      "last_seen_at": "2026-12-19T00:38:23.892779+00:00",
-      "last_verified_at": "2026-12-19T00:37:53.499640+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.265114+00:00",
+      "last_verified_at": "2026-12-21T01:39:55.900661+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -4167,8 +4192,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-08T02:57:57.318453+00:00",
       "id": "linkedin:4499466149",
-      "last_seen_at": "2026-12-19T00:38:23.886362+00:00",
-      "last_verified_at": "2026-12-19T00:37:51.677907+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.169300+00:00",
+      "last_verified_at": "2026-12-21T01:39:39.972007+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -4192,8 +4217,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-15T04:35:37.043326+00:00",
       "id": "linkedin:4502261580",
-      "last_seen_at": "2026-12-19T00:38:23.833930+00:00",
-      "last_verified_at": "2026-12-19T00:37:39.582867+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.181203+00:00",
+      "last_verified_at": "2026-12-21T01:39:41.961612+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -4217,8 +4242,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-16T20:25:33.171163+00:00",
       "id": "linkedin:4503001695",
-      "last_seen_at": "2026-12-19T00:38:23.862108+00:00",
-      "last_verified_at": "2026-12-19T00:37:45.610097+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.216003+00:00",
+      "last_verified_at": "2026-12-21T01:39:47.973822+00:00",
       "locations": [
         "Sunnyvale, CA, US"
       ],
@@ -4242,8 +4267,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-19T00:38:23.937739+00:00",
       "id": "linkedin:4503006239",
-      "last_seen_at": "2026-12-19T00:38:23.937739+00:00",
-      "last_verified_at": "2026-12-19T00:38:07.658726+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.348150+00:00",
+      "last_verified_at": "2026-12-21T01:40:09.862367+00:00",
       "locations": [
         "Los Angeles, CA, US"
       ],
@@ -4342,8 +4367,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.360159+00:00",
       "id": "linkedin:4497423186",
-      "last_seen_at": "2026-12-19T00:38:23.781733+00:00",
-      "last_verified_at": "2026-12-19T00:37:23.548489+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.050714+00:00",
+      "last_verified_at": "2026-12-21T01:39:19.971135+00:00",
       "locations": [
         "San Mateo, CA, US"
       ],
@@ -4387,13 +4412,38 @@
     {
       "company": "Beacon AI",
       "company_priority": 1,
+      "description": "About Beacon AI We’re a fast-moving team of aviators, engineers, and operators building an AI platform to make flying safer, more efficient, and more capable. Backed by top investors, we’ve secured a dozen Department of Defense contracts and partnered with major airlines to deliver mission-critical systems. We operate without silos or heavy processes. Small, focused teams own what they build, ship quickly, and learn fast, pushing the boundaries of how humans and AI work together in aviation. Role Overview We are seeking an Senior iOS Software Engineer to join our mobile team and help build high-impact iOS applications that support our flight safety platform. In this role, you will work closely with senior engineers, designers, and product managers to develop user-facing features and contribute to production systems. You’ll grow your iOS expertise while working on real-time, safety-critical applications that advance flight safety and operational efficiency. What You’ll Do Design and implement iOS features using Swift, SwiftUI, UIKit, and modern iOS frameworks. Work with senior engineers to build and maintain reliable, high-performance mobile applications. Integrate with internal and external APIs to support real-time data and application functionality. Collaborate with designers and product managers to deliver intuitive, user-friendly mobile experiences. Participate in code reviews and follow established iOS best practices and architectural patterns. Help ensure code quality, performance, and maintainability through testing and documentation. What Will Make You Successful 5+ years of experience developing iOS applications, or equivalent experience through internships, projects, or coursework. Experience with Swift and SwiftUI, with some exposure to UIKit and common iOS frameworks. Familiarity with asynchronous programming concepts such as async/await, multithreading, or GCD. Basic experience working with networking, APIs, or real-world data sources. Strong problem-solving skills and eagerness to learn from feedback and mentorship. Ability to work effectively in a collaborative, fast-moving environment. Bonus Points Passion for aviation and a desire to improve air travel efficiency and safety. Exposure to mapping or spatial frameworks such as Mapbox or MapKit. Interest in real-time data, sensors, or hardware-adjacent systems. Familiarity with CI/CD workflows or cloud-backed mobile systems. Work Location This is a hybrid role based in San Carlos, CA, with 3+ days per week onsite and the option to work remotely on remaining days. Perks & Benefits (Full-Time Employees) Healthcare: 100%* of employee medical premiums covered; 25% for dependents Time Off: 3 weeks PTO plus 13+ paid company holidays 401(k): Offered (no current employer match, but we are committed to enhancing this benefit in the future) Due to U.S. export control regulations, we can only hire U.S. Persons (U.S. citizens, Green Card holders, lawful permanent residents, or individuals granted asylum or refugee status). We are unable to provide visa sponsorship or support visa transfers. All work must be performed in the United States. Beacon AI is an equal opportunity employer and does not discriminate based on race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, genetic information, disability, veteran status, or any other protected characteristic. We prohibit harassment or discrimination of any kind in the workplace and comply with all applicable federal, state, and local employment laws.",
+      "eligibility": "match",
+      "employment_type": "full-time",
+      "first_seen_at": "2026-12-21T01:40:26.403192+00:00",
+      "id": "linkedin:4501595348",
+      "last_seen_at": "2026-12-21T01:40:26.403192+00:00",
+      "last_verified_at": "2026-12-21T01:40:21.870569+00:00",
+      "locations": [
+        "San Carlos, CA, US"
+      ],
+      "posted_at": "2026-12-12T05:48:26.000Z",
+      "reasons": [],
+      "salary": null,
+      "salary_match": "unverified",
+      "score": 50,
+      "source": "linkedin",
+      "source_id": "4501595348",
+      "summary": "About Beacon AI We’re a fast-moving team of aviators, engineers, and operators building an AI platform to make flying safer, more efficient, and more capable. Backed by top investors, we’ve secured a dozen Department of Defense contracts and partnered with major airlines to deliver mission-critical systems. We operate without silos or heavy process",
+      "title": "Senior Software Engineer, iOS/Mobile",
+      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-ios-mobile-at-beacon-ai-4501595348",
+      "verification": "open"
+    },
+    {
+      "company": "Beacon AI",
+      "company_priority": 1,
       "description": "About Beacon AI We’re a fast-moving team of aviators, engineers, and operators building an AI platform to make flying safer, more efficient, and more capable. Backed by top investors, we’ve secured a dozen Department of Defense contracts and partnered with major airlines to deliver mission-critical systems. We operate without silos or heavy processes. Small, focused teams own what they build, ship quickly, and learn fast, pushing the boundaries of how humans and AI work together in aviation. Role Overview We are seeking an Staff iOS Software Engineer to join our mobile team and help build high-impact iOS applications that support our flight safety platform. In this role, you will work closely with senior engineers, designers, and product managers to develop user-facing features and contribute to production systems. You’ll grow your iOS expertise while working on real-time, safety-critical applications that advance flight safety and operational efficiency. What You’ll Do Design and implement iOS features using Swift, SwiftUI, UIKit, and modern iOS frameworks. Work with senior engineers to build and maintain reliable, high-performance mobile applications. Integrate with internal and external APIs to support real-time data and application functionality. Collaborate with designers and product managers to deliver intuitive, user-friendly mobile experiences. Participate in code reviews and follow established iOS best practices and architectural patterns. Help ensure code quality, performance, and maintainability through testing and documentation. What Will Make You Successful 9+ years of experience developing iOS applications, or equivalent experience through internships, projects, or coursework. Experience with Swift and SwiftUI, with some exposure to UIKit and common iOS frameworks. Familiarity with asynchronous programming concepts such as async/await, multithreading, or GCD. Basic experience working with networking, APIs, or real-world data sources. Strong problem-solving skills and eagerness to learn from feedback and mentorship. Ability to work effectively in a collaborative, fast-moving environment. Bonus Points Passion for aviation and a desire to improve air travel efficiency and safety. Exposure to mapping or spatial frameworks such as Mapbox or MapKit. Interest in real-time data, sensors, or hardware-adjacent systems. Familiarity with CI/CD workflows or cloud-backed mobile systems. Work Location This is a hybrid role based in San Carlos, CA, with 3+ days per week onsite and the option to work remotely on remaining days. Perks & Benefits (Full-Time Employees) Healthcare: 100%* of employee medical premiums covered; 25% for dependents Time Off: 3 weeks PTO plus 13+ paid company holidays 401(k): Offered (no current employer match, but we are committed to enhancing this benefit in the future) Due to U.S. export control regulations, we can only hire U.S. Persons (U.S. citizens, Green Card holders, lawful permanent residents, or individuals granted asylum or refugee status). We are unable to provide visa sponsorship or support visa transfers. All work must be performed in the United States. Beacon AI is an equal opportunity employer and does not discriminate based on race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, genetic information, disability, veteran status, or any other protected characteristic. We prohibit harassment or discrimination of any kind in the workplace and comply with all applicable federal, state, and local employment laws.",
       "eligibility": "match",
       "employment_type": "full-time",
       "first_seen_at": "2026-12-15T04:35:37.211005+00:00",
       "id": "linkedin:4501598301",
-      "last_seen_at": "2026-12-19T00:38:23.978247+00:00",
-      "last_verified_at": "2026-12-19T00:38:21.643741+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.415633+00:00",
+      "last_verified_at": "2026-12-21T01:40:23.872451+00:00",
       "locations": [
         "San Carlos, CA, US"
       ],
@@ -4417,8 +4467,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.714622+00:00",
       "id": "linkedin:4440624056",
-      "last_seen_at": "2026-12-19T00:38:23.950601+00:00",
-      "last_verified_at": "2026-12-19T00:38:13.593213+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.368371+00:00",
+      "last_verified_at": "2026-12-21T01:40:15.920401+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
@@ -4513,12 +4563,12 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.710365+00:00",
       "id": "linkedin:4435897172",
-      "last_seen_at": "2026-12-19T00:38:23.759697+00:00",
-      "last_verified_at": "2026-12-19T00:37:17.532236+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.028673+00:00",
+      "last_verified_at": "2026-12-21T01:39:15.858265+00:00",
       "locations": [
         "Remote — Los Angeles, CA, US"
       ],
-      "posted_at": "2026-11-28T11:03:53.000Z",
+      "posted_at": "2026-12-20T10:24:51.000Z",
       "reasons": [
         "California remote eligibility not verified"
       ],
@@ -4540,8 +4590,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.310192+00:00",
       "id": "linkedin:4476984558",
-      "last_seen_at": "2026-12-19T00:38:23.716205+00:00",
-      "last_verified_at": "2026-12-19T00:37:05.614960+00:00",
+      "last_seen_at": "2026-12-21T01:40:25.990506+00:00",
+      "last_verified_at": "2026-12-21T01:39:08.134425+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
@@ -4567,8 +4617,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.710025+00:00",
       "id": "linkedin:4482416520",
-      "last_seen_at": "2026-12-19T00:38:23.787865+00:00",
-      "last_verified_at": "2026-12-19T00:37:25.589584+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.098363+00:00",
+      "last_verified_at": "2026-12-21T01:39:28.091138+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
@@ -4594,8 +4644,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311678+00:00",
       "id": "linkedin:4424263660",
-      "last_seen_at": "2026-12-19T00:38:23.794151+00:00",
-      "last_verified_at": "2026-12-19T00:37:27.596551+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.110463+00:00",
+      "last_verified_at": "2026-12-21T01:39:30.094172+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4621,8 +4671,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.711026+00:00",
       "id": "linkedin:4448559334",
-      "last_seen_at": "2026-12-19T00:38:23.872579+00:00",
-      "last_verified_at": "2026-12-19T00:37:47.559150+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.227860+00:00",
+      "last_verified_at": "2026-12-21T01:39:50.059285+00:00",
       "locations": [
         "Mountain View, CA, US"
       ],
@@ -4648,8 +4698,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-14T18:20:45.607394+00:00",
       "id": "linkedin:4464935010",
-      "last_seen_at": "2026-12-19T00:38:23.806479+00:00",
-      "last_verified_at": "2026-12-19T00:37:31.550197+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.086522+00:00",
+      "last_verified_at": "2026-12-21T01:39:26.144826+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4702,8 +4752,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.712882+00:00",
       "id": "linkedin:4480515438",
-      "last_seen_at": "2026-12-19T00:38:23.957646+00:00",
-      "last_verified_at": "2026-12-19T00:38:15.571038+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.377553+00:00",
+      "last_verified_at": "2026-12-21T01:40:17.810652+00:00",
       "locations": [
         "Los Angeles, CA, US"
       ],
@@ -4837,8 +4887,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-01T20:15:35.628670+00:00",
       "id": "linkedin:4495101195",
-      "last_seen_at": "2026-12-19T00:38:23.919102+00:00",
-      "last_verified_at": "2026-12-19T00:38:01.567952+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.313149+00:00",
+      "last_verified_at": "2026-12-21T01:40:03.810545+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4891,8 +4941,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.230626+00:00",
       "id": "linkedin:4496847388",
-      "last_seen_at": "2026-12-19T00:38:23.775474+00:00",
-      "last_verified_at": "2026-12-19T00:37:21.559219+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.075074+00:00",
+      "last_verified_at": "2026-12-21T01:39:23.936921+00:00",
       "locations": [
         "Los Angeles, CA, US"
       ],
@@ -4918,8 +4968,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.267601+00:00",
       "id": "linkedin:4496848267",
-      "last_seen_at": "2026-12-19T00:38:23.800387+00:00",
-      "last_verified_at": "2026-12-19T00:37:29.540624+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.122108+00:00",
+      "last_verified_at": "2026-12-21T01:39:32.127624+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4972,8 +5022,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.286270+00:00",
       "id": "linkedin:4500049075",
-      "last_seen_at": "2026-12-19T00:38:23.820516+00:00",
-      "last_verified_at": "2026-12-19T00:37:35.563455+00:00",
+      "last_seen_at": "2026-12-21T01:40:26.157290+00:00",
+      "last_verified_at": "2026-12-21T01:39:37.906994+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -5047,5 +5097,5 @@
       "verification": "open"
     }
   ],
-  "update_sequence": 36
+  "update_sequence": 37
 }
