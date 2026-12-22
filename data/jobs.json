@@ -1,26 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T17:52:18.822082+00:00",
-  "run_id": "c7bbd557997d41f9b52e473bff99f153",
+  "generated_at": "2026-12-22T18:08:40.833473+00:00",
+  "run_id": "fecca5b7aefa4768aaea4f6f770d189b",
   "coverage": "partial",
   "sources": {
     "apple": {
       "status": "success",
-      "last_attempt_at": "2026-12-21T17:48:37.316479+00:00",
-      "last_success_at": "2026-12-21T17:50:32.278586+00:00",
+      "last_attempt_at": "2026-12-22T18:03:40.449403+00:00",
+      "last_success_at": "2026-12-22T18:05:38.500145+00:00",
       "found": 40
     },
     "google": {
       "status": "success",
-      "last_attempt_at": "2026-12-21T17:50:32.296600+00:00",
-      "last_success_at": "2026-12-21T17:52:06.828421+00:00",
+      "last_attempt_at": "2026-12-22T18:05:38.518226+00:00",
+      "last_success_at": "2026-12-22T18:07:08.410046+00:00",
       "found": 40
     },
     "linkedin": {
-      "status": "blocked",
-      "last_attempt_at": "2026-12-21T17:52:08.096636+00:00",
+      "status": "partial",
+      "last_attempt_at": "2026-12-22T18:07:09.076795+00:00",
       "last_success_at": "2026-12-01T20:15:35.817726+00:00",
-      "found": 0
+      "found": 39
     }
   },
   "jobs": [
@@ -157,8 +157,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466922+00:00",
       "id": "apple:200662668-3956",
-      "last_seen_at": "2026-12-21T17:50:32.117513+00:00",
-      "last_verified_at": "2026-12-21T17:50:23.859806+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.325407+00:00",
+      "last_verified_at": "2026-12-22T18:05:27.723966+00:00",
       "locations": [
         "New York City, New York, United States",
         "San Diego, California, United States",
@@ -255,8 +255,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464165+00:00",
       "id": "apple:200685733-0836",
-      "last_seen_at": "2026-12-15T04:32:37.313237+00:00",
-      "last_verified_at": "2026-12-15T04:31:22.817480+00:00",
+      "last_seen_at": "2026-12-22T18:05:37.962116+00:00",
+      "last_verified_at": "2026-12-22T18:04:08.745385+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -483,8 +483,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464932+00:00",
       "id": "apple:200662757-3543",
-      "last_seen_at": "2026-12-21T17:50:31.731527+00:00",
-      "last_verified_at": "2026-12-21T17:49:03.714180+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.030557+00:00",
+      "last_verified_at": "2026-12-22T18:04:22.615009+00:00",
       "locations": [
         "New York, United States",
         "Cupertino, California, United States",
@@ -518,8 +518,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466590+00:00",
       "id": "apple:200682986-3543",
-      "last_seen_at": "2026-12-21T17:50:31.902691+00:00",
-      "last_verified_at": "2026-12-21T17:49:38.929646+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.053470+00:00",
+      "last_verified_at": "2026-12-22T18:04:28.101919+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -550,8 +550,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-19T00:35:23.733941+00:00",
       "id": "apple:200701812-3543",
-      "last_seen_at": "2026-12-21T17:50:31.868784+00:00",
-      "last_verified_at": "2026-12-21T17:49:30.954272+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.086555+00:00",
+      "last_verified_at": "2026-12-22T18:04:34.731916+00:00",
       "locations": [
         "Austin, Texas, United States",
         "Pittsburgh, Pennsylvania, United States",
@@ -650,8 +650,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.465562+00:00",
       "id": "apple:200631336-3956",
-      "last_seen_at": "2026-12-21T17:50:31.401634+00:00",
-      "last_verified_at": "2026-12-21T17:48:57.337681+00:00",
+      "last_seen_at": "2026-12-22T18:05:37.632396+00:00",
+      "last_verified_at": "2026-12-22T18:04:01.108837+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -854,8 +854,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T20:20:52.036534+00:00",
       "id": "apple:200662789-0836",
-      "last_seen_at": "2026-12-19T00:35:24.059583+00:00",
-      "last_verified_at": "2026-12-19T00:35:21.114691+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.357636+00:00",
+      "last_verified_at": "2026-12-22T18:05:35.155667+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1204,8 +1204,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.447273+00:00",
       "id": "apple:200691192-3956",
-      "last_seen_at": "2026-12-21T17:50:32.095405+00:00",
-      "last_verified_at": "2026-12-21T17:50:19.583351+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.304221+00:00",
+      "last_verified_at": "2026-12-22T18:05:22.419614+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -1270,8 +1270,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T20:48:30.099839+00:00",
       "id": "apple:200692906-0836",
-      "last_seen_at": "2026-12-21T17:50:32.004489+00:00",
-      "last_verified_at": "2026-12-21T17:49:59.334489+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.272487+00:00",
+      "last_verified_at": "2026-12-22T18:05:14.968723+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1410,8 +1410,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.489254+00:00",
       "id": "apple:200695213-0836",
-      "last_seen_at": "2026-12-21T17:50:31.833841+00:00",
-      "last_verified_at": "2026-12-21T17:49:23.496460+00:00",
+      "last_seen_at": "2026-12-22T18:05:37.996325+00:00",
+      "last_verified_at": "2026-12-22T18:04:15.727446+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Vancouver, Washington, United States"
@@ -1477,8 +1477,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.238208+00:00",
       "id": "apple:200697404-0670",
-      "last_seen_at": "2026-12-21T17:50:31.970477+00:00",
-      "last_verified_at": "2026-12-21T17:49:52.976895+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.119106+00:00",
+      "last_verified_at": "2026-12-22T18:04:42.914298+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1514,8 +1514,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.127020+00:00",
       "id": "apple:200697404-0836",
-      "last_seen_at": "2026-12-21T17:50:31.766177+00:00",
-      "last_verified_at": "2026-12-21T17:49:10.879411+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.239369+00:00",
+      "last_verified_at": "2026-12-22T18:05:08.477725+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1551,8 +1551,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.270417+00:00",
       "id": "apple:200697404-3543",
-      "last_seen_at": "2026-12-21T17:50:32.039055+00:00",
-      "last_verified_at": "2026-12-21T17:50:08.391284+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.185154+00:00",
+      "last_verified_at": "2026-12-22T18:04:56.508583+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1697,8 +1697,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-21T17:09:35.049401+00:00",
       "id": "apple:200692539-3956",
-      "last_seen_at": "2026-12-21T17:50:31.811049+00:00",
-      "last_verified_at": "2026-12-21T17:49:18.974724+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.163298+00:00",
+      "last_verified_at": "2026-12-22T18:04:51.536512+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -1764,8 +1764,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.441188+00:00",
       "id": "apple:200695246-0836",
-      "last_seen_at": "2026-12-21T17:50:31.913525+00:00",
-      "last_verified_at": "2026-12-21T17:49:41.587334+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.130086+00:00",
+      "last_verified_at": "2026-12-22T18:04:45.255016+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1798,8 +1798,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-21T17:09:35.044310+00:00",
       "id": "apple:200696355-3543",
-      "last_seen_at": "2026-12-21T17:50:32.072916+00:00",
-      "last_verified_at": "2026-12-21T17:50:14.692341+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.152194+00:00",
+      "last_verified_at": "2026-12-22T18:04:49.240409+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -1865,8 +1865,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464055+00:00",
       "id": "apple:200660035-0836",
-      "last_seen_at": "2026-12-21T17:50:31.719318+00:00",
-      "last_verified_at": "2026-12-21T17:49:01.944473+00:00",
+      "last_seen_at": "2026-12-22T18:05:37.950795+00:00",
+      "last_verified_at": "2026-12-22T18:04:06.245154+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2070,8 +2070,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464774+00:00",
       "id": "apple:200676478-3577",
-      "last_seen_at": "2026-12-21T17:50:31.857470+00:00",
-      "last_verified_at": "2026-12-21T17:49:27.913631+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.075351+00:00",
+      "last_verified_at": "2026-12-22T18:04:31.926273+00:00",
       "locations": [
         "San Francisco, California, United States"
       ],
@@ -2242,8 +2242,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-19T00:35:23.998046+00:00",
       "id": "apple:200682474-0836",
-      "last_seen_at": "2026-12-21T17:50:32.050561+00:00",
-      "last_verified_at": "2026-12-21T17:50:11.229452+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.250184+00:00",
+      "last_verified_at": "2026-12-22T18:05:10.432176+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2380,8 +2380,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464682+00:00",
       "id": "apple:200685106-0836",
-      "last_seen_at": "2026-12-21T17:50:31.981338+00:00",
-      "last_verified_at": "2026-12-21T17:49:55.029412+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.196381+00:00",
+      "last_verified_at": "2026-12-22T18:04:58.172494+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2792,8 +2792,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-09T04:40:00.508228+00:00",
       "id": "apple:200696036-3956",
-      "last_seen_at": "2026-12-21T17:50:31.891277+00:00",
-      "last_verified_at": "2026-12-21T17:49:36.737908+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.228345+00:00",
+      "last_verified_at": "2026-12-22T18:05:06.122131+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Sunnyvale, California, United States"
@@ -2862,8 +2862,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-11T03:56:02.591941+00:00",
       "id": "apple:200697285-3956",
-      "last_seen_at": "2026-12-18T03:55:04.424857+00:00",
-      "last_verified_at": "2026-12-18T03:54:34.084257+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.346762+00:00",
+      "last_verified_at": "2026-12-22T18:05:32.030088+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -2930,8 +2930,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-08T17:57:27.329770+00:00",
       "id": "apple:200643254-3543",
-      "last_seen_at": "2026-12-21T17:50:32.083625+00:00",
-      "last_verified_at": "2026-12-21T17:50:16.837152+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.108163+00:00",
+      "last_verified_at": "2026-12-22T18:04:40.083212+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2964,8 +2964,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T20:20:52.011032+00:00",
       "id": "apple:200653988-3543",
-      "last_seen_at": "2026-12-21T17:50:32.027748+00:00",
-      "last_verified_at": "2026-12-21T17:50:05.112969+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.293538+00:00",
+      "last_verified_at": "2026-12-22T18:05:19.634623+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -3066,8 +3066,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.467320+00:00",
       "id": "apple:200676717-3543",
-      "last_seen_at": "2026-12-21T17:50:31.992906+00:00",
-      "last_verified_at": "2026-12-21T17:49:56.751252+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.206926+00:00",
+      "last_verified_at": "2026-12-22T18:05:01.786869+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -3202,8 +3202,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.675843+00:00",
       "id": "apple:200692542",
-      "last_seen_at": "2026-12-21T17:50:32.061528+00:00",
-      "last_verified_at": "2026-12-21T17:50:12.943840+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.261507+00:00",
+      "last_verified_at": "2026-12-22T18:05:12.353654+00:00",
       "locations": [
         "California, United States"
       ],
@@ -3304,8 +3304,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-16T20:22:33.389396+00:00",
       "id": "apple:200699875-3543",
-      "last_seen_at": "2026-12-21T01:37:25.451158+00:00",
-      "last_verified_at": "2026-12-21T01:36:29.163137+00:00",
+      "last_seen_at": "2026-12-22T18:05:38.335912+00:00",
+      "last_verified_at": "2026-12-22T18:05:29.874386+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -3535,8 +3535,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-10T20:22:42.015741+00:00",
       "id": "google:79215657723273926",
-      "last_seen_at": "2026-12-21T17:52:02.926499+00:00",
-      "last_verified_at": "2026-12-21T17:50:42.713975+00:00",
+      "last_seen_at": "2026-12-22T18:07:06.992216+00:00",
+      "last_verified_at": "2026-12-22T18:05:48.930275+00:00",
       "locations": [
         "San Jose, CA, USA",
         "San Francisco, CA, USA"
@@ -3592,8 +3592,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311288+00:00",
       "id": "linkedin:4454451077",
-      "last_seen_at": "2026-12-19T00:38:23.746669+00:00",
-      "last_verified_at": "2026-12-19T00:37:13.536903+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.060963+00:00",
+      "last_verified_at": "2026-12-22T18:07:27.849732+00:00",
       "locations": [
         "San Bruno, CA, US"
       ],
@@ -3705,66 +3705,6 @@
       "verification": "open"
     },
     {
-      "company": "Athelas",
-      "company_priority": 1,
-      "description": "At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and autonomous RCM processing billions in claims, all on a single AI-native platform integrated with 60+ EHRs. Healthcare carries a $1 trillion administrative burden and we're at the center of transforming it. Today, 500,000+ clinicians across 500+ healthcare organizations nationwide trust Commure to handle $25B+ in annual claims and support over 200 million patient interactions. Our latest $70M raise at a $7B valuation reflects the confidence the market has placed in this mission. We've also been named to the Fortune Future 50 list and the 2026 AI Breakthrough Awards for “Overall NLP Company of the Year.” Our team works directly alongside clinicians, not through layers of process, which means the gap between what you build and its impact on patient care is immediate. We move fast, deploy daily, and take full ownership from early thinking to production. If you're energized by hard problems, high stakes, and a team that holds itself to a high bar, you'll find your people here. The future of healthcare is being built right now. Come deliver this transformation. About The Role We’re building a next-generation ambient AI platform for healthcare, helping clinicians focus on patient care by automatically capturing, understanding, and structuring clinical conversations in real time. Mobile is at the center of this experience. Our apps support clinicians throughout their workflows, from capturing long-form conversations and reviewing AI-generated documentation to completing follow-up actions and coordinating care. We’re hiring an iOS Engineer to help shape and build these experiences. You’ll own meaningful product areas from idea to launch, working closely with product, design, AI, and backend teams to turn emerging technology into intuitive, dependable mobile workflows. This role is for an engineer who thinks deeply about the people using the product, not only whether a feature works, but whether it feels fast, clear, trustworthy, and natural in a clinical environment. You’ll spend most of your time building product experiences and owning the end to end delivery of these novel AI first workflows. Your work may also involve native mobile infrastructure challenges, and solving them to allow the product to scale. Our mobile application is primarily built in Flutter, with native Swift/iOS integrations where platform-specific capabilities are required. Flutter experience is helpful but not required. We value strong mobile product judgment, native platform depth, and the ability to learn across the stack. What You’ll Do Build and own high-impact mobile experiences for clinicians, from early product exploration through launch, measurement, and iteration. Develop new interaction patterns for AI-native healthcare software, including: Real-time transcription and ambient documentation AI-assisted review, editing, and clinical workflows Multimodal inputs and intelligent recommendations Agentic actions that help clinicians complete work Offline and low-connectivity care experiences Work closely with clinicians, product managers, and designers to understand real-world workflows and translate them into simple, thoughtful mobile experiences. Partner with AI and backend engineers to bring model capabilities into production in ways that are responsive, understandable, and trustworthy. Contribute across our Flutter application and its native Swift/iOS integrations. Own the quality of what you ship, including performance, accessibility, reliability, analytics, testing, observability, and release readiness. Prototype quickly, learn from real usage, and refine experiences based on qualitative and quantitative feedback. Help shape mobile product and technical strategy as the Ambient AI product line grows. Mentor other engineers and raise the bar for mobile engineering, product thinking, and craft across the team. Occasionally contribute to adjacent surfaces such as our web application or Chrome extension when a workflow spans platforms. What You Have 4+ years of professional mobile development experience, with meaningful ownership of user-facing products or features. Deep experience in iOS or cross-platform mobile development. Strong native expertise in Swift/iOS, including platform conventions, app lifecycle, permissions, background execution, and performance. Experience working in or a willingness to ramp onto a Flutter-based codebase. A track record of taking mobile experiences from ambiguous ideas to polished, production-ready products. Strong product judgment and attention to interaction details, usability, performance, and overall craft. An understanding that reliability is part of the user experience, particularly for workflows involving recording, connectivity, background execution, or sensitive data. Experience collaborating closely with product, design, backend, data, or AI teams. Comfort moving between product features and the underlying mobile systems required to support them. An ownership mindset and bias for action. You identify important problems, create clarity, and drive work through completion. Nice to Haves Experience building AI-native, conversational, or real-time product experiences. Experience with audio or video capture, streaming, transcription, or background recording. Experience with offline-first applications, sync engines, resilient local persistence, or conflict handling. Flutter and Dart experience, including Riverpod or similar state-management patterns. Experience designing or contributing to mobile design systems and reusable component libraries. Familiarity with mobile experimentation, product analytics, and measuring feature adoption or usability. Experience improving startup time, responsiveness, memory usage, battery consumption, or crash rates. Experience with mobile observability, CI/CD, testing, release automation, or App Store and Play Store workflows. Exposure to healthcare, HIPAA, SOC 2, privacy, security, or other regulated environments. Light JavaScript, TypeScript, Chrome extension, or web application experience. Why Join Build a product that directly gives clinicians more time to focus on their patients. Create new mobile interaction patterns at the intersection of AI, healthcare, and real-world clinical workflows. Work across the full product lifecycle, from understanding user problems to shipping and improving the experience. Solve distinctive mobile challenges involving real-time audio, offline behavior, multimodal AI, and agentic workflows. Have meaningful influence over mobile product direction, technical architecture, and engineering culture. Join at a stage where individual engineers can shape both what we build and how we build it. Grow into broader mobile product or technical leadership as the team and product expand. Please be aware that all official communication from us will come exclusively from email addresses ending in @ commure.com . Any emails from other domains are not affiliated with our organization. Employees will act in accordance with the organization’s information security policies, to include but not limited to protecting assets from unauthorized access, disclosure, modification, destruction or interference nor execute particular security processes or activities. Employees will report to the information security office any confirmed or potential events or other risks to the organization. Employees will be required to attest to these requirements upon hire and on an annual basis. Compensation Range: $170K - $230K",
-      "eligibility": "match",
-      "employment_type": "full-time",
-      "first_seen_at": "2026-11-02T01:34:18.311755+00:00",
-      "id": "linkedin:4461537491",
-      "last_seen_at": "2026-12-02T18:14:40.871446+00:00",
-      "last_verified_at": "2026-12-02T18:13:25.664183+00:00",
-      "locations": [
-        "Mountain View, CA, US"
-      ],
-      "posted_at": "2026-09-01T01:56:47.000Z",
-      "reasons": [],
-      "salary": {
-        "basis": "annual_base",
-        "currency": "USD",
-        "max": 230000,
-        "min": 170000
-      },
-      "salary_match": "partial",
-      "score": 70,
-      "source": "linkedin",
-      "source_id": "4461537491",
-      "summary": "At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and autonomous RCM proc",
-      "title": "Senior iOS Engineer, Ambient AI",
-      "url": "https://www.linkedin.com/jobs/view/senior-ios-engineer-ambient-ai-at-athelas-4461537491",
-      "verification": "open"
-    },
-    {
-      "company": "Athelas",
-      "company_priority": 1,
-      "description": "At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and autonomous RCM processing billions in claims, all on a single AI-native platform integrated with 60+ EHRs. Healthcare carries a $1 trillion administrative burden and we're at the center of transforming it. Today, 500,000+ clinicians across 500+ healthcare organizations nationwide trust Commure to handle $25B+ in annual claims and support over 200 million patient interactions. Our latest $70M raise at a $7B valuation reflects the confidence the market has placed in this mission. We've also been named to the Fortune Future 50 list and the 2026 AI Breakthrough Awards for “Overall NLP Company of the Year.” Our team works directly alongside clinicians, not through layers of process, which means the gap between what you build and its impact on patient care is immediate. We move fast, deploy daily, and take full ownership from early thinking to production. If you're energized by hard problems, high stakes, and a team that holds itself to a high bar, you'll find your people here. The future of healthcare is being built right now. Come deliver this transformation. About The Role We’re building a next-generation ambient AI platform for healthcare, helping clinicians focus on patient care by automatically capturing, understanding, and structuring clinical conversations in real time. Mobile is at the center of this experience. Our apps support clinicians throughout their workflows, from capturing long-form conversations and reviewing AI-generated documentation to completing follow-up actions and coordinating care. We’re hiring an iOS Engineer to help shape and build these experiences. You’ll own meaningful product areas from idea to launch, working closely with product, design, AI, and backend teams to turn emerging technology into intuitive, dependable mobile workflows. This role is for an engineer who thinks deeply about the people using the product, not only whether a feature works, but whether it feels fast, clear, trustworthy, and natural in a clinical environment. You’ll spend most of your time building product experiences and owning the end to end delivery of these novel AI first workflows. Your work may also involve native mobile infrastructure challenges, and solving them to allow the product to scale. Our mobile application is primarily built in Flutter, with native Swift/iOS integrations where platform-specific capabilities are required. Flutter experience is helpful but not required. We value strong mobile product judgment, native platform depth, and the ability to learn across the stack. What You’ll Do Build and own high-impact mobile experiences for clinicians, from early product exploration through launch, measurement, and iteration. Develop new interaction patterns for AI-native healthcare software, including: Real-time transcription and ambient documentation AI-assisted review, editing, and clinical workflows Multimodal inputs and intelligent recommendations Agentic actions that help clinicians complete work Offline and low-connectivity care experiences Work closely with clinicians, product managers, and designers to understand real-world workflows and translate them into simple, thoughtful mobile experiences. Partner with AI and backend engineers to bring model capabilities into production in ways that are responsive, understandable, and trustworthy. Contribute across our Flutter application and its native Swift/iOS integrations. Own the quality of what you ship, including performance, accessibility, reliability, analytics, testing, observability, and release readiness. Prototype quickly, learn from real usage, and refine experiences based on qualitative and quantitative feedback. Help shape mobile product and technical strategy as the Ambient AI product line grows. Mentor other engineers and raise the bar for mobile engineering, product thinking, and craft across the team. Occasionally contribute to adjacent surfaces such as our web application or Chrome extension when a workflow spans platforms. What You Have 4+ years of professional mobile development experience, with meaningful ownership of user-facing products or features. Deep experience in iOS or cross-platform mobile development. Strong native expertise in Swift/iOS, including platform conventions, app lifecycle, permissions, background execution, and performance. Experience working in or a willingness to ramp onto a Flutter-based codebase. A track record of taking mobile experiences from ambiguous ideas to polished, production-ready products. Strong product judgment and attention to interaction details, usability, performance, and overall craft. An understanding that reliability is part of the user experience, particularly for workflows involving recording, connectivity, background execution, or sensitive data. Experience collaborating closely with product, design, backend, data, or AI teams. Comfort moving between product features and the underlying mobile systems required to support them. An ownership mindset and bias for action. You identify important problems, create clarity, and drive work through completion. Nice to Haves Experience building AI-native, conversational, or real-time product experiences. Experience with audio or video capture, streaming, transcription, or background recording. Experience with offline-first applications, sync engines, resilient local persistence, or conflict handling. Flutter and Dart experience, including Riverpod or similar state-management patterns. Experience designing or contributing to mobile design systems and reusable component libraries. Familiarity with mobile experimentation, product analytics, and measuring feature adoption or usability. Experience improving startup time, responsiveness, memory usage, battery consumption, or crash rates. Experience with mobile observability, CI/CD, testing, release automation, or App Store and Play Store workflows. Exposure to healthcare, HIPAA, SOC 2, privacy, security, or other regulated environments. Light JavaScript, TypeScript, Chrome extension, or web application experience. Why Join Build a product that directly gives clinicians more time to focus on their patients. Create new mobile interaction patterns at the intersection of AI, healthcare, and real-world clinical workflows. Work across the full product lifecycle, from understanding user problems to shipping and improving the experience. Solve distinctive mobile challenges involving real-time audio, offline behavior, multimodal AI, and agentic workflows. Have meaningful influence over mobile product direction, technical architecture, and engineering culture. Join at a stage where individual engineers can shape both what we build and how we build it. Grow into broader mobile product or technical leadership as the team and product expand. Please be aware that all official communication from us will come exclusively from email addresses ending in @ commure.com . Any emails from other domains are not affiliated with our organization. Employees will act in accordance with the organization’s information security policies, to include but not limited to protecting assets from unauthorized access, disclosure, modification, destruction or interference nor execute particular security processes or activities. Employees will report to the information security office any confirmed or potential events or other risks to the organization. Employees will be required to attest to these requirements upon hire and on an annual basis. Compensation Range: $170K - $230K",
-      "eligibility": "match",
-      "employment_type": "full-time",
-      "first_seen_at": "2026-11-02T01:34:18.312396+00:00",
-      "id": "linkedin:4461538504",
-      "last_seen_at": "2026-12-02T18:14:40.905259+00:00",
-      "last_verified_at": "2026-12-02T18:13:33.596865+00:00",
-      "locations": [
-        "San Francisco, CA, US"
-      ],
-      "posted_at": "2026-09-01T01:56:46.000Z",
-      "reasons": [],
-      "salary": {
-        "basis": "annual_base",
-        "currency": "USD",
-        "max": 230000,
-        "min": 170000
-      },
-      "salary_match": "partial",
-      "score": 70,
-      "source": "linkedin",
-      "source_id": "4461538504",
-      "summary": "At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and autonomous RCM proc",
-      "title": "Senior iOS Engineer, Ambient AI",
-      "url": "https://www.linkedin.com/jobs/view/senior-ios-engineer-ambient-ai-at-athelas-4461538504",
-      "verification": "open"
-    },
-    {
       "company": "Commure",
       "company_priority": 1,
       "description": "At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and autonomous RCM processing billions in claims, all on a single AI-native platform integrated with 60+ EHRs. Healthcare carries a $1 trillion administrative burden and we're at the center of transforming it. Today, 500,000+ clinicians across 500+ healthcare organizations nationwide trust Commure to handle $25B+ in annual claims and support over 200 million patient interactions. Our latest $70M raise at a $7B valuation reflects the confidence the market has placed in this mission. We've also been named to the Fortune Future 50 list and the 2026 AI Breakthrough Awards for “Overall NLP Company of the Year.” Our team works directly alongside clinicians, not through layers of process, which means the gap between what you build and its impact on patient care is immediate. We move fast, deploy daily, and take full ownership from early thinking to production. If you're energized by hard problems, high stakes, and a team that holds itself to a high bar, you'll find your people here. The future of healthcare is being built right now. Come deliver this transformation. About The Role We’re building a next-generation ambient AI platform for healthcare, helping clinicians focus on patient care by automatically capturing, understanding, and structuring clinical conversations in real time. Mobile is at the center of this experience. Our apps support clinicians throughout their workflows, from capturing long-form conversations and reviewing AI-generated documentation to completing follow-up actions and coordinating care. We’re hiring an iOS Engineer to help shape and build these experiences. You’ll own meaningful product areas from idea to launch, working closely with product, design, AI, and backend teams to turn emerging technology into intuitive, dependable mobile workflows. This role is for an engineer who thinks deeply about the people using the product, not only whether a feature works, but whether it feels fast, clear, trustworthy, and natural in a clinical environment. You’ll spend most of your time building product experiences and owning the end to end delivery of these novel AI first workflows. Your work may also involve native mobile infrastructure challenges, and solving them to allow the product to scale. Our mobile application is primarily built in Flutter, with native Swift/iOS integrations where platform-specific capabilities are required. Flutter experience is helpful but not required. We value strong mobile product judgment, native platform depth, and the ability to learn across the stack. What You’ll Do Build and own high-impact mobile experiences for clinicians, from early product exploration through launch, measurement, and iteration. Develop new interaction patterns for AI-native healthcare software, including: Real-time transcription and ambient documentation AI-assisted review, editing, and clinical workflows Multimodal inputs and intelligent recommendations Agentic actions that help clinicians complete work Offline and low-connectivity care experiences Work closely with clinicians, product managers, and designers to understand real-world workflows and translate them into simple, thoughtful mobile experiences. Partner with AI and backend engineers to bring model capabilities into production in ways that are responsive, understandable, and trustworthy. Contribute across our Flutter application and its native Swift/iOS integrations. Own the quality of what you ship, including performance, accessibility, reliability, analytics, testing, observability, and release readiness. Prototype quickly, learn from real usage, and refine experiences based on qualitative and quantitative feedback. Help shape mobile product and technical strategy as the Ambient AI product line grows. Mentor other engineers and raise the bar for mobile engineering, product thinking, and craft across the team. Occasionally contribute to adjacent surfaces such as our web application or Chrome extension when a workflow spans platforms. What You Have 4+ years of professional mobile development experience, with meaningful ownership of user-facing products or features. Deep experience in iOS or cross-platform mobile development. Strong native expertise in Swift/iOS, including platform conventions, app lifecycle, permissions, background execution, and performance. Experience working in or a willingness to ramp onto a Flutter-based codebase. A track record of taking mobile experiences from ambiguous ideas to polished, production-ready products. Strong product judgment and attention to interaction details, usability, performance, and overall craft. An understanding that reliability is part of the user experience, particularly for workflows involving recording, connectivity, background execution, or sensitive data. Experience collaborating closely with product, design, backend, data, or AI teams. Comfort moving between product features and the underlying mobile systems required to support them. An ownership mindset and bias for action. You identify important problems, create clarity, and drive work through completion. Nice to Haves Experience building AI-native, conversational, or real-time product experiences. Experience with audio or video capture, streaming, transcription, or background recording. Experience with offline-first applications, sync engines, resilient local persistence, or conflict handling. Flutter and Dart experience, including Riverpod or similar state-management patterns. Experience designing or contributing to mobile design systems and reusable component libraries. Familiarity with mobile experimentation, product analytics, and measuring feature adoption or usability. Experience improving startup time, responsiveness, memory usage, battery consumption, or crash rates. Experience with mobile observability, CI/CD, testing, release automation, or App Store and Play Store workflows. Exposure to healthcare, HIPAA, SOC 2, privacy, security, or other regulated environments. Light JavaScript, TypeScript, Chrome extension, or web application experience. Why Join Build a product that directly gives clinicians more time to focus on their patients. Create new mobile interaction patterns at the intersection of AI, healthcare, and real-world clinical workflows. Work across the full product lifecycle, from understanding user problems to shipping and improving the experience. Solve distinctive mobile challenges involving real-time audio, offline behavior, multimodal AI, and agentic workflows. Have meaningful influence over mobile product direction, technical architecture, and engineering culture. Join at a stage where individual engineers can shape both what we build and how we build it. Grow into broader mobile product or technical leadership as the team and product expand. Please be aware that all official communication from us will come exclusively from email addresses ending in @ commure.com . Any emails from other domains are not affiliated with our organization. Employees will act in accordance with the organization’s information security policies, to include but not limited to protecting assets from unauthorized access, disclosure, modification, destruction or interference nor execute particular security processes or activities. Employees will report to the information security office any confirmed or potential events or other risks to the organization. Employees will be required to attest to these requirements upon hire and on an annual basis. Compensation Range: $170K - $230K",
@@ -3832,8 +3772,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-18T03:58:04.086239+00:00",
       "id": "linkedin:4502482218",
-      "last_seen_at": "2026-12-21T01:40:26.019477+00:00",
-      "last_verified_at": "2026-12-21T01:39:13.870491+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.049593+00:00",
+      "last_verified_at": "2026-12-22T18:07:25.806861+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
@@ -3862,8 +3802,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311129+00:00",
       "id": "linkedin:4478737703",
-      "last_seen_at": "2026-12-21T01:40:26.011062+00:00",
-      "last_verified_at": "2026-12-21T01:39:11.986817+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.037927+00:00",
+      "last_verified_at": "2026-12-22T18:07:23.827587+00:00",
       "locations": [
         "Milpitas, CA, US"
       ],
@@ -3942,8 +3882,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311358+00:00",
       "id": "linkedin:4474584105",
-      "last_seen_at": "2026-12-21T01:40:26.037807+00:00",
-      "last_verified_at": "2026-12-21T01:39:18.005584+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.025878+00:00",
+      "last_verified_at": "2026-12-22T18:07:21.810914+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
@@ -3967,8 +3907,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-08T02:57:57.334080+00:00",
       "id": "linkedin:4476470963",
-      "last_seen_at": "2026-12-21T01:40:26.253383+00:00",
-      "last_verified_at": "2026-12-21T01:39:53.939596+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.351301+00:00",
+      "last_verified_at": "2026-12-22T18:08:21.865367+00:00",
       "locations": [
         "Sunnyvale, CA, US"
       ],
@@ -4042,8 +3982,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-19T00:38:23.971405+00:00",
       "id": "linkedin:4478592954",
-      "last_seen_at": "2026-12-21T01:40:26.336505+00:00",
-      "last_verified_at": "2026-12-21T01:40:08.111615+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.384241+00:00",
+      "last_verified_at": "2026-12-22T18:08:27.890982+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4117,8 +4057,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.221460+00:00",
       "id": "linkedin:4499094199",
-      "last_seen_at": "2026-12-21T01:40:26.063143+00:00",
-      "last_verified_at": "2026-12-21T01:39:22.005787+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.094764+00:00",
+      "last_verified_at": "2026-12-22T18:07:34.079428+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
@@ -4142,8 +4082,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-21T01:40:26.360110+00:00",
       "id": "linkedin:4499278772",
-      "last_seen_at": "2026-12-21T01:40:26.360110+00:00",
-      "last_verified_at": "2026-12-21T01:40:13.815179+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.428027+00:00",
+      "last_verified_at": "2026-12-22T18:08:35.915621+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -4167,8 +4107,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-08T02:57:57.341851+00:00",
       "id": "linkedin:4499454843",
-      "last_seen_at": "2026-12-21T01:40:26.265114+00:00",
-      "last_verified_at": "2026-12-21T01:39:55.900661+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.252139+00:00",
+      "last_verified_at": "2026-12-22T18:08:01.775882+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -4192,8 +4132,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-08T02:57:57.318453+00:00",
       "id": "linkedin:4499466149",
-      "last_seen_at": "2026-12-21T01:40:26.169300+00:00",
-      "last_verified_at": "2026-12-21T01:39:39.972007+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.274263+00:00",
+      "last_verified_at": "2026-12-22T18:08:05.819913+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -4217,8 +4157,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-15T04:35:37.043326+00:00",
       "id": "linkedin:4502261580",
-      "last_seen_at": "2026-12-21T01:40:26.181203+00:00",
-      "last_verified_at": "2026-12-21T01:39:41.961612+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.174070+00:00",
+      "last_verified_at": "2026-12-22T18:07:47.817789+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -4242,8 +4182,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-16T20:25:33.171163+00:00",
       "id": "linkedin:4503001695",
-      "last_seen_at": "2026-12-21T01:40:26.216003+00:00",
-      "last_verified_at": "2026-12-21T01:39:47.973822+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.208020+00:00",
+      "last_verified_at": "2026-12-22T18:07:53.880490+00:00",
       "locations": [
         "Sunnyvale, CA, US"
       ],
@@ -4267,8 +4207,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-19T00:38:23.937739+00:00",
       "id": "linkedin:4503006239",
-      "last_seen_at": "2026-12-21T01:40:26.348150+00:00",
-      "last_verified_at": "2026-12-21T01:40:09.862367+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.329061+00:00",
+      "last_verified_at": "2026-12-22T18:08:15.938685+00:00",
       "locations": [
         "Los Angeles, CA, US"
       ],
@@ -4367,8 +4307,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.360159+00:00",
       "id": "linkedin:4497423186",
-      "last_seen_at": "2026-12-21T01:40:26.050714+00:00",
-      "last_verified_at": "2026-12-21T01:39:19.971135+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.116811+00:00",
+      "last_verified_at": "2026-12-22T18:07:37.817265+00:00",
       "locations": [
         "San Mateo, CA, US"
       ],
@@ -4392,8 +4332,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-18T03:58:04.440155+00:00",
       "id": "linkedin:4500759126",
-      "last_seen_at": "2026-12-18T03:58:04.440155+00:00",
-      "last_verified_at": "2026-12-18T03:58:01.923498+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.439579+00:00",
+      "last_verified_at": "2026-12-22T18:08:37.863608+00:00",
       "locations": [
         "San Ramon, CA, US"
       ],
@@ -4442,8 +4382,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-15T04:35:37.211005+00:00",
       "id": "linkedin:4501598301",
-      "last_seen_at": "2026-12-21T01:40:26.415633+00:00",
-      "last_verified_at": "2026-12-21T01:40:23.872451+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.395096+00:00",
+      "last_verified_at": "2026-12-22T18:08:29.759927+00:00",
       "locations": [
         "San Carlos, CA, US"
       ],
@@ -4467,8 +4407,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.714622+00:00",
       "id": "linkedin:4440624056",
-      "last_seen_at": "2026-12-21T01:40:26.368371+00:00",
-      "last_verified_at": "2026-12-21T01:40:15.920401+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.362467+00:00",
+      "last_verified_at": "2026-12-22T18:08:23.811149+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
@@ -4563,8 +4503,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.710365+00:00",
       "id": "linkedin:4435897172",
-      "last_seen_at": "2026-12-21T01:40:26.028673+00:00",
-      "last_verified_at": "2026-12-21T01:39:15.858265+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.072196+00:00",
+      "last_verified_at": "2026-12-22T18:07:29.928628+00:00",
       "locations": [
         "Remote — Los Angeles, CA, US"
       ],
@@ -4590,8 +4530,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.310192+00:00",
       "id": "linkedin:4476984558",
-      "last_seen_at": "2026-12-21T01:40:25.990506+00:00",
-      "last_verified_at": "2026-12-21T01:39:08.134425+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.014293+00:00",
+      "last_verified_at": "2026-12-22T18:07:19.849352+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
@@ -4617,8 +4557,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.710025+00:00",
       "id": "linkedin:4482416520",
-      "last_seen_at": "2026-12-21T01:40:26.098363+00:00",
-      "last_verified_at": "2026-12-21T01:39:28.091138+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.083513+00:00",
+      "last_verified_at": "2026-12-22T18:07:31.881349+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
@@ -4644,8 +4584,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311678+00:00",
       "id": "linkedin:4424263660",
-      "last_seen_at": "2026-12-21T01:40:26.110463+00:00",
-      "last_verified_at": "2026-12-21T01:39:30.094172+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.139400+00:00",
+      "last_verified_at": "2026-12-22T18:07:41.755261+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4671,8 +4611,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.711026+00:00",
       "id": "linkedin:4448559334",
-      "last_seen_at": "2026-12-21T01:40:26.227860+00:00",
-      "last_verified_at": "2026-12-21T01:39:50.059285+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.219039+00:00",
+      "last_verified_at": "2026-12-22T18:07:55.877120+00:00",
       "locations": [
         "Mountain View, CA, US"
       ],
@@ -4698,8 +4638,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-14T18:20:45.607394+00:00",
       "id": "linkedin:4464935010",
-      "last_seen_at": "2026-12-21T01:40:26.086522+00:00",
-      "last_verified_at": "2026-12-21T01:39:26.144826+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.162445+00:00",
+      "last_verified_at": "2026-12-22T18:07:45.780678+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4752,8 +4692,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.712882+00:00",
       "id": "linkedin:4480515438",
-      "last_seen_at": "2026-12-21T01:40:26.377553+00:00",
-      "last_verified_at": "2026-12-21T01:40:17.810652+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.373392+00:00",
+      "last_verified_at": "2026-12-22T18:08:25.883170+00:00",
       "locations": [
         "Los Angeles, CA, US"
       ],
@@ -4887,8 +4827,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-01T20:15:35.628670+00:00",
       "id": "linkedin:4495101195",
-      "last_seen_at": "2026-12-21T01:40:26.313149+00:00",
-      "last_verified_at": "2026-12-21T01:40:03.810545+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.296067+00:00",
+      "last_verified_at": "2026-12-22T18:08:09.766066+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4941,8 +4881,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.230626+00:00",
       "id": "linkedin:4496847388",
-      "last_seen_at": "2026-12-21T01:40:26.075074+00:00",
-      "last_verified_at": "2026-12-21T01:39:23.936921+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.105746+00:00",
+      "last_verified_at": "2026-12-22T18:07:36.003529+00:00",
       "locations": [
         "Los Angeles, CA, US"
       ],
@@ -4968,8 +4908,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.267601+00:00",
       "id": "linkedin:4496848267",
-      "last_seen_at": "2026-12-21T01:40:26.122108+00:00",
-      "last_verified_at": "2026-12-21T01:39:32.127624+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.150662+00:00",
+      "last_verified_at": "2026-12-22T18:07:43.828465+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4995,8 +4935,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-02T18:14:41.081940+00:00",
       "id": "linkedin:4497687847",
-      "last_seen_at": "2026-12-19T00:38:23.827105+00:00",
-      "last_verified_at": "2026-12-19T00:37:37.596359+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.196599+00:00",
+      "last_verified_at": "2026-12-22T18:07:51.707720+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
@@ -5022,8 +4962,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.286270+00:00",
       "id": "linkedin:4500049075",
-      "last_seen_at": "2026-12-21T01:40:26.157290+00:00",
-      "last_verified_at": "2026-12-21T01:39:37.906994+00:00",
+      "last_seen_at": "2026-12-22T18:08:38.185389+00:00",
+      "last_verified_at": "2026-12-22T18:07:49.832964+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -5097,5 +5037,5 @@
       "verification": "open"
     }
   ],
-  "update_sequence": 38
+  "update_sequence": 39
 }
