@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T18:08:40.833473+00:00",
-  "run_id": "fecca5b7aefa4768aaea4f6f770d189b",
+  "generated_at": "2026-12-23T16:17:07.862120+00:00",
+  "run_id": "f3f18f2f97874d769f09ed0d44fb6c15",
   "coverage": "partial",
   "sources": {
     "apple": {
       "status": "success",
-      "last_attempt_at": "2026-12-22T18:03:40.449403+00:00",
-      "last_success_at": "2026-12-22T18:05:38.500145+00:00",
+      "last_attempt_at": "2026-12-23T16:12:11.852350+00:00",
+      "last_success_at": "2026-12-23T16:14:05.060971+00:00",
       "found": 40
     },
     "google": {
       "status": "success",
-      "last_attempt_at": "2026-12-22T18:05:38.518226+00:00",
-      "last_success_at": "2026-12-22T18:07:08.410046+00:00",
+      "last_attempt_at": "2026-12-23T16:14:05.080545+00:00",
+      "last_success_at": "2026-12-23T16:15:35.028555+00:00",
       "found": 40
     },
     "linkedin": {
       "status": "partial",
-      "last_attempt_at": "2026-12-22T18:07:09.076795+00:00",
+      "last_attempt_at": "2026-12-23T16:15:35.806034+00:00",
       "last_success_at": "2026-12-01T20:15:35.817726+00:00",
       "found": 39
     }
@@ -157,8 +157,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466922+00:00",
       "id": "apple:200662668-3956",
-      "last_seen_at": "2026-12-22T18:05:38.325407+00:00",
-      "last_verified_at": "2026-12-22T18:05:27.723966+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.880354+00:00",
+      "last_verified_at": "2026-12-23T16:13:53.140843+00:00",
       "locations": [
         "New York City, New York, United States",
         "San Diego, California, United States",
@@ -255,8 +255,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464165+00:00",
       "id": "apple:200685733-0836",
-      "last_seen_at": "2026-12-22T18:05:37.962116+00:00",
-      "last_verified_at": "2026-12-22T18:04:08.745385+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.495038+00:00",
+      "last_verified_at": "2026-12-23T16:12:37.543017+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -483,8 +483,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464932+00:00",
       "id": "apple:200662757-3543",
-      "last_seen_at": "2026-12-22T18:05:38.030557+00:00",
-      "last_verified_at": "2026-12-22T18:04:22.615009+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.567462+00:00",
+      "last_verified_at": "2026-12-23T16:12:50.333747+00:00",
       "locations": [
         "New York, United States",
         "Cupertino, California, United States",
@@ -518,8 +518,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466590+00:00",
       "id": "apple:200682986-3543",
-      "last_seen_at": "2026-12-22T18:05:38.053470+00:00",
-      "last_verified_at": "2026-12-22T18:04:28.101919+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.518907+00:00",
+      "last_verified_at": "2026-12-23T16:12:41.855919+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -550,8 +550,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-19T00:35:23.733941+00:00",
       "id": "apple:200701812-3543",
-      "last_seen_at": "2026-12-22T18:05:38.086555+00:00",
-      "last_verified_at": "2026-12-22T18:04:34.731916+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.626016+00:00",
+      "last_verified_at": "2026-12-23T16:13:01.986917+00:00",
       "locations": [
         "Austin, Texas, United States",
         "Pittsburgh, Pennsylvania, United States",
@@ -650,8 +650,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.465562+00:00",
       "id": "apple:200631336-3956",
-      "last_seen_at": "2026-12-22T18:05:37.632396+00:00",
-      "last_verified_at": "2026-12-22T18:04:01.108837+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.124958+00:00",
+      "last_verified_at": "2026-12-23T16:12:31.568315+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -854,8 +854,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T20:20:52.036534+00:00",
       "id": "apple:200662789-0836",
-      "last_seen_at": "2026-12-22T18:05:38.357636+00:00",
-      "last_verified_at": "2026-12-22T18:05:35.155667+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.914986+00:00",
+      "last_verified_at": "2026-12-23T16:14:01.475771+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1204,8 +1204,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.447273+00:00",
       "id": "apple:200691192-3956",
-      "last_seen_at": "2026-12-22T18:05:38.304221+00:00",
-      "last_verified_at": "2026-12-22T18:05:22.419614+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.857283+00:00",
+      "last_verified_at": "2026-12-23T16:13:48.275104+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -1270,8 +1270,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T20:48:30.099839+00:00",
       "id": "apple:200692906-0836",
-      "last_seen_at": "2026-12-22T18:05:38.272487+00:00",
-      "last_verified_at": "2026-12-22T18:05:14.968723+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.821729+00:00",
+      "last_verified_at": "2026-12-23T16:13:40.899432+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1410,8 +1410,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.489254+00:00",
       "id": "apple:200695213-0836",
-      "last_seen_at": "2026-12-22T18:05:37.996325+00:00",
-      "last_verified_at": "2026-12-22T18:04:15.727446+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.531873+00:00",
+      "last_verified_at": "2026-12-23T16:12:43.932820+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Vancouver, Washington, United States"
@@ -1477,8 +1477,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.238208+00:00",
       "id": "apple:200697404-0670",
-      "last_seen_at": "2026-12-22T18:05:38.119106+00:00",
-      "last_verified_at": "2026-12-22T18:04:42.914298+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.660786+00:00",
+      "last_verified_at": "2026-12-23T16:13:08.794392+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1514,8 +1514,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.127020+00:00",
       "id": "apple:200697404-0836",
-      "last_seen_at": "2026-12-22T18:05:38.239369+00:00",
-      "last_verified_at": "2026-12-22T18:05:08.477725+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.787033+00:00",
+      "last_verified_at": "2026-12-23T16:13:34.750731+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1551,8 +1551,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.270417+00:00",
       "id": "apple:200697404-3543",
-      "last_seen_at": "2026-12-22T18:05:38.185154+00:00",
-      "last_verified_at": "2026-12-22T18:04:56.508583+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.729632+00:00",
+      "last_verified_at": "2026-12-23T16:13:22.267424+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1611,6 +1611,39 @@
       "summary": "“I believe, if you zoom out into the future, and you look back, and you ask the question, ‘What was Apple’s greatest contribution to [hu]mankind?’ it will be about health.” – Tim Cook, 2019 Join the team that’s creating a secure and private platform for health research, and use your expertise to make this happen! As a software engineer on our team,",
       "title": "iOS Software Engineer, Health Research",
       "url": "https://jobs.apple.com/en-us/details/200698642-3956/ios-software-engineer-health-research",
+      "verification": "open"
+    },
+    {
+      "company": "Apple",
+      "company_priority": 0,
+      "description": "At Apple, we create products that help people live healthier, more connected lives. As part of the Sensing Software organization, our team builds the tools and infrastructure that make it possible to develop state-of-the-art sensor algorithms for Apple's next generation of products. We're looking for a macOS engineer who builds in modern Swift to lead the native application suite we use to collect the high-quality data those algorithms depend on. You'll work where software engineering, data collection, and hardware meet, owning the technical direction and roadmap for our application suite, mainly for macOS with support for iOS, that works with our system APIs to run data collections at scale, handling everything from metadata entry and processing to interacting with external devices and offloading data to local filesystems and remote cloud storage.\n\nAs the lead engineer for the client applications, you'll own its architecture, roadmap and quality, and stay hands-on in the code, working across the app from the macOS system layer to the UI and our backend APIs. The app's core areas include: * Metadata entry and processing: fast, error-resistant interfaces for capturing session and participant metadata, with validation and syncing to our system APIs. * External device interactions: detecting and managing connected devices and storage, and handling connect, disconnect and failure cases safely. * Data offload: moving large volumes of data reliably to local filesystems and remote cloud storage, with integrity checks, resumable transfers and clear progress and status reporting. You'll be the main technical point of contact for the application suite. You'll work with researchers, operators, and partner teams across hardware, algorithms, data science and backend engineering to understand their needs, set priorities, and turn them into a roadmap and simple, broadly applicable interfaces. You'll make and explain the tradeoffs between data integrity, throughput, schedule and operator experience, and keep stakeholders informed as plans change. You'll write design documents, set coding and testing standards, review code, and guide other engineers and contractors working on the app. When problems come up during active collections, you'll lead diagnosis and fixes, sometimes with live support. We're looking for a self-starter who enjoys hard problems where software meets hardware and the operating system, and who wants to own a product end to end.\n\nBS/MS in Computer Science, Computer Engineering, or a related field, or equivalent practical experience. 3–5 years of professional Swift development, with significant macOS/iOS experience, including leading a project or feature area. Hands-on experience with Swift Concurrency: async/await, structured concurrency, task groups, actors, Sendable and @MainActor Fluent in modern agentic development workflows (e.g. Claude Code): delegating well-scoped tasks, reviewing generated code critically, and keeping quality and test coverage high\n\nProduction code in Swift 6 with strict concurrency checking, organized into modular, testable Swift packages (protocol-oriented design, dependency injection, Swift Testing and XCTest) Shipped native macOS apps (iOS a plus) built mainly in SwiftUI with Observation, using AppKit or UIKit where needed, with a strong UX sense for operator-facing data-entry workflows External devices and storage on macOS: DiskArbitration, FileManager, USB/Thunderbolt peripherals, handling connect and disconnect, and moving large files with integrity verification Reliable data sync with AWS S3 and REST APIs: multipart and resumable uploads, retries, batching and offline handling Long-running, crash-resilient work on macOS: launchd agents and Core Data persistence for metadata and transfer state Securing sensitive research data and shipping it: Keychain, CryptoKit, Apple Archive, code signing, notarization and CI/CD (Xcode Cloud, Jenkins or similar) Led a feature area end to end (design documents, roadmap with cross-functional partners, mentoring through code review) and communicates clearly with technical and non-technical audiences\n\nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $150,400 and $277,600, and your base pay will depend on your skills, qualifications, experience, and location. Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.",
+      "eligibility": "needs_review",
+      "employment_type": "unknown",
+      "first_seen_at": "2026-12-23T16:14:04.706681+00:00",
+      "id": "apple:200699654-3956",
+      "last_seen_at": "2026-12-23T16:14:04.706681+00:00",
+      "last_verified_at": "2026-12-23T16:13:17.435489+00:00",
+      "locations": [
+        "Sunnyvale, California, United States"
+      ],
+      "posted_at": "2026-12-19T03:17:06.450+00:00",
+      "reasons": [
+        "Seniority equivalence requires review",
+        "Full-time employment not verified"
+      ],
+      "salary": {
+        "basis": "annual_base",
+        "currency": "USD",
+        "max": 277600,
+        "min": 150400
+      },
+      "salary_match": "partial",
+      "score": 50,
+      "source": "apple",
+      "source_id": "200699654-3956",
+      "summary": "At Apple, we create products that help people live healthier, more connected lives. As part of the Sensing Software organization, our team builds the tools and infrastructure that make it possible to develop state-of-the-art sensor algorithms for Apple's next generation of products. We're looking for a macOS engineer who builds in modern Swift to l",
+      "title": "macOS/iOS Software Engineer, Sensing Software",
+      "url": "https://jobs.apple.com/en-us/details/200699654-3956/macos-ios-software-engineer-sensing-software",
       "verification": "open"
     },
     {
@@ -1764,8 +1797,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.441188+00:00",
       "id": "apple:200695246-0836",
-      "last_seen_at": "2026-12-22T18:05:38.130086+00:00",
-      "last_verified_at": "2026-12-22T18:04:45.255016+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.672122+00:00",
+      "last_verified_at": "2026-12-23T16:13:10.351515+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1798,8 +1831,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-21T17:09:35.044310+00:00",
       "id": "apple:200696355-3543",
-      "last_seen_at": "2026-12-22T18:05:38.152194+00:00",
-      "last_verified_at": "2026-12-22T18:04:49.240409+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.752327+00:00",
+      "last_verified_at": "2026-12-23T16:13:25.937257+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -1865,8 +1898,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464055+00:00",
       "id": "apple:200660035-0836",
-      "last_seen_at": "2026-12-22T18:05:37.950795+00:00",
-      "last_verified_at": "2026-12-22T18:04:06.245154+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.482725+00:00",
+      "last_verified_at": "2026-12-23T16:12:35.827570+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1933,8 +1966,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.665118+00:00",
       "id": "apple:200670523-0836",
-      "last_seen_at": "2026-12-21T01:37:25.582957+00:00",
-      "last_verified_at": "2026-12-21T01:36:56.149726+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.903708+00:00",
+      "last_verified_at": "2026-12-23T16:13:57.618091+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2070,8 +2103,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464774+00:00",
       "id": "apple:200676478-3577",
-      "last_seen_at": "2026-12-22T18:05:38.075351+00:00",
-      "last_verified_at": "2026-12-22T18:04:31.926273+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.614469+00:00",
+      "last_verified_at": "2026-12-23T16:12:59.402426+00:00",
       "locations": [
         "San Francisco, California, United States"
       ],
@@ -2242,8 +2275,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-19T00:35:23.998046+00:00",
       "id": "apple:200682474-0836",
-      "last_seen_at": "2026-12-22T18:05:38.250184+00:00",
-      "last_verified_at": "2026-12-22T18:05:10.432176+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.798444+00:00",
+      "last_verified_at": "2026-12-23T16:13:36.482504+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2380,8 +2413,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464682+00:00",
       "id": "apple:200685106-0836",
-      "last_seen_at": "2026-12-22T18:05:38.196381+00:00",
-      "last_verified_at": "2026-12-22T18:04:58.172494+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.740959+00:00",
+      "last_verified_at": "2026-12-23T16:13:24.428813+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2792,8 +2825,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-09T04:40:00.508228+00:00",
       "id": "apple:200696036-3956",
-      "last_seen_at": "2026-12-22T18:05:38.228345+00:00",
-      "last_verified_at": "2026-12-22T18:05:06.122131+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.718236+00:00",
+      "last_verified_at": "2026-12-23T16:13:19.889650+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Sunnyvale, California, United States"
@@ -2862,8 +2895,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-11T03:56:02.591941+00:00",
       "id": "apple:200697285-3956",
-      "last_seen_at": "2026-12-22T18:05:38.346762+00:00",
-      "last_verified_at": "2026-12-22T18:05:32.030088+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.845428+00:00",
+      "last_verified_at": "2026-12-23T16:13:46.626447+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -2930,8 +2963,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-08T17:57:27.329770+00:00",
       "id": "apple:200643254-3543",
-      "last_seen_at": "2026-12-22T18:05:38.108163+00:00",
-      "last_verified_at": "2026-12-22T18:04:40.083212+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.590359+00:00",
+      "last_verified_at": "2026-12-23T16:12:54.959923+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -2964,8 +2997,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T20:20:52.011032+00:00",
       "id": "apple:200653988-3543",
-      "last_seen_at": "2026-12-22T18:05:38.293538+00:00",
-      "last_verified_at": "2026-12-22T18:05:19.634623+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.775549+00:00",
+      "last_verified_at": "2026-12-23T16:13:31.599844+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -3066,8 +3099,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.467320+00:00",
       "id": "apple:200676717-3543",
-      "last_seen_at": "2026-12-22T18:05:38.206926+00:00",
-      "last_verified_at": "2026-12-22T18:05:01.786869+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.507013+00:00",
+      "last_verified_at": "2026-12-23T16:12:40.104951+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -3202,8 +3235,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.675843+00:00",
       "id": "apple:200692542",
-      "last_seen_at": "2026-12-22T18:05:38.261507+00:00",
-      "last_verified_at": "2026-12-22T18:05:12.353654+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.809924+00:00",
+      "last_verified_at": "2026-12-23T16:13:38.272830+00:00",
       "locations": [
         "California, United States"
       ],
@@ -3236,8 +3269,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.450725+00:00",
       "id": "apple:200692542-7141",
-      "last_seen_at": "2026-12-21T17:50:32.106486+00:00",
-      "last_verified_at": "2026-12-21T17:50:21.164290+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.869134+00:00",
+      "last_verified_at": "2026-12-23T16:13:51.150878+00:00",
       "locations": [
         "California, United States"
       ],
@@ -3304,8 +3337,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-16T20:22:33.389396+00:00",
       "id": "apple:200699875-3543",
-      "last_seen_at": "2026-12-22T18:05:38.335912+00:00",
-      "last_verified_at": "2026-12-22T18:05:29.874386+00:00",
+      "last_seen_at": "2026-12-23T16:14:04.578997+00:00",
+      "last_verified_at": "2026-12-23T16:12:53.031089+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -3535,8 +3568,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-10T20:22:42.015741+00:00",
       "id": "google:79215657723273926",
-      "last_seen_at": "2026-12-22T18:07:06.992216+00:00",
-      "last_verified_at": "2026-12-22T18:05:48.930275+00:00",
+      "last_seen_at": "2026-12-23T16:15:33.549034+00:00",
+      "last_verified_at": "2026-12-23T16:14:15.516031+00:00",
       "locations": [
         "San Jose, CA, USA",
         "San Francisco, CA, USA"
@@ -3592,8 +3625,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311288+00:00",
       "id": "linkedin:4454451077",
-      "last_seen_at": "2026-12-22T18:08:38.060963+00:00",
-      "last_verified_at": "2026-12-22T18:07:27.849732+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.808378+00:00",
+      "last_verified_at": "2026-12-23T16:15:54.547383+00:00",
       "locations": [
         "San Bruno, CA, US"
       ],
@@ -3772,8 +3805,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-18T03:58:04.086239+00:00",
       "id": "linkedin:4502482218",
-      "last_seen_at": "2026-12-22T18:08:38.049593+00:00",
-      "last_verified_at": "2026-12-22T18:07:25.806861+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.796162+00:00",
+      "last_verified_at": "2026-12-23T16:15:52.545554+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
@@ -3802,8 +3835,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311129+00:00",
       "id": "linkedin:4478737703",
-      "last_seen_at": "2026-12-22T18:08:38.037927+00:00",
-      "last_verified_at": "2026-12-22T18:07:23.827587+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.783578+00:00",
+      "last_verified_at": "2026-12-23T16:15:50.571361+00:00",
       "locations": [
         "Milpitas, CA, US"
       ],
@@ -3882,8 +3915,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311358+00:00",
       "id": "linkedin:4474584105",
-      "last_seen_at": "2026-12-22T18:08:38.025878+00:00",
-      "last_verified_at": "2026-12-22T18:07:21.810914+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.770592+00:00",
+      "last_verified_at": "2026-12-23T16:15:48.686763+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
@@ -3907,8 +3940,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-08T02:57:57.334080+00:00",
       "id": "linkedin:4476470963",
-      "last_seen_at": "2026-12-22T18:08:38.351301+00:00",
-      "last_verified_at": "2026-12-22T18:08:21.865367+00:00",
+      "last_seen_at": "2026-12-23T16:17:05.086471+00:00",
+      "last_verified_at": "2026-12-23T16:16:40.631106+00:00",
       "locations": [
         "Sunnyvale, CA, US"
       ],
@@ -3932,8 +3965,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-08T02:57:57.365078+00:00",
       "id": "linkedin:4476485202",
-      "last_seen_at": "2026-12-21T01:40:26.289159+00:00",
-      "last_verified_at": "2026-12-21T01:39:59.976707+00:00",
+      "last_seen_at": "2026-12-23T16:17:05.122496+00:00",
+      "last_verified_at": "2026-12-23T16:16:48.645199+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4057,8 +4090,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.221460+00:00",
       "id": "linkedin:4499094199",
-      "last_seen_at": "2026-12-22T18:08:38.094764+00:00",
-      "last_verified_at": "2026-12-22T18:07:34.079428+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.845577+00:00",
+      "last_verified_at": "2026-12-23T16:16:00.582004+00:00",
       "locations": [
         "Palo Alto, CA, US"
       ],
@@ -4082,8 +4115,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-21T01:40:26.360110+00:00",
       "id": "linkedin:4499278772",
-      "last_seen_at": "2026-12-22T18:08:38.428027+00:00",
-      "last_verified_at": "2026-12-22T18:08:35.915621+00:00",
+      "last_seen_at": "2026-12-23T16:17:05.168562+00:00",
+      "last_verified_at": "2026-12-23T16:16:54.630481+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -4107,8 +4140,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-08T02:57:57.341851+00:00",
       "id": "linkedin:4499454843",
-      "last_seen_at": "2026-12-22T18:08:38.252139+00:00",
-      "last_verified_at": "2026-12-22T18:08:01.775882+00:00",
+      "last_seen_at": "2026-12-23T16:17:05.014174+00:00",
+      "last_verified_at": "2026-12-23T16:16:28.597043+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -4132,8 +4165,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-08T02:57:57.318453+00:00",
       "id": "linkedin:4499466149",
-      "last_seen_at": "2026-12-22T18:08:38.274263+00:00",
-      "last_verified_at": "2026-12-22T18:08:05.819913+00:00",
+      "last_seen_at": "2026-12-23T16:17:05.002035+00:00",
+      "last_verified_at": "2026-12-23T16:16:26.572084+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -4157,8 +4190,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-15T04:35:37.043326+00:00",
       "id": "linkedin:4502261580",
-      "last_seen_at": "2026-12-22T18:08:38.174070+00:00",
-      "last_verified_at": "2026-12-22T18:07:47.817789+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.929151+00:00",
+      "last_verified_at": "2026-12-23T16:16:14.545941+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -4182,8 +4215,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-16T20:25:33.171163+00:00",
       "id": "linkedin:4503001695",
-      "last_seen_at": "2026-12-22T18:08:38.208020+00:00",
-      "last_verified_at": "2026-12-22T18:07:53.880490+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.965474+00:00",
+      "last_verified_at": "2026-12-23T16:16:20.577089+00:00",
       "locations": [
         "Sunnyvale, CA, US"
       ],
@@ -4207,8 +4240,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-19T00:38:23.937739+00:00",
       "id": "linkedin:4503006239",
-      "last_seen_at": "2026-12-22T18:08:38.329061+00:00",
-      "last_verified_at": "2026-12-22T18:08:15.938685+00:00",
+      "last_seen_at": "2026-12-23T16:17:05.098378+00:00",
+      "last_verified_at": "2026-12-23T16:16:42.550831+00:00",
       "locations": [
         "Los Angeles, CA, US"
       ],
@@ -4307,8 +4340,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.360159+00:00",
       "id": "linkedin:4497423186",
-      "last_seen_at": "2026-12-22T18:08:38.116811+00:00",
-      "last_verified_at": "2026-12-22T18:07:37.817265+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.869786+00:00",
+      "last_verified_at": "2026-12-23T16:16:04.524429+00:00",
       "locations": [
         "San Mateo, CA, US"
       ],
@@ -4332,8 +4365,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-18T03:58:04.440155+00:00",
       "id": "linkedin:4500759126",
-      "last_seen_at": "2026-12-22T18:08:38.439579+00:00",
-      "last_verified_at": "2026-12-22T18:08:37.863608+00:00",
+      "last_seen_at": "2026-12-23T16:17:05.228347+00:00",
+      "last_verified_at": "2026-12-23T16:17:04.603730+00:00",
       "locations": [
         "San Ramon, CA, US"
       ],
@@ -4357,8 +4390,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-21T01:40:26.403192+00:00",
       "id": "linkedin:4501595348",
-      "last_seen_at": "2026-12-21T01:40:26.403192+00:00",
-      "last_verified_at": "2026-12-21T01:40:21.870569+00:00",
+      "last_seen_at": "2026-12-23T16:17:05.216567+00:00",
+      "last_verified_at": "2026-12-23T16:17:02.564953+00:00",
       "locations": [
         "San Carlos, CA, US"
       ],
@@ -4382,8 +4415,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-15T04:35:37.211005+00:00",
       "id": "linkedin:4501598301",
-      "last_seen_at": "2026-12-22T18:08:38.395096+00:00",
-      "last_verified_at": "2026-12-22T18:08:29.759927+00:00",
+      "last_seen_at": "2026-12-23T16:17:05.180842+00:00",
+      "last_verified_at": "2026-12-23T16:16:56.534984+00:00",
       "locations": [
         "San Carlos, CA, US"
       ],
@@ -4407,8 +4440,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.714622+00:00",
       "id": "linkedin:4440624056",
-      "last_seen_at": "2026-12-22T18:08:38.362467+00:00",
-      "last_verified_at": "2026-12-22T18:08:23.811149+00:00",
+      "last_seen_at": "2026-12-23T16:17:05.144370+00:00",
+      "last_verified_at": "2026-12-23T16:16:50.527066+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
@@ -4503,8 +4536,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.710365+00:00",
       "id": "linkedin:4435897172",
-      "last_seen_at": "2026-12-22T18:08:38.072196+00:00",
-      "last_verified_at": "2026-12-22T18:07:29.928628+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.820664+00:00",
+      "last_verified_at": "2026-12-23T16:15:56.588744+00:00",
       "locations": [
         "Remote — Los Angeles, CA, US"
       ],
@@ -4530,8 +4563,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.310192+00:00",
       "id": "linkedin:4476984558",
-      "last_seen_at": "2026-12-22T18:08:38.014293+00:00",
-      "last_verified_at": "2026-12-22T18:07:19.849352+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.756069+00:00",
+      "last_verified_at": "2026-12-23T16:15:46.600155+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
@@ -4557,8 +4590,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.710025+00:00",
       "id": "linkedin:4482416520",
-      "last_seen_at": "2026-12-22T18:08:38.083513+00:00",
-      "last_verified_at": "2026-12-22T18:07:31.881349+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.833266+00:00",
+      "last_verified_at": "2026-12-23T16:15:58.610302+00:00",
       "locations": [
         "Remote — San Francisco, CA, US"
       ],
@@ -4584,8 +4617,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T01:34:18.311678+00:00",
       "id": "linkedin:4424263660",
-      "last_seen_at": "2026-12-22T18:08:38.139400+00:00",
-      "last_verified_at": "2026-12-22T18:07:41.755261+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.893372+00:00",
+      "last_verified_at": "2026-12-23T16:16:08.502876+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4611,8 +4644,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.711026+00:00",
       "id": "linkedin:4448559334",
-      "last_seen_at": "2026-12-22T18:08:38.219039+00:00",
-      "last_verified_at": "2026-12-22T18:07:55.877120+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.977661+00:00",
+      "last_verified_at": "2026-12-23T16:16:22.517327+00:00",
       "locations": [
         "Mountain View, CA, US"
       ],
@@ -4638,8 +4671,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-14T18:20:45.607394+00:00",
       "id": "linkedin:4464935010",
-      "last_seen_at": "2026-12-22T18:08:38.162445+00:00",
-      "last_verified_at": "2026-12-22T18:07:45.780678+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.917006+00:00",
+      "last_verified_at": "2026-12-23T16:16:12.592796+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4692,8 +4725,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-11-02T20:51:20.712882+00:00",
       "id": "linkedin:4480515438",
-      "last_seen_at": "2026-12-22T18:08:38.373392+00:00",
-      "last_verified_at": "2026-12-22T18:08:25.883170+00:00",
+      "last_seen_at": "2026-12-23T16:17:05.156672+00:00",
+      "last_verified_at": "2026-12-23T16:16:52.542821+00:00",
       "locations": [
         "Los Angeles, CA, US"
       ],
@@ -4827,8 +4860,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-01T20:15:35.628670+00:00",
       "id": "linkedin:4495101195",
-      "last_seen_at": "2026-12-22T18:08:38.296067+00:00",
-      "last_verified_at": "2026-12-22T18:08:09.766066+00:00",
+      "last_seen_at": "2026-12-23T16:17:05.062964+00:00",
+      "last_verified_at": "2026-12-23T16:16:36.578946+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4881,8 +4914,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.230626+00:00",
       "id": "linkedin:4496847388",
-      "last_seen_at": "2026-12-22T18:08:38.105746+00:00",
-      "last_verified_at": "2026-12-22T18:07:36.003529+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.857934+00:00",
+      "last_verified_at": "2026-12-23T16:16:02.534417+00:00",
       "locations": [
         "Los Angeles, CA, US"
       ],
@@ -4908,8 +4941,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.267601+00:00",
       "id": "linkedin:4496848267",
-      "last_seen_at": "2026-12-22T18:08:38.150662+00:00",
-      "last_verified_at": "2026-12-22T18:07:43.828465+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.905322+00:00",
+      "last_verified_at": "2026-12-23T16:16:10.645965+00:00",
       "locations": [
         "San Francisco, CA, US"
       ],
@@ -4962,8 +4995,8 @@
       "employment_type": "full-time",
       "first_seen_at": "2026-12-11T03:59:00.286270+00:00",
       "id": "linkedin:4500049075",
-      "last_seen_at": "2026-12-22T18:08:38.185389+00:00",
-      "last_verified_at": "2026-12-22T18:07:49.832964+00:00",
+      "last_seen_at": "2026-12-23T16:17:04.941245+00:00",
+      "last_verified_at": "2026-12-23T16:16:16.455059+00:00",
       "locations": [
         "San Jose, CA, US"
       ],
@@ -5037,5 +5070,5 @@
       "verification": "open"
     }
   ],
-  "update_sequence": 39
+  "update_sequence": 40
 }
