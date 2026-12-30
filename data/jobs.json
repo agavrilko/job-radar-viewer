@@ -1,26 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T19:14:59.462223+00:00",
-  "run_id": "35b82991ce874ad4bbdcb4e9d512bd06",
+  "generated_at": "2026-12-30T20:57:50.718063+00:00",
+  "run_id": "257d8368fba841d090be945623f29d35",
   "coverage": "partial",
   "sources": {
     "apple": {
       "status": "success",
-      "last_attempt_at": "2026-12-29T19:10:03.352201+00:00",
-      "last_success_at": "2026-12-29T19:11:56.645370+00:00",
+      "last_attempt_at": "2026-12-30T20:54:19.436951+00:00",
+      "last_success_at": "2026-12-30T20:56:15.348647+00:00",
       "found": 40
     },
     "google": {
       "status": "success",
-      "last_attempt_at": "2026-12-29T19:11:56.664817+00:00",
-      "last_success_at": "2026-12-29T19:13:26.787505+00:00",
+      "last_attempt_at": "2026-12-30T20:56:15.355787+00:00",
+      "last_success_at": "2026-12-30T20:57:45.493096+00:00",
       "found": 40
     },
     "linkedin": {
-      "status": "partial",
-      "last_attempt_at": "2026-12-29T19:13:27.466754+00:00",
+      "status": "blocked",
+      "last_attempt_at": "2026-12-30T20:57:46.216236+00:00",
       "last_success_at": "2026-12-01T20:15:35.817726+00:00",
-      "found": 39
+      "found": 0
     }
   },
   "jobs": [
@@ -132,8 +132,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466922+00:00",
       "id": "apple:200662668-3956",
-      "last_seen_at": "2026-12-29T19:11:56.465389+00:00",
-      "last_verified_at": "2026-12-29T19:11:49.552781+00:00",
+      "last_seen_at": "2026-12-30T20:56:15.166370+00:00",
+      "last_verified_at": "2026-12-30T20:56:07.287760+00:00",
       "locations": [
         "New York City, New York, United States",
         "San Diego, California, United States",
@@ -230,8 +230,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464165+00:00",
       "id": "apple:200685733-0836",
-      "last_seen_at": "2026-12-29T19:11:55.989420+00:00",
-      "last_verified_at": "2026-12-29T19:10:29.699099+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.684919+00:00",
+      "last_verified_at": "2026-12-30T20:54:46.175913+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -458,8 +458,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464932+00:00",
       "id": "apple:200662757-3543",
-      "last_seen_at": "2026-12-29T19:11:56.075213+00:00",
-      "last_verified_at": "2026-12-29T19:10:43.069007+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.767917+00:00",
+      "last_verified_at": "2026-12-30T20:55:00.841577+00:00",
       "locations": [
         "New York, United States",
         "Cupertino, California, United States",
@@ -493,8 +493,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.466590+00:00",
       "id": "apple:200682986-3543",
-      "last_seen_at": "2026-12-29T19:11:56.116256+00:00",
-      "last_verified_at": "2026-12-29T19:10:50.806349+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.795898+00:00",
+      "last_verified_at": "2026-12-30T20:55:06.457681+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -525,8 +525,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-19T00:35:23.733941+00:00",
       "id": "apple:200701812-3543",
-      "last_seen_at": "2026-12-29T19:11:56.159215+00:00",
-      "last_verified_at": "2026-12-29T19:10:57.529245+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.837948+00:00",
+      "last_verified_at": "2026-12-30T20:55:13.425328+00:00",
       "locations": [
         "Austin, Texas, United States",
         "Pittsburgh, Pennsylvania, United States",
@@ -625,8 +625,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.465562+00:00",
       "id": "apple:200631336-3956",
-      "last_seen_at": "2026-12-29T19:11:55.614967+00:00",
-      "last_verified_at": "2026-12-29T19:10:23.396340+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.299430+00:00",
+      "last_verified_at": "2026-12-30T20:54:39.288826+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -829,8 +829,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T20:20:52.036534+00:00",
       "id": "apple:200662789-0836",
-      "last_seen_at": "2026-12-26T19:29:27.805585+00:00",
-      "last_verified_at": "2026-12-26T19:29:24.423972+00:00",
+      "last_seen_at": "2026-12-30T20:56:15.194228+00:00",
+      "last_verified_at": "2026-12-30T20:56:12.085827+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1179,8 +1179,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-07T19:19:52.447273+00:00",
       "id": "apple:200691192-3956",
-      "last_seen_at": "2026-12-29T19:11:56.424343+00:00",
-      "last_verified_at": "2026-12-29T19:11:42.420767+00:00",
+      "last_seen_at": "2026-12-30T20:56:15.123265+00:00",
+      "last_verified_at": "2026-12-30T20:55:59.219228+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -1245,8 +1245,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T20:48:30.099839+00:00",
       "id": "apple:200692906-0836",
-      "last_seen_at": "2026-12-29T19:11:56.397387+00:00",
-      "last_verified_at": "2026-12-29T19:11:38.489862+00:00",
+      "last_seen_at": "2026-12-30T20:56:15.080137+00:00",
+      "last_verified_at": "2026-12-30T20:55:53.198579+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1385,8 +1385,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.489254+00:00",
       "id": "apple:200695213-0836",
-      "last_seen_at": "2026-12-29T19:11:56.033591+00:00",
-      "last_verified_at": "2026-12-29T19:10:36.709224+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.726562+00:00",
+      "last_verified_at": "2026-12-30T20:54:54.022222+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Vancouver, Washington, United States"
@@ -1452,8 +1452,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.238208+00:00",
       "id": "apple:200697404-0670",
-      "last_seen_at": "2026-12-29T19:11:56.187776+00:00",
-      "last_verified_at": "2026-12-29T19:11:03.062531+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.880017+00:00",
+      "last_verified_at": "2026-12-30T20:55:21.421241+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1489,8 +1489,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.127020+00:00",
       "id": "apple:200697404-0836",
-      "last_seen_at": "2026-12-29T19:11:56.356811+00:00",
-      "last_verified_at": "2026-12-29T19:11:31.981399+00:00",
+      "last_seen_at": "2026-12-30T20:56:15.037259+00:00",
+      "last_verified_at": "2026-12-30T20:55:46.544486+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1526,8 +1526,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-02T18:11:33.270417+00:00",
       "id": "apple:200697404-3543",
-      "last_seen_at": "2026-12-29T19:11:56.273633+00:00",
-      "last_verified_at": "2026-12-29T19:11:17.617129+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.966271+00:00",
+      "last_verified_at": "2026-12-30T20:55:35.177845+00:00",
       "locations": [
         "Boulder, Colorado, United States",
         "Culver City, California, United States",
@@ -1671,8 +1671,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.465999+00:00",
       "id": "apple:200690588-0836",
-      "last_seen_at": "2026-12-29T19:11:56.004040+00:00",
-      "last_verified_at": "2026-12-29T19:10:31.349695+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.937819+00:00",
+      "last_verified_at": "2026-12-30T20:55:29.565590+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1705,8 +1705,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-21T17:09:35.049401+00:00",
       "id": "apple:200692539-3956",
-      "last_seen_at": "2026-12-29T19:11:56.328762+00:00",
-      "last_verified_at": "2026-12-29T19:11:26.182464+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.852344+00:00",
+      "last_verified_at": "2026-12-30T20:55:15.955638+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -1772,8 +1772,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-17T01:59:59.441188+00:00",
       "id": "apple:200695246-0836",
-      "last_seen_at": "2026-12-29T19:11:56.130720+00:00",
-      "last_verified_at": "2026-12-29T19:10:53.427180+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.809927+00:00",
+      "last_verified_at": "2026-12-30T20:55:08.479291+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1806,8 +1806,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-21T17:09:35.044310+00:00",
       "id": "apple:200696355-3543",
-      "last_seen_at": "2026-12-29T19:11:56.315138+00:00",
-      "last_verified_at": "2026-12-29T19:11:24.057424+00:00",
+      "last_seen_at": "2026-12-30T20:56:15.009708+00:00",
+      "last_verified_at": "2026-12-30T20:55:41.552117+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -1873,8 +1873,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464055+00:00",
       "id": "apple:200660035-0836",
-      "last_seen_at": "2026-12-29T19:11:55.975328+00:00",
-      "last_verified_at": "2026-12-29T19:10:27.761524+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.670600+00:00",
+      "last_verified_at": "2026-12-30T20:54:43.579126+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -1941,8 +1941,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.665118+00:00",
       "id": "apple:200670523-0836",
-      "last_seen_at": "2026-12-27T19:09:53.835295+00:00",
-      "last_verified_at": "2026-12-27T19:09:35.693995+00:00",
+      "last_seen_at": "2026-12-30T20:56:15.108608+00:00",
+      "last_verified_at": "2026-12-30T20:55:57.100144+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2078,8 +2078,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464774+00:00",
       "id": "apple:200676478-3577",
-      "last_seen_at": "2026-12-29T19:11:56.144857+00:00",
-      "last_verified_at": "2026-12-29T19:10:54.962058+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.823774+00:00",
+      "last_verified_at": "2026-12-30T20:55:10.316415+00:00",
       "locations": [
         "San Francisco, California, United States"
       ],
@@ -2250,8 +2250,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-19T00:35:23.998046+00:00",
       "id": "apple:200682474-0836",
-      "last_seen_at": "2026-12-29T19:11:56.370172+00:00",
-      "last_verified_at": "2026-12-29T19:11:33.960871+00:00",
+      "last_seen_at": "2026-12-30T20:56:15.051482+00:00",
+      "last_verified_at": "2026-12-30T20:55:48.748158+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2388,8 +2388,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.464682+00:00",
       "id": "apple:200685106-0836",
-      "last_seen_at": "2026-12-29T19:11:56.287526+00:00",
-      "last_verified_at": "2026-12-29T19:11:19.880555+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.981199+00:00",
+      "last_verified_at": "2026-12-30T20:55:36.693664+00:00",
       "locations": [
         "Cupertino, California, United States"
       ],
@@ -2800,8 +2800,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-09T04:40:00.508228+00:00",
       "id": "apple:200696036-3956",
-      "last_seen_at": "2026-12-29T19:11:56.102864+00:00",
-      "last_verified_at": "2026-12-29T19:10:49.140596+00:00",
+      "last_seen_at": "2026-12-30T20:56:15.023817+00:00",
+      "last_verified_at": "2026-12-30T20:55:43.694065+00:00",
       "locations": [
         "Cupertino, California, United States",
         "Sunnyvale, California, United States"
@@ -2870,8 +2870,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-11T03:56:02.591941+00:00",
       "id": "apple:200697285-3956",
-      "last_seen_at": "2026-12-29T19:11:56.342890+00:00",
-      "last_verified_at": "2026-12-29T19:11:28.323060+00:00",
+      "last_seen_at": "2026-12-30T20:56:15.180321+00:00",
+      "last_verified_at": "2026-12-30T20:56:09.764729+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -3014,8 +3014,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-12-24T17:12:52.297093+00:00",
       "id": "apple:200702527-3956",
-      "last_seen_at": "2026-12-29T19:11:56.437744+00:00",
-      "last_verified_at": "2026-12-29T19:11:44.520081+00:00",
+      "last_seen_at": "2026-12-30T20:56:15.137812+00:00",
+      "last_verified_at": "2026-12-30T20:56:01.562102+00:00",
       "locations": [
         "Sunnyvale, California, United States"
       ],
@@ -3048,8 +3048,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-08T17:57:27.329770+00:00",
       "id": "apple:200643254-3543",
-      "last_seen_at": "2026-12-29T19:11:56.259870+00:00",
-      "last_verified_at": "2026-12-29T19:11:14.384579+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.866138+00:00",
+      "last_verified_at": "2026-12-30T20:55:18.007050+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -3184,8 +3184,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-02T01:17:35.467320+00:00",
       "id": "apple:200676717-3543",
-      "last_seen_at": "2026-12-29T19:11:56.301248+00:00",
-      "last_verified_at": "2026-12-29T19:11:22.220730+00:00",
+      "last_seen_at": "2026-12-30T20:56:14.995497+00:00",
+      "last_verified_at": "2026-12-30T20:55:38.645965+00:00",
       "locations": [
         "San Diego, California, United States"
       ],
@@ -3320,8 +3320,8 @@
       "employment_type": "unknown",
       "first_seen_at": "2026-11-05T03:20:25.675843+00:00",
       "id": "apple:200692542",
-      "last_seen_at": "2026-12-29T19:11:56.383513+00:00",
-      "last_verified_at": "2026-12-29T19:11:35.954830+00:00",
+      "last_seen_at": "2026-12-30T20:56:15.065690+00:00",
+      "last_verified_at": "2026-12-30T20:55:50.616011+00:00",
       "locations": [
         "California, United States"
       ],
@@ -5200,5 +5200,5 @@
       "verification": "open"
     }
   ],
-  "update_sequence": 44
+  "update_sequence": 45
 }
